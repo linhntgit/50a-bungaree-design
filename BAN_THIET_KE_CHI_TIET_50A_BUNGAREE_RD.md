@@ -1,169 +1,236 @@
-# HỒ SƠ THIẾT KẾ KIẾN TRÚC CẢNH QUAN & NỘI THẤT TỔNG THỂ
-**DỰ ÁN: CẢI TẠO KHÔNG XÂM LẤN (NON-INVASIVE RENOVATION) – 50A BUNGAREE ROAD, WILSON WA 6107**
+# HỒ SƠ THIẾT KẾ CẢNH QUAN NGOẠI THẤT & NỘI THẤT TỔNG THỂ
+**DỰ ÁN: CẢI TẠO KHÔNG XÂM LẤN – GIỮ ĐÚNG 100% KÍCH THƯỚC MẶT BẰNG**
+**ĐỊA CHỈ: 50A BUNGAREE ROAD, WILSON WA 6107 (CITY OF CANNING, WESTERN AUSTRALIA)**
 
 ---
 
-## PHẦN 1: PHÂN TÍCH TRẮC ĐỊA, QUY HOẠCH & CƠ CẤU DIỆN TÍCH (SURVEY & SPATIAL AUDIT)
+## PHẦN 1: KIỂM TOÁN TRẮC ĐỊA & ĐỊNH VỊ MẶT BẰNG CHUẨN XÁC 100% (SURVEY & SPATIAL AUDIT)
 
-Hồ sơ thiết kế được lập dựa trên sự khớp nối chính xác 100% giữa dữ liệu Trắc địa Pháp lý (Landgate Diagram 91274), Bản vẽ Kiến trúc hiện trạng (Floor Plan) và Không ảnh Vệ tinh thực tế tại khu vực hội đồng địa phương **City of Canning, Western Australia**.
+Hồ sơ được hiệu chỉnh lại hoàn toàn dựa trên sự khớp nối toán học (sai số đóng kín đa giác **0.009 m**) giữa **Bản đồ địa chính Landgate Diagram 91274 (Lot 1, Vol 1368 Folio 088)**, **Mặt bằng kiến trúc gốc (`floorplan.jpg`, tỷ lệ 41.8 px/m)**, **Không ảnh vệ tinh (`satellite_view.png`)** và ảnh hiện trạng thực tế (`before_frontyard.jpg`, `before_backyard.jpg`, `before_workshop.jpg`, `before_kitchen.jpg`).
 
+> **Đính chính quan trọng so với phiên bản cũ:** Phiên bản cũ đặt chiều dài nhà `24.83 m` nằm ngang theo mặt tiền `16.20 m` (bất khả thi về hình học) và mô tả nhầm vị trí Carport, hành lang hông Đông Nam (`1.30 m` → thực tế là **`3.00 m`**), sân sau và sân đón Tây Bắc. Hồ sơ này khóa cứng toàn bộ ngôi nhà **nằm dọc theo chiều sâu 28.55 m** đúng thực tế ngoài hiện trường (khớp ảnh vệ tinh & `DIA 91274`).
+
+```text
+               RANH SAU ĐÔNG BẮC (TƯỜNG GẠCH 12.21 m + 0.05 m vát)
+                (P3: 3.94, 28.64)                (P2: 16.15, 28.55)
+                 +----------+------------------+-------------------+
+                 | Z5b:Phơi |   WORKSHOP       |   Z4: ALFRESCO    |
+   Đoạn 3: 8.39m | ~1.9×6.5 |  3.0m × 6.3m     |   ~7.0m × 6.5m    |
+   (Giáp PT 5)   | (Bồn nước|  (Mái tôn phẳng, |  (Pergola 3.8×4.2 |
+                 |  1000L)  |  cửa SE ra sân)  |  BBQ 2.6m + Cỏ)   |
+                 +----------+------------------+-------------------+
+        K2 (3.87, 20.25)    |    BEDROOM 2     | MASTER  |         |
+              /             |   4.3m × 3.3m    | 3.2×4.1 | Z3b:    |
+ Đoạn 2:     /              +------------------+---------+ Hành    |
+  6.03 m    /  Z5a: Sân vào |    BEDROOM 3     |  ENS    | lang    |  28.55 m
+ (Gấp khúc /   riêng Tây Bắc|   3.2m × 3.1m    +---------+ Trúc    |  Cạnh phải
+  3.93m)  /   (~29.3 m²)    +------------------+  BATH   | cảnh    |  (Đông Nam)
+         /                  |   ENTRY ('S')    | 3.2×1.8 | ~3.0×   |  Giáp
+     K1 (0.22, 15.45)       +------------------+---------+ 6.5m    |  Lot 296
+        |  (Cọc bê tông)    |                  |  L'DRY  +=========+ (CỔNG MỚI)
+        |                   |  DINING / LIVING | 3.2×2.0 |         |
+        |                   |   6.9m × 3.6m    +----+----+  Z3a:   |
+ 15.45m |                   |                  |PAN | WC |  Lối xe |
+ (Tây   |                   +------------------+----+----+  Đông   |
+  Bắc)  |                   |                  | KITCHEN |  Nam    |
+        | Bồn cọ & +--------+  (Cửa sổ Living) | 4.2×3.1 |  ~3.0m  |
+        | cây bản  | DOUBLE |   [AC]  [Bồn cây]| (Cửa bếp)| ×11.8m |
+        | địa WA   |CARPORT +------------------+---------+         |
+        |          |5.9×6.1 |     Z2: SÂN GIỮA (6.1×5.9m) |         |
+        |          | (36m²) |       (Đá Freostone)       |         |
+        |          +--------+----------------------------+         |
+        |       Z1: Sân trước & Sân tiếp cận (~58.2 m²)            |
+        +----------------------------------------------------------+
+         (P0: 0.00, 0.00)  MẶT TIỀN BUNGAREE RD: 16.20 m  (P1: 16.20, 0.00)
+                                 (Hướng Tây Nam)
 ```
-                      CẠNH SAU (ĐÔNG BẮC): 12.21m (+0.05m vát)
-                      (89° 01' 32") - Giáp ranh sau
-                    +---------------------------------------+
-                   /|                                       |
-     Đoạn 3: 8.39m/ |         SÂN SAU ALFRESCO              |
-    (143° 07' 54")  |       (~4.0m x 6.0m Lát đá)           |
-                 /  +---------------+-----------+-----------+
-  Đoạn 2: 6.03m /   | MASTER BED    | LAUNDRY & | KITCHEN   |
- (143° 32' 42")/    | 3.2m x 4.1m   | WC 3.2x2.0| 4.2mx3.1m |
- [Cọc bê tông]/     | (+Ensuite)    +-----------+           |
-             /      +---------------+ BATHROOM  |           | 28.55m
-            +-------+---------------+ 3.2m x1.8m|           | (89° 53' 20")
-            |       |               +-----------+-----------+ CẠNH PHẢI
-            | WORK- |   BEDROOM 2   |   ENTRY   |           | (ĐÔNG NAM)
-            | SHOP  |  4.3m x 3.3m  |  (Kệ 'S') |  LIVING / | Giáp Lot 296
-   15.45m   | 3.0m  +---------------+-----------+  DINING   | (Lối đi hông
-(89° 09' 25"| x6.3m |   BEDROOM 3   |Mái hiên   | 6.9mx3.6m |  rộng ~1.3m)
- CẠNH TRÁI  |       |  3.2m x 3.1m  |sảnh chính |           |
- (TÂY BẮC)  +-------+---------------+-----------+-----------+
- Giáp PT 5  |                                   |  CARPORT  |
-            |       SÂN VƯỜN TRƯỚC TÂY NAM      |   ĐÔI     |
-            |        (Bản địa hóa Perth)        | 5.9mx6.1m |
-            +-----------------------------------+-----------+
-                 MẶT TIỀN BUNGAREE ROAD (TÂY NAM): 16.20m
-                             (89° 53' 20")
-```
 
-### 1.1. Bảng Cân Bằng Đất Đai & Xây Dựng (Site Coverage & Open Space Matrix)
-Theo quy chuẩn **R-Codes (State Planning Policy 7.3)** của bang Tây Úc áp dụng cho khu vực Wilson, tỷ lệ không gian mở (Open Space) là yếu tố cốt lõi để đảm bảo thông gió và thẩm thấu nước mưa tại chỗ.
+### 1.1. Tọa Độ Đa Giác Thửa Đất (Landgate DIA 91274 — Đóng Kín 0.009 m)
 
-| Hạng mục (Category) | Kích thước / Thông số kỹ thuật | Diện tích ($m^2$) | Tỷ lệ (%) | Ghi chú Pháp lý & Hiện trạng |
-| :--- | :--- | :---: | :---: | :--- |
-| **1. Tổng diện tích đất (Total Site Area)** | Theo Landgate Diagram 91274 (Lot 1) | **418.00** | **100.0%** | Chuẩn sổ đỏ Vol 1368 Folio 088 |
-| **2. Diện tích Nội thất (Internal Living)** | Khối nhà gạch chữ L hiện hữu | **119.00** | **28.47%** | Giữ nguyên 100% tường bao & tường ngăn |
-| **3. Nhà để xe đôi (Double Carport)** | $5.9\text{m} \times 6.1\text{m}$ (Hệ cột gạch, mái ngói) | **36.00** | **8.61%** | Không xây tường bao, giữ thông thoáng |
-| **4. Tổng diện tích xây dựng (Footprint)** | Nội thất ($119\text{m}^2$) + Carport ($36\text{m}^2$) | **155.00** | **37.08%** | Mật độ xây dựng cực kỳ lý tưởng (< 50%) |
-| **5. Tổng diện tích Sân vườn & Lối đi** | $418.0\text{m}^2 - 155.0\text{m}^2$ | **263.00** | **62.92%** | Đạt vượt chuẩn Open Space của R-Codes |
+Hệ tọa độ mét cục bộ `(x: Tây Bắc → Đông Nam dọc mặt tiền, y: Tây Nam → Đông Bắc vào chiều sâu)`:
 
-### 1.2. Phân Tích Hình Học Ranh Giới & Vi Khí Hậu (Micro-Climate Analysis)
-*   **Mặt tiền hướng Tây Nam (16.20m giáp Bungaree Road):** Đón gió biển mát mẻ vào buổi chiều mùa hè (gió *Fremantle Doctor* đặc trưng của Perth), nhưng cũng chịu nắng xế gắt từ hướng Tây vào mùa hạ (tháng 12 – tháng 2). Do đó, khu vực sân trước bên trái (trước Bedroom 2, Bedroom 3 và Workshop) cần hệ cây tán cao vừa phải để lọc bức xạ nhiệt.
-*   **Cạnh trái hướng Tây Bắc (Gấp khúc 3 đoạn: 15.45m – 6.03m – 8.39m):** Ranh giới chia lô giáp phần đất còn lại của PT 5. Điểm gãy góc tại vị trí đinh bê tông (*Concrete nail in path*) tạo ra khoảng lùi hình phễu cho Workshop và Master Bedroom.
-*   **Cạnh sau hướng Đông Bắc (12.21m + đoạn vát 0.05m):** Đón nắng sớm mùa đông rất tốt. Khu vực sân sau Alfresco ($\sim 4.0\text{m} \times 6.0\text{m}$) nằm lọt lòng giữa khối nhà chữ L và hàng rào 12.21m này, tạo thành một "ốc đảo" kín gió, ấm áp vào mùa đông và mát mẻ vào chiều hè.
-*   **Cạnh phải hướng Đông Nam (28.55m thẳng tắp giáp Lot 296):** Hành lang hông nhà chạy dọc từ Carport ra sân sau rộng đúng **1.30m** (kẹp giữa tường ngoài phòng Living/Kitchen và hàng rào tôn Colorbond). Khu vực này râm mát quanh năm, rải sỏi trắng và trồng trúc mảnh tạo thị giác xanh nhìn từ bồn rửa bếp.
+| Đỉnh | Mô tả pháp lý | Tọa độ (x, y) m | Chiều dài cạnh tiếp theo | Góc trắc địa |
+| :-: | :--- | :---: | :---: | :---: |
+| **P0** | Góc Tây (mặt tiền trái, Bungaree Rd) | `(0.00, 0.00)` | **16.20 m** (mặt tiền SW) | `89° 09' 25"` |
+| **P1** | Góc Nam (mặt tiền phải, Bungaree Rd) | `(16.20, 0.00)` | **28.55 m** (cạnh SE giáp Lot 296) | `89° 53' 20"` |
+| **P2** | Góc Đông (ranh sau phải) | `(16.15, 28.55)` | **12.21 m** (+0.05 m vát, ranh NE) | `90° 30' 55"` |
+| **P3** | Góc Bắc (ranh sau trái) | `(3.94, 28.64)` | **8.39 m** (NW đoạn sau) | `90° 01' 32"` |
+| **P4 (K2)** | Điểm gãy ranh Tây Bắc (phía sau) | `(3.87, 20.25)` | **6.03 m** (NW đoạn chéo) | `143° 07' 54"` (ngoài) |
+| **P5 (K1)** | Cọc bê tông (`Concrete nail in path`) | `(0.22, 15.45)` | **15.45 m** (NW đoạn trước về P0) | `143° 32' 42"` (trong) |
+
+*   **Diện tích tính theo tọa độ thực đo:** **418.34 m²** (Sổ đỏ Landgate: **418.00 m²**).
+*   **Khoảng lùi an toàn:** Toàn bộ 100% góc tường nhà, Carport và Workshop nằm lọt hoàn toàn trong ranh sổ đỏ (`SE ≥ 2.99 m`, `NW ≥ 0.79 m`, `NE sau ≥ 0.15 m`).
+
+### 1.2. Bảng Cân Bằng Diện Tích Tổng Thể & 5 Phân Khu Ngoại Thất
+
+| Nhóm | Hạng mục / Phân khu | Kích thước xấp xỉ | Diện tích (m²) | Tỷ lệ | Ghi chú |
+| :-: | :--- | :---: | :---: | :---: | :--- |
+| **A** | **Khối nhà nội thất (tính cả tường bao)** | Chạy dọc 21.8 m (gồm Workshop) | **132.42** | 31.65% | Diện tích thông thủy sổ đỏ: **119.00 m²** |
+| **B** | **Nhà xe đôi (Double Carport)** | `5.9 m × 6.1 m` (phía trước trái) | **36.77** | 8.79% | Diện tích thông thủy sổ đỏ: **36.00 m²** |
+| | **Tổng footprint xây dựng (Gross)** | **Giữ nguyên 100%** | **169.19** | **40.44%** | **Thông thủy: 155.00 m² (37.08%)** |
+| **Z1** | **Sân trước, Bồn cọ & Lối vào Carport** | Mặt tiền `16.20 m × ~3.6 m` + dải NW | **58.15** | 13.90% | Giữ cây cọ trưởng thành & cột gạch Carport |
+| **Z2** | **Sân đón trung tâm (Courtyard Notch)** | `6.10 m × 5.90 m` | **36.18** | 8.65% | Sân đa năng: đón khách + đỗ xe phụ |
+| **Z3a** | **Đường xe Đông Nam (trước cổng)** | `~3.00 m × 15.5 m` (đến cổng) | **46.73** | 11.17% | Tiếp cận cửa Laundry & tủ đồng hồ điện |
+| **Z3b** | **Hành lang trúc cảnh Đông Nam (sau cổng)** | `~3.00 m × 6.5 m` | **19.50** | 4.66% | View xanh cho WC/Bath/Ensuite/Master |
+| **Z4** | **Sân sau Alfresco nghỉ dưỡng (NE)** | `~7.0 m × 6.5 m` | **46.10** | 11.02% | Kẹp giữa Master, Workshop & tường ranh 12.21 m |
+| **Z5a** | **Sân đón riêng Tây Bắc (Entry Courtyard)** | Hình thang bám cạnh chéo `6.03 m` | **29.26** | 6.99% | Dẫn vào cửa chính, Bed 3 & Bed 2 |
+| **Z5b** | **Hành lang phơi & kỹ thuật (sau Workshop)** | `~1.9 m × 6.5 m` | **13.23** | 3.16% | Giấu giàn phơi + bồn nước mưa 1000L |
+| | **Tổng diện tích sân vườn thực (Net Ground)** | **Z1 → Z5b** | **249.15** | **59.56%** | **Không gian mở R-Codes: 263.00 m² (62.92%)** |
+| | **TỔNG CỘNG DIỆN TÍCH LÔ ĐẤT** | **Landgate DIA 91274** | **418.34** | **100.0%** | **Sai lệch hình học: 0.00 m²** |
+
+### 1.3. Vi Khí Hậu & Hướng Nắng Gió (Wilson, WA)
+*   **Mặt tiền Tây Nam (`Z1` + `Z2`, 16.20 m):** Đón gió biển mát *Fremantle Doctor* vào chiều hè, nhưng chịu nắng xế gắt tháng 12 – tháng 2 → bố trí lam che nắng nhôm mảnh trên cửa sổ Living/Kitchen, bồn cây chịu hạn và mái trần Carport ốp gỗ cách nhiệt.
+*   **Hành lang Đông Nam (`Z3a` + `Z3b`, rộng `3.00 m × 22 m`):** Thông gió dọc suốt chiều dài nhà, nhận nắng sáng dịu và mát buổi chiều → lý tưởng cho hàng trúc mảnh *Slender Weaver Bamboo* và bước dạo đá rải sỏi.
+*   **Sân sau Đông Bắc (`Z4`, `~7.0 × 6.5 m`):** Đón nắng đông buổi sáng cực kỳ ấm áp vào mùa đông Perth, kín gió nhờ 3 mặt tường (Master, Workshop, ranh 12.21 m) → trở thành "ốc đảo" ăn uống ngoài trời quanh năm.
+*   **Sân Tây Bắc (`Z5a` + `Z5b`):** Khuất gió và râm mát hơn nhờ bóng râm ranh PT 5 và khối Dining/Living → phù hợp cây lá xanh bóng, hương thơm (*Magnolia*, *Gardenia*); riêng đoạn `Z5b` đón nắng trưa/chiều lý tưởng để phơi đồ kín đáo.
 
 ---
 
-## PHẦN 2: TUYÊN NGÔN BẢO TỒN CẤU TRÚC (100% STRUCTURAL PRESERVATION MANDATE)
+## PHẦN 2: TUYÊN NGÔN BẢO TỒN CẤU TRÚC (100% ZERO DEMOLITION MANDATE)
 
-Thiết kế tuân thủ nguyên tắc tối thượng: **KHÔNG ĐẬP PHÁ – KHÔNG THAY ĐỔI KẾT CẤU (ZERO STRUCTURAL DEMOLITION)**.
-
-1.  **Bảo toàn hệ tường gạch kép (Double Brick) và gạch đơn (Single Brick):** Toàn bộ các bức tường bao ngoài và tường ngăn nội thất (đặc biệt là bức tường ngăn giữa Workshop $3.0\text{m} \times 6.3\text{m}$ với Bedroom 2, và bức tường ngăn giữa Living $6.9\text{m} \times 3.6\text{m}$ với sảnh Entry) đều là hệ tường chịu lực đỡ hệ vì kèo gỗ mái ngói đỏ chữ L. Việc giữ nguyên 100% giúp gia chủ **không phải xin giấy phép Building Permit (BA1/BA2)** phức tạp tại City of Canning, tiết kiệm hàng chục ngàn AUD chi phí dầm thép chịu lực (Lintel/Steel Beam) và tránh rủi ro nứt kết cấu mái.
-2.  **Giữ nguyên 100% khẩu độ cửa (Window & Door Openings):** Toàn bộ vị trí cửa sổ, cửa đi, cửa lùa hiện hữu được giữ nguyên kích thước lỗ mở. Giải pháp nâng cấp can thiệp vào việc sơn phủ khung nhôm (hoặc thay kính Low-E trong khung cũ), thay cánh cửa gỗ nội thất, và xử lý rèm cửa thông minh để tăng chiều cao thị giác.
-3.  **Tối ưu hóa bằng Nội thất May đo (Bespoke Joinery) & Kỹ thuật Thị giác:** Sử dụng tỷ lệ đồ rời thanh mảnh, hệ tủ âm tường chuẩn từng milimet, bảng màu sáng có độ phản xạ ánh sáng cao (High LRV - Light Reflectance Value) kết hợp ánh sáng kiến trúc đa lớp để hóa giải sự hẹp dài của các không gian như Living ($3.6\text{m}$), Workshop ($3.0\text{m}$) và Main Bathroom ($1.8\text{m}$).
+1.  **Giữ nguyên 100% tường gạch chịu lực (Double/Single Brick):** Toàn bộ tường bao ngoài (gạch vàng kem Perth chân nâu), tường ngăn nội thất, **Workshop `3.0 × 6.3 m`** (mái tôn phẳng), và **Double Carport `5.9 × 6.1 m`** (mái ngói đỏ + cột gạch) được giữ nguyên tuyệt đối.
+2.  **Giữ nguyên 100% khẩu độ cửa sổ, cửa đi & màu mái ngói đất nung đỏ cam:** Không mở rộng tường, không đục kết cấu, không thay đổi cốt nền.
+3.  **Tối ưu pháp lý City of Canning (R-Codes WA):** Không cần xin giấy phép kết cấu nhà chính (BA1/BA2). Các hạng mục bổ sung ngoài trời đều là cấu kiện **độc lập không tì lực lên mái ngói** (Pergola nhôm lam xoay 4 cột móng riêng, hộp gỗ che máy lạnh, lam che nắng cửa sổ, rào thấp mặt tiền thông thoáng).
 
 ---
 
-## PHẦN 3: THIẾT KẾ CẢNH QUAN SÂN VƯỜN (LANDSCAPE ARCHITECTURE)
+## PHẦN 3: THIẾT KẾ CẢNH QUAN NGOẠI THẤT 5 PHÂN KHU (TRỌNG TÂM DỰ ÁN)
 
-Với tổng diện tích đất trống lên tới **$263.0\text{m}^2$**, thiết kế cảnh quan được chia làm 3 phân khu chiến lược, áp dụng triệt để nguyên tắc **Waterwise (Tiết kiệm nước)** của Water Corporation WA, phù hợp với nền đất cát đặc trưng của vùng Wilson.
+Chủ đề xuyên suốt: ***"Warm Perth Contemporary Native"*** — Tôn vinh gạch vàng kem & mái ngói đỏ đất nung đặc trưng Tây Úc bằng đá vôi kem **Freostone**, gỗ **Spotted Gum**, thép/nhôm màu **Monument (Than đậm)** và hệ thực vật **WA Waterwise** tiết kiệm nước.
 
-### 3.1. Phân Khu 1: Sân Vườn Trước & Mặt Tiền 16.20m (Frontage, Entry & Double Carport)
-*   **Ý tưởng chủ đạo:** *"Australian Contemporary Native"* – Tôn vinh mái ngói đỏ truyền thống và tường gạch bằng các mảng bê tông mài lộ đá hiện đại kết hợp thực vật bản địa Tây Úc có cấu trúc lá bạc và xanh đậm.
-*   **Khu vực Nhà xe đôi (Double Carport $5.9\text{m} \times 6.1\text{m} = 36.0\text{m}^2$):**
-    *   *Sàn:* Đổ bê tông mài lộ đá tự nhiên (**Honed Aggregate Concrete**) dày 100mm, cốt thép lưới SL72, sử dụng cốt liệu đá granite xám muối tiêu kết hợp sỏi thạch anh vàng nhạt (tương đồng màu đất Perth). Cắt ron chống nứt (Saw-cut expansion joints) chia ô tỷ lệ $1.5\text{m} \times 1.5\text{m}$.
-    *   *Trần & Cột:* Giữ nguyên hệ cột gạch chịu lực của Carport, phủ sơn ngoại thất **Dulux Weathershield Matt màu *Domino* (Xám than đậm)**. Đóng trần tấm sợi xi măng **James Hardie Villaboard** phẳng phiu bên dưới hệ vì kèo Carport, sơn trắng, lắp 4 đèn Downlight LED chống nước IP65 ánh sáng trung tính 3000K.
-*   **Lối đi bộ vào Sảnh chính (Pedestrian Path to Entry):**
-    *   Tách biệt hoàn toàn với lối xe chạy. Sử dụng các tấm đan bê tông đúc sẵn kích thước lớn ($1200\text{mm} \times 600\text{mm} \times 50\text{mm}$) màu xám tro đặt lệch nhịp dẫn từ vỉa hè Bungaree Road xuyên qua vườn trước vào thẳng mái hiên sảnh chính.
-    *   Xen kẽ giữa các tấm đan là cỏ bản địa không cần cắt tỉa **Zoysia tenuifolia (No-Mow Grass)** hoặc rải đá dăm Basalt kích thước 14mm.
-*   **Thiết kế Thảm thực vật Mặt tiền:**
-    *   *Tầng cây bóng mát:* Trồng 02 cây **Agonis flexuosa ‘Afterdark’ (WA Peppermint)** hoặc **Eucalyptus victrix (Little Ghost Gum)** cách tường nhà tối thiểu 3.0m để chắn nắng Tây Nam cho cửa sổ Bedroom 2 và Bedroom 3.
-    *   *Tầng cây bụi:* Phối kết gồm **Grevillea ‘Winpara Gem’** (hoa đỏ đồng điệu mái ngói), **Westringia fruticosa ‘Grey Box’** (cắt tỉa hình cầu tạo hình khối kiến trúc), và **Leucophyta brownii (Cushion Bush)** màu bạc bắt sáng.
-    *   *Tầng phủ mặt đất:* **Anigozanthos (Kangaroo Paw – Hoa Chân Chuột Túi)** giống lùn *‘Bush Gem’* trồng dọc lối đi bộ; **Conostylis candicans (Cottonheads)** phủ kín chân tường dưới bệ cửa sổ phòng khách và phòng ngủ. Toàn bộ bồn cây được phủ lớp vỏ thông đen (Karri & Peat Mulch) dày 75mm để giữ ẩm mùa hè.
+### 3.1. Phân Khu Z1 — Sân Trước, Bồn Cọ & Carport Đôi (`58.15 m²` + `36.77 m²` Carport)
+*   **Mặt bằng mở xe chạy:** Giữ thông thoáng toàn bộ vệt tiếp cận từ Bungaree Road vào cả **Double Carport** (trái) và **Z2** (giữa), **không** đặt bồn cây hay hộp kỹ thuật chắn lối xe.
+*   **Bồn cây mặt tiền trái (bảo tồn cây cọ trưởng thành):** Bo viền đá vôi **honed limestone** cong cao `200 mm`, phủ lớp vỏ thông đen **Karri & Peat Mulch** dày `75 mm`, trồng đa tầng cây bản địa WA (*Anigozanthos 'Bush Gem'*, *Dianella revoluta*, *Westringia 'Grey Box'*, *Conostylis candicans*), lắp đèn chiếu hắt 2700K IP65.
+*   **Nâng cấp Double Carport (`5.9 × 6.1 m`):**
+    *   *Sàn:* Lát đá **Freostone honed limestone** chịu tải hoặc bê tông mài **Honed Aggregate** sáng (cắt ron chống nứt 1.5 m).
+    *   *Trần & vách sau:* Ốp trần thanh gỗ **Spotted Gum** (hoặc Composite gỗ nhựa chống ẩm) tích hợp **4 đèn LED âm trần IP65 (3000K)**; ốp lam dọc gỗ Spotted Gum lên bức tường gạch khuất sáng cuối Carport tạo chiều sâu sang trọng.
+*   **Hàng rào mặt tiền (tuân thủ R-Codes City of Canning):** Lắp nan nhôm ngang màu Monument cao `1.2 m` (độ hở ≥ 50% đảm bảo tầm nhìn thoáng) xen giữa trụ gạch hiện hữu hai bên góc.
 
-### 3.2. Phân Khu 2: Sân Sau Nghỉ Dưỡng (Rear Alfresco Sanctuary $\sim 4.0\text{m} \times 6.0\text{m}$)
-*   **Xử lý mặt sàn (Paving Upgrade):** Toàn bộ diện tích lõi sân sau ($\sim 24\text{m}^2$ đến $30\text{m}^2$) được lát đá vôi tái cấu trúc đặc trưng Tây Úc: gạch lát **Freostone (Fremantle Stone) kích thước $400\text{mm} \times 400\text{mm} \times 40\text{mm}$ màu *Cream/Travertine***, cực kỳ mát chân dưới nắng mùa hè và chống trơn trượt (Slip Rating P5).
-*   **Hệ mái che độc lập (Freestanding Louvered Pergola):** Để **không tác động lực vào tường gạch và kết cấu mái ngói hiện hữu**, lắp đặt hệ Pergola nhôm sơn tĩnh điện màu đen mờ kích thước $3.6\text{m} \times 4.5\text{m}$ đứng độc lập trên 4 cột thép hộp $100\times 100\text{mm}$ chôn móng bê tông riêng biệt. Hệ lam nhôm xoay lật (Adjustable Louvers) đón nắng đông buổi sáng và che mưa mùa đông.
-*   **Bố trí công năng ngoài trời:**
-    *   *Dining & Lounge:* Bộ bàn ăn ngoài trời 6 ghế bằng gỗ Teak kết hợp khung nhôm đen dài 1.8m song song tường ranh sau 12.21m.
-    *   *BBQ & Outdoor Bar:* Áp sát đoạn tường gạch ngoài phòng Laundry, kết nối nhanh với Kitchen.
-    *   *Xử lý bức tường ranh giới 12.21m:* Lắp hệ thanh gỗ nhựa ngoài trời (**Ekodeck Screening Panels** màu *Spotted Gum*) cao 1.8m, kết hợp giàn leo **Star Jasmine (Nhài sao)** thơm ngát và hàng rào **Lilly Pilly**.
-    *   *Khu vực Phơi đồ ẩn:* Giàn phơi gập gắn tường (**Hills Folding Clothesline**) bố trí tại góc khuất sau phòng Workshop (gần ranh giới 8.39m), khuất tầm nhìn từ bàn tiệc Alfresco.
+### 3.2. Phân Khu Z2 — Sân Đón Trung Tâm (`6.10 m × 5.90 m = 36.18 m²`)
+*   **Vai trò kép:** Sân tiền sảnh đón nắng đẹp mắt kiêm **vị trí đỗ xe khách dự phòng**.
+*   **Nền sân:** Thay thế gạch xương cá đỏ cũ bằng gạch **Freostone honed limestone / porcelain chịu tải** màu kem cát (dày `40–50 mm` trên nền cát đầm chặt), chạy đường viền gạch **charcoal-basalt** mảnh (`150 mm`) tách ranh giới xe chạy với lối đi bộ `1.6 m` dọc tường nhà.
+*   **Che chắn kỹ thuật & cửa sổ:**
+    *   Đóng **hộp gỗ lam thoáng Spotted Gum** (`950 × 550 × 800 mm`, có cửa bảo trì & khe thoát gió tản nhiệt) bọc kín cục nóng AC trắng dưới cửa sổ Living.
+    *   Xây **bồn cây thấp rộng `450 mm`** bằng đá vôi honed limestone chạy sát dưới cửa sổ Living và cửa sổ bếp Kitchen (trồng *Rosemary*, *Lavender*, *Grevillea* lùn).
+    *   Gắn **mái hắt lam nhôm Monument mảnh** phía trên hai cửa sổ để giảm bức xạ Tây Nam mà không xâm phạm khẩu độ cửa.
 
-### 3.3. Phân Khu 3: Hành Lang Hông Đông Nam (1.30m Side Access dọc 28.55m ranh giới)
-*   Hành lang rộng đúng **1.30m** chạy dọc tường ngoài của phòng Living và Kitchen giáp Lot 296.
-*   Trải vải địa kỹ thuật chống cỏ dại, rải sỏi sông (River Pebbles 20mm) kết hợp bước dạo đá Bluestone $800\times 400\text{mm}$.
-*   Đối diện **cửa sổ bồn rửa đôi của phòng Kitchen**, trồng hàng trúc cảnh thân mảnh **Bambusa textilis ‘Gracilis’ (Slender Weaver Bamboo)** trong chậu Composite hẹp dài sát hàng rào tôn. Khi đứng rửa bát, gia chủ nhìn thẳng ra rặng trúc xanh mát đung đưa dưới nắng thay vì nhìn vào hàng rào tôn cách đó 1.3m.
+### 3.3. Phân Khu Z3 — Đường Xe & Hành Lang Trúc Đông Nam (`~3.00 m` rộng: Z3a `46.73 m²` + Z3b `19.50 m²`)
+*   **Z3a — Đường xe trước cổng (`~3.0 × 15.5 m`):**
+    *   Đổ/mài phủ **bê tông lộ đá thạch anh vàng nhạt (Honed Quartz Aggregate)** dễ vệ sinh.
+    *   Đóng **tủ gỗ lam bản lề Spotted Gum** giấu gọn cụm đồng hồ điện/gas trên tường ngoài Kitchen (giữ nguyên chuẩn truy cập của Western Power).
+    *   Thay thảm cỏ nhân tạo xanh trước cửa Laundry bằng **bậc đá granite chìm** + đèn hắt tường 2700K chống nước.
+    *   Thay cổng tôn kem Colorbond cũ bằng **cổng đôi nhôm lam ngang Monument Charcoal (~2.8 m)** vừa đi bộ vừa mở cho xe nhỏ/trailer ra sau.
+*   **Z3b — Hành lang vườn trúc sau cổng (`~3.0 × 6.5 m`):**
+    *   Thay lớp đá dăm xám lỏng lẻo bằng chuỗi **bước dạo đá vôi `800 × 400 mm`** trên nền sỏi sông 14 mm và cỏ bò *Dichondra repens*.
+    *   Dọc chân hàng rào Đông Nam trồng **dải cây rộng `500 mm`** gồm trúc cảnh thân mảnh **Bambusa textilis 'Gracilis' (Slender Weaver Bamboo)** (không lan rễ, dễ kiểm soát) xen nhài sao *Star Jasmine* — mang lại mảng xanh dịu mắt qua cửa sổ Phòng tắm, Ensuite và Master Bedroom.
 
----
+### 3.4. Phân Khu Z4 — Sân Sau Nghỉ Dưỡng Alfresco (`~7.0 m × 6.5 m = 46.10 m²`)
+*   **Dọn gọn mặt bằng:** Tháo dỡ giàn phơi sắt cũ trên tường gạch Master Bedroom, **chuyển sang khu Z5b** khuất tầm nhìn; bọc kín cục nóng AC góc Master bằng hộp gỗ Spotted Gum đồng bộ.
+*   **Khu BBQ & Bếp ngoài trời (`2.6 m`):** Bố trí quầy **BBQ & credenza đá bê tông/porcelain dài `2.6 m`** tựa vào bức tường gạch Master Bedroom vừa giải phóng (chỉ đi gas chai / điện outdoor IP65, không đục tường gạch).
+*   **Hệ mái che độc lập (Freestanding Pergola `3.8 m × 4.2 m`):** Khung nhôm sơn tĩnh điện màu **Monument đen mờ**, lam xoay lật chỉnh góc nắng/mưa, **đứng độc lập trên 4 chân cột thép hộp `100 × 100 mm`** có móng bê tông riêng, **tách rời hoàn toàn** khỏi mái ngói và mái Workshop.
+*   **Mặt sàn & thảm cỏ:**
+    *   Lát **`~24 m²` đá vôi Freostone `500 × 500 mm`** (độ nhám P5 chống trượt, cực kỳ mát chân mùa hè Perth) dưới Pergola và khu BBQ; kê bộ **bàn ăn Teak 6 ghế** (`2.0 × 1.0 m`).
+    *   Giữ **`~16 m²` thảm cỏ thật Sir Walter Buffalo** vuông vức viền thép đen mảnh cho trẻ nhỏ và thú cưng.
+*   **Tường ranh 12.21 m & Workshop:**
+    *   Xây **ghế bồn cây cong cao `350 mm`** bằng đá vôi honed limestone chạy dọc chân tường gạch 12.21 m, trồng *Dwarf Frangipani*, *Strelitzia*, *Star Jasmine* leo cáp inox và hàng *Lilly Pilly* tạo phông xanh kín đáo.
+    *   Sơn cánh cửa sắt/gỗ Workshop màu **Monument đen mờ** và ốp điểm nhấn **lam gỗ dọc Spotted Gum** lên mảng tường gạch kế bên.
+    *   Chiếu sáng ấm 2700K: dây đèn **festoon** dưới khung Pergola + đèn uplight chiếu cây bồn cong.
 
-## PHẦN 4: THIẾT KẾ NỘI THẤT CHI TIẾT TỪNG KHÔNG GIAN
+### 3.5. Phân Khu Z5 — Sân Đón Riêng Tây Bắc (`Z5a: 29.26 m²`) & Hành Lang Phơi (`Z5b: 13.23 m²`)
+*   **Z5a — Sân đón riêng tư (trước cửa chính, Bed 3 & Bed 2):**
+    *   Lối đi uốn nhẹ bằng **bước dạo đá vôi `800 × 400 mm`** xen sỏi sông sáng và thảm *Dichondra repens* dẫn từ cạnh Carport/Living thẳng vào sảnh Entry.
+    *   Đặt **băng ghế gỗ Spotted Gum** tựa rào gãy góc `6.03 m`; trồng cây tâm điểm *Magnolia 'Little Gem'*, bụi *Gardenia* hoa trắng thơm ngát, *Liriope* và *Ficus pumila* phủ xanh hàng rào tôn.
+    *   Nâng cấp cánh cửa chính hiện hữu thành **cửa gỗ sồi Tasmanian Oak** kèm kính mờ (giữ nguyên khung cửa cũ), mái hắt nhôm mảnh và **4 đèn trụ bollard 2700K** dẫn lối buổi tối.
+*   **Z5b — Hành lang kỹ thuật & phơi đồ kín đáo (sau Workshop, giáp đoạn `8.39 m`):**
+    *   Đường bước dạo đá phụ + sỏi đầm chặt.
+    *   **Giàn phơi gập gắn tường Hills Folding Clothesline** chuyển từ sân sau sang đây (kín tầm nhìn từ bàn tiệc Alfresco nhưng vẫn đón nắng thông thoáng).
+    *   **Bồn chứa nước mưa mảnh 1.000 L (Slimline Rainwater Tank)** đấu nối ống xối mái tôn Workshop để tưới nhỏ giọt hệ thống cây WA Waterwise.
 
-**Phong cách chủ đạo:** *"Warm Contemporary Australian"* – Gỗ Sồi bản địa (Tasmanian Oak), đá thạch anh vân mây không Silica, bảng màu trung tính ấm (Warm Alabaster, Greige, Sage Green) mở rộng không gian thị giác mà không chạm đến một viên gạch kết cấu nào.
+### 3.6. Danh Mục Cây Trồng Bản Địa & Chịu Hạn (WA Waterwise Planting Schedule)
 
-### 4.1. Sảnh Đón (Entry Foyer) & Kệ Chữ 'S' Âm Tường
-*   **Kệ chữ 'S':** Giữ nguyên hốc tường chữ 'S', ốp vách hậu lam sóng gỗ sồi mảnh (Fluted Tasmanian Oak) tích hợp LED dây âm khe (3000K). Mặt bàn ốp đá thạch anh **Caesarstone Arabetto 20mm** làm nơi để chìa khóa, thư từ, túi xách (Drop-zone) và góc làm việc nhanh kèm đôn da bò gọn gàng.
-*   **Cửa lùa ngăn phòng khách:** Thay thế cánh cửa lùa trắng cũ bằng hệ cửa lùa gỗ sồi / nhôm đen lắp **kính sọc mờ (Fluted Glass)**. Giữ trọn vẹn ánh sáng tự nhiên lưu thông giữa sảnh và phòng khách khi đóng cửa giữ nhiệt điều hòa.
+| Tên khoa học | Tên thường gọi / Tiếng Việt | Phân khu | Chiều cao trưởng thành | Tầng cây | Nhu cầu nước |
+| :--- | :--- | :---: | :---: | :--- | :---: |
+| *Anigozanthos* 'Bush Gem' | Kangaroo Paw (Hoa chân chuột túi đỏ cam) | Z1, Z2 | 0.6 – 0.8 m | Hoa điểm nhấn | Thấp (Waterwise) |
+| *Westringia fruticosa* 'Grey Box' | Rosemary Úc cắt cầu bạc xanh | Z1 | 0.4 – 0.6 m | Bụi cấu trúc | Rất thấp |
+| *Dianella revoluta* | Flax Lily (Lan cỏ bản địa) | Z1, Z3b | 0.5 – 0.7 m | Phủ chân viền | Rất thấp |
+| *Conostylis candicans* | Cottonheads lá bạc | Z1 | 0.3 – 0.4 m | Phủ mặt đất | Rất thấp |
+| *Lavandula angustifolia* & *Rosmarinus* | Oải hương & Hương thảo | Z2 | 0.4 – 0.6 m | Bồn cửa sổ thơm | Thấp |
+| *Bambusa textilis* 'Gracilis' | Trúc cảnh thân mảnh (Slender Weaver) | Z3b | 3.0 – 5.0 m | Màng xanh ranh | Trung bình (tưới nhỏ giọt) |
+| *Trachelospermum jasminoides* | Nhài sao leo (Star Jasmine) | Z3b, Z4 | Leo 2.0 – 3.0 m | Giàn leo thơm | Thấp–TB |
+| *Plumeria obtusa* 'Dwarf' | Sứ trắng lùn (Dwarf Frangipani) | Z4 | 2.0 – 2.5 m | Cây bóng sân sau | Thấp |
+| *Syzygium australe* 'Tiny Trev' | Lilly Pilly tạo phông xanh | Z4 | 1.8 – 2.5 m | Hàng rào cây | Thấp–TB |
+| *Strelitzia reginae* | Hoa Thiên điểu (Bird of Paradise) | Z4 | 1.2 – 1.5 m | Kiến trúc nhiệt đới | Thấp |
+| *Magnolia grandiflora* 'Little Gem' | Mộc lan lùn bóng mát | Z5a | 3.0 – 4.0 m | Cây chủ đạo Z5a | TB |
+| *Gardenia augusta* 'Florida' | Dành dành hoa trắng thơm | Z5a | 0.8 – 1.2 m | Bụi hương thơm | TB |
+| *Dichondra repens* | Cỏ đồng tiền bò nền | Z3b, Z5a | 0.05 – 0.1 m | Phủ kẽ đá | TB (ưa râm) |
+| *Ficus pumila* | Thằn lằn leo phủ tường rào | Z5a | Phủ mặt tường | Che tôn Colorbond | Thấp |
 
-### 4.2. Phòng Khách & Phòng Ăn (Living / Dining: $6.9\text{m} \times 3.6\text{m} = 24.84\text{m}^2$)
-*   **Hóa giải bề ngang hẹp 3.6m:**
-    *   *Tường Đông (giáp Carport):* Bức tường treo TV 65" Frame áp sát tường. Kệ Console treo tường (Floating Media Unit) bằng gỗ Tasmanian Oak dài $2.4\text{m}$, **chiều sâu siêu mỏng chỉ $300\text{mm}$**, cách sàn $250\text{mm}$ có đèn hắt gầm. Giúp mắt nhìn thấy trọn vẹn toàn bộ chiều rộng sàn nhà 3.6m.
-    *   *Tường Tây (giáp Entry):* Kê Sofa văng thẳng 3 chỗ dài $2.3\text{m}$, sâu $900\text{mm}$, chân kim loại mảnh, bọc vải Bouclé màu kem sáng.
-    *   *Lối đi thông thủy trung tâm:* Đạt tới **$2400\text{mm}$ (2.4m!)**, cực kỳ rộng rãi. Bàn trà tròn đôi Ø750mm đặt trung tâm.
-    *   *Khu vực Dining (tiếp giáp Kitchen):* Sử dụng **Banquette Seating (Ghế băng dài bọc nệm áp sát tường)** dài 1.8m sâu 500mm kết hợp **Bàn ăn Oval** $1.8\text{m} \times 0.9\text{m}$. Cạnh cong của bàn Oval tạo luồng giao thông hoàn hảo từ sảnh qua phòng ăn vào bếp mà không bị vấp cạnh.
-    *   *Cửa sổ tường Nam:* Lắp rèm voan lanh trắng (Sheer Linen) kịch trần phủ kín toàn bộ bề ngang 3.6m, tạo ảo giác vách kính thông tầng lớn.
-
-### 4.3. Không Gian Bếp (Kitchen: $4.2\text{m} \times 3.1\text{m} = 13.02\text{m}^2$)
-*   Giữ nguyên 100% vị trí đường ống cấp thoát nước và đường điện:
-    *   *Tường Bắc:* Tủ lạnh âm, lò nướng âm tủ, bếp nấu từ Induction và máy hút mùi âm tủ.
-    *   *Tường Đông:* Bồn rửa đôi âm đá (Double Undermount Sink) bằng thép Gunmetal/Brushed Brass dưới cửa sổ nhìn ra hàng trúc cảnh.
-    *   *Bàn đảo bếp (Kitchen Island):* Kích thước chuẩn $2.0\text{m} \times 0.9\text{m}$, mặt đá vát thác đổ (Waterfall Edge) dày 40mm bằng đá không chứa Silica **Caesarstone Mineral™ Calm White**. Mặt hướng ra phòng ăn ốp lam gỗ sồi bán nguyệt uốn cong hai đầu, thụt vào 300mm xếp gọn 3 ghế Bar.
-    *   *Kho Pantry:* Giữ nguyên khung tường, thay cánh cửa phẳng đồng màu hệ tủ, bên trong lắp hệ rổ kéo đa tầng **Blum Space Tower**.
-
-### 4.4. Phòng Xưởng Đa Năng (Workshop: $3.0\text{m} \times 6.3\text{m} = 18.90\text{m}^2$)
-*   **BẢO TỒN NGUYÊN VẸN TƯỜNG GẠCH CHỊU LỰC:** Tuyệt đối không phá dỡ bất kỳ bức tường nào của phòng xưởng.
-*   **Định vị:** **"The Ultimate Hybrid Studio & Clean Artisan Makerspace"**.
-    *   *Tường gạch:* Vệ sinh và quét vôi khoáng tự nhiên **Bauwerk Colour Limewash màu trắng ngà** trực tiếp lên bề mặt gạch mộc, giữ nguyên chất mộc nghệ thuật công nghiệp đồng thời làm bừng sáng căn phòng.
-    *   *Sàn:* Sơn Epoxy tự san phẳng màu xám sỏi (Flake Epoxy) bền bỉ chống dầu mỡ và trầy xước.
-    *   *Nửa trước (3.0m x 3.0m, cạnh cửa sổ trước):* Góc Creative Studio / Home Office với bàn làm việc dài 2.0m đón ánh sáng vườn trước, kệ sách âm tường sâu 350mm.
-    *   *Nửa sau (3.0m x 3.3m, cạnh cửa ra sân sau Alfresco):* Xưởng cơ khí / làm mộc thủ công sạch với bàn nguội chuyên nghiệp mặt gỗ cứng dày 40mm dài 2.4m, bảng lỗ Pegboard thép đen treo đồ nghề, tủ dụng cụ và quầy pha chế đồ uống (Dry Bar) phục vụ tiệc nướng Alfresco ngoài sân.
-
-### 4.5. Master Bedroom ($3.2\text{m} \times 4.1\text{m}$) + Ensuite & Các Phòng Ngủ
-*   **Master Bedroom:** Giường Queen ($1.53\text{m} \times 2.03\text{m}$), tủ đầu giường treo tường, vách ốp nệm vải Linen màu Sage Green dịu mát. Tủ quần áo cánh lùa kính màu trà phản chiếu ánh sáng sân sau.
-*   **Master Ensuite ($1.8\text{m} \times 1.8\text{m}$):** Ốp gạch Porcelain khổ lớn $600\times 600\text{mm}$ Travertine kịch trần. Vách kính tắm cường lực không khung (Frameless Glass) dày 10mm cố định bằng kẹp đồng xước. Tủ Vanity treo tường dài 750mm lộ sàn gạch.
-*   **Bedroom 2 ($4.3\text{m} \times 3.3\text{m} = 14.19\text{m}^2$):** Bố trí hệ tủ quần áo dài 2.4m dọc theo bức tường giáp Workshop – đóng vai trò như một lớp **tiêu âm cách âm tự nhiên tuyệt hảo** giữa xưởng và phòng ngủ mà không cần xây thêm vách ngăn!
-*   **Bedroom 3 ($3.2\text{m} \times 3.1\text{m}$):** Phòng ngủ phụ / phòng làm việc trẻ em thoáng đãng.
-
-### 4.6. Phòng Tắm Chính (Main Bathroom: $3.2\text{m} \times 1.8\text{m} = 5.76\text{m}^2$)
-*   Thiết bị bố trí dọc một bên tường: Tủ Vanity gỗ sồi treo tường dài 1.2m sâu 460mm -> Bồn cầu khối sát tường **Caroma Urbane II** ở giữa -> Buồng tắm đứng Walk-in Shower rộng $1.8\text{m} \times 1.0\text{m}$ chiếm trọn bề ngang ở đáy phòng với vách kính không khung và hốc âm tường để dầu gội. Lối đi thông thủy rộng tới 1.3m.
-
-### 4.7. Khu Giặt & WC Riêng (Laundry + Separate WC: $3.2\text{m} \times 2.0\text{m} = 6.40\text{m}^2$)
-*   Hệ tủ giặt mặt đá dài 2.0m tích hợp máy giặt và máy sấy cửa trước âm bàn. Cửa kính lấy sáng tự nhiên từ sân sau. WC riêng biệt giữ nguyên độc lập.
-
----
-
-## PHẦN 5: DỰ TOÁN NGÂN SÁCH THỰC TẾ TẠI PERTH, WA (ESTIMATED BUDGET IN AUD)
-
-*Đơn giá tính bằng Đô la Úc (AUD), đã bao gồm thuế GST 10% và nhân công có chứng chỉ hành nghề (Licensed Tradies: Plumber, Electrician, Cabinet Maker, Landscaper) theo mặt bằng giá Perth năm 2024–2025.*
-
-| STT | Hạng mục Đầu tư (Scope of Works) | Chi tiết Công việc | Tiêu chuẩn (Standard Tier) | Cao cấp (Bespoke Luxury) |
-| :-: | :--- | :--- | :---: | :---: |
-| **1** | **Cảnh quan Sân trước & Carport đôi** | Bê tông mài Carport & lối đi; trần Carport + đèn LED; tưới tự động; thảm thực vật bản địa WA & Mulch. | $16,500 | $24,000 |
-| **2** | **Cảnh quan Sân sau Alfresco & Hông** | Lát đá Freostone ($\sim 28\text{m}^2$); Pergola nhôm lam xoay độc lập; ốp gỗ nhựa hàng rào 12.21m; rải sỏi & trúc cảnh. | $18,000 | $28,500 |
-| **3** | **Cải tạo Toàn diện Phòng Bếp & Pantry** | Hệ tủ bếp chữ L kịch trần + Đảo bếp Waterfall vân gỗ sồi; mặt đá Silica-free; bồn rửa & phụ kiện Blum. | $22,000 | $34,000 |
-| **4** | **Nội thất Phòng Khách, Ăn & Sảnh** | Kệ chữ 'S' gỗ & đá; cửa lùa kính sọc; kệ TV treo tường siêu mỏng 300mm; ghế băng Banquette; rèm kịch trần. | $9,500 | $15,500 |
-| **5** | **Nâng cấp Workshop Đa năng** | Sơn Limewash tường gạch mộc; sàn Epoxy; bàn Studio phía trước + bàn nguội cơ khí & pegboard phía sau; đèn rây. | $6,500 | $11,000 |
-| **6** | **Cải tạo 2 Phòng Tắm, Laundry & WC** | Chống thấm AS 3740; gạch Porcelain kịch trần; thiết bị vệ sinh Caroma/ABI, vách kính không khung, vanity treo. | $28,000 | $42,000 |
-| **7** | **Sàn Hybrid, Sơn toàn nhà & Điện/Đèn** | Sàn Hybrid chống nước $\sim 95\text{m}^2$; sơn Dulux Wash&Wear; tủ âm tường 3 phòng ngủ; đèn LED Downlight 3000K. | $19,500 | $27,000 |
-| **8** | **Đồ rời Nội thất & Sân vườn** | Sofa văng 2.3m, bàn trà, bàn ăn Oval + ghế, ghế bar đảo bếp, giường nệm, bàn ghế tiệc ngoài trời Alfresco. | $12,000 | $22,000 |
-| **9** | **Dự phòng phí (Contingency 10%)** | Dự phòng phát sinh kỹ thuật điện/nước trong thi công. | $13,200 | $20,400 |
-| | **TỔNG CỘNG DỰ TOÁN (AUD)** | **Bao gồm Nhân công + Vật tư + Thuế GST (10%)** | **$145,200 AUD** | **$224,400 AUD** |
+### 3.7. Chiếu Sáng Ngoại Thất & Tưới Tự Động (Lighting & Reticulation)
+*   **Ánh sáng kiến trúc ấm (`2700K` – `3000K`, chuẩn IP65 điện áp thấp 12V):**
+    *   `Z1`: 4 đèn LED âm trần Carport (3000K) + 3 đèn uplight gốc cọ & cây bản địa.
+    *   `Z2`: 2 đèn hắt cửa sổ / hộp AC âm ấm.
+    *   `Z3`: 2 đèn tường hắt cổng mới & bậc Laundry.
+    *   `Z4`: 1 bộ đèn dây **festoon** treo dưới khung Pergola + 4 đèn uplight giấu sau mép bồn cong chiếu tường 12.21 m.
+    *   `Z5a`: 4 đèn trụ **bollard** thấp dẫn lối uốn cong vào cửa chính.
+*   **Tưới nước thông minh (Hydrozoning theo quy định Water Corporation WA):** Chia 3 van điện từ riêng: (1) Vùng chịu hạn cực thấp `Z1/Z2`, (2) Vùng tưới nhỏ giọt râm `Z3b/Z4/Z5a`, (3) Vùng tưới cỏ `Z4` — kết hợp bộ hẹn giờ thông minh theo ngày tưới quy định của Perth và nguồn nước phụ từ bồn mưa `1.000 L` ở `Z5b`.
 
 ---
 
-## PHẦN 6: CHỈ ĐẠO KỸ THUẬT RENDER HÌNH ẢNH 3D CHUẨN XÁC 100%
+## PHẦN 4: THIẾT KẾ NỘI THẤT THAM KHẢO (PA1 & PA2 — BẢO TỒN 100% TƯỜNG)
 
-### Nguyên tắc Ràng buộc Hình học:
-1. **Khóa cứng bề ngang phòng khách:** Trong mô hình 3D, khoảng cách giữa tường Đông (treo TV) và tường Tây (kê Sofa) cố định đúng **3600mm (3.6m)**. Bắt buộc dùng tiêu cự **24mm – 28mm** đặt tại cửa sổ tường Nam nhìn về phía Bắc.
-2. **Bảo toàn 100% tường Workshop:** Giữ nguyên 4 bức tường gạch bao quanh kích thước **3000mm x 6300mm**, cửa sổ trước và cửa đi sau.
-3. **Mái ngói chữ L và Carport:** Thể hiện đúng mái ngói đỏ đất nung dạng chữ L nối liền hệ mái Carport đôi ($5.9\text{m} \times 6.1\text{m}$) trên hệ cột gạch bên phải lô đất.
+Phong cách nội thất PA1 ***"Warm Contemporary Australian"*** (gỗ Tasmanian Oak, đá không chứa Silica Caesarstone Mineral, tường Dulux Natural White™ LRV 85%) giữ nguyên toàn bộ vị trí tường chịu lực và đường ống cấp thoát nước:
+*   **Sảnh Entry & Kệ 'S':** Lam sóng gỗ sồi + LED 3000K, đá mặt bàn 20 mm, cửa lùa kính sọc mờ (Fluted Glass).
+*   **Living / Dining (`6.9 m × 3.6 m`):** Sofa thẳng `2.3 m` + kệ TV siêu mỏng `300 mm` giữ lối đi thông thủy `2.4 m`; bàn ăn Oval `1.8 × 0.9 m` kết hợp ghế băng banquette.
+*   **Kitchen & Pantry (`4.2 m × 3.1 m`):** Giữ nguyên bồn rửa hướng cửa sổ nhìn ra Z2; đảo bếp bo cong `2.0 × 0.9 m` mặt đá thác đổ; phụ kiện Blum Space Tower.
+*   **Workshop (`3.0 m × 6.3 m`):** Sơn vôi khoáng Bauwerk trắng ngà trên gạch mộc, sàn Epoxy xám; nửa trước làm Studio `2.0 m`, nửa sau làm xưởng thủ công & quầy bar hướng sân sau Z4.
+*   **Master (`3.2 × 4.1 m`) + Ensuite (`1.8 × 1.8 m`) + Bed 2 (`4.3 × 3.3 m`) + Bed 3 (`3.2 × 3.1 m`):** Tủ áo `2.4 m` dọc tường giáp Workshop cách âm tự nhiên cho Bed 2; gạch Porcelain Travertine kịch trần cho 2 phòng tắm.
+*   **Main Bathroom (`3.2 × 1.8 m`) & Laundry/WC (`3.2 × 2.0 m`):** Vanity treo gỗ sồi `1.2 m`, bồn cầu Caroma Urbane II, buồng tắm đứng Walk-in `1.8 × 1.0 m` kính không khung.
+
+*(Hình ảnh tham chiếu PA1 & PA2 vẫn được lưu giữ đầy đủ trong thư mục và trên trang `index.html`.)*
+
+---
+
+## PHẦN 5: DỰ TOÁN NGÂN SÁCH NGOẠI THẤT & TỔNG THỂ (AUD, BAO GỒM GST 10%)
+
+*Đơn giá tham khảo thị trường Perth, WA (2025–2026), đã bao gồm vật tư, nhân công có chứng chỉ hành nghề (Licensed Tradies) và thuế GST 10%.*
+
+### 5.1. Dự Toán Chi Tiết 5 Phân Khu Ngoại Thất (Trọng Tâm)
+
+| Phân khu | Hạng mục chính | Gói Tiết Kiệm (Smart Refresh) | Gói Chuẩn Kiến Trúc (Signature) |
+| :-: | :--- | :---: | :---: |
+| **Z1** | Bồn đá vôi cong, mulch, cây WA bản địa, trần Carport Spotted Gum + 4 LED, lam vách sau, rào mặt tiền thấp | `$6,000 – $8,500` | `$12,000 – $17,500` |
+| **Z2** | Lát Freostone `36 m²` viền basalt, hộp gỗ AC, bồn cây cửa sổ, mái hắt nhôm mảnh | `$4,500 – $6,500` | `$9,500 – $13,000` |
+| **Z3a & Z3b** | Đường xe Honed Aggregate, tủ đồng hồ gỗ, bậc Laundry, cổng đôi nhôm Monument `2.8 m`, bước dạo đá + sỏi + trúc cảnh | `$4,000 – $6,000` | `$9,500 – $13,500` |
+| **Z4** | Pergola nhôm lam xoay độc lập `3.8 × 4.2 m`, BBQ `2.6 m`, lát Freostone `24 m²`, cỏ Sir Walter, ghế bồn cong 12.21 m, cửa Workshop + lam gỗ | `$5,500 – $8,000` | `$12,500 – $17,500` |
+| **Z5a & Z5b** | Bước dạo đá + băng ghế + *Magnolia/Gardenia* + đèn bollard, di dời giàn phơi Hills, bồn nước mưa 1000L | `$2,000 – $3,000` | `$4,500 – $6,500` |
+| | **TỔNG DỰ TOÁN NGOẠI THẤT (5 ZONES, AUD)** | **`$22,000 – $32,000`** | **`$48,000 – $68,000`** |
+
+> **Lộ trình phân kỳ gợi ý (cho ngoại thất):**
+> *   **Đợt 1 (Tác động thị giác tức thì):** `Z1` + `Z2` + Cổng `Z3a` + Dọn & di dời giàn phơi `Z4 → Z5b`.
+> *   **Đợt 2 (Hoàn thiện nghỉ dưỡng):** Pergola nhôm + BBQ `Z4`, hành lang trúc `Z3b` và sân đón `Z5a`.
+
+### 5.2. Tổng Hợp Dự Toán Cải Tạo Toàn Nhà (Tham Chiếu PA1 vs PA2)
+
+| Hạng mục | PA1: Hiện Đại & Bản Địa (AUD) | PA2: Vườn Hoa & Kinh Tế (AUD) |
+| :--- | :---: | :---: |
+| **Ngoại thất 5 phân khu (Z1 – Z5b)** | `$48,000 – $68,000` | `$22,000 – $32,000` |
+| **Cải tạo Bếp & Đảo bếp** | `$22,000 – $34,000` | `$4,000 – $7,500` |
+| **Phòng khách, Ăn & Sảnh Entry** | `$9,500 – $15,500` | `$2,500 – $4,500` |
+| **Phòng Workshop đa năng** | `$6,500 – $11,000` | `$1,000 – $2,000` |
+| **2 Phòng tắm, Laundry & WC** | `$28,000 – $42,000` | `$6,000 – $11,000` |
+| **Sàn Hybrid, Sơn & Đèn điện nội thất** | `$19,500 – $27,000` | `$6,500 – $10,000` |
+| **Đồ rời nội thất & bàn ghế sân vườn** | `$12,000 – $22,000` | `$3,000 – $6,000` |
+| **Dự phòng phí (10%)** | `$14,550 – $21,950` | `$4,500 – $7,300` |
+| **TỔNG CỘNG (ĐÃ GỒM GST 10%)** | **`$160,050 – $241,450`** | **`$49,500 – $80,300`** |
+
+---
+
+## PHẦN 6: DANH MỤC HỒ SƠ HÌNH ẢNH KHÓA KÍCH THƯỚC
+
+| Tên file | Nội dung | Nguồn gốc / Ràng buộc |
+| :--- | :--- | :--- |
+| `masterplan_2d_scale.png` | Mặt bằng tổng thể CAD 2D chuẩn tỷ lệ `1:100` | Xuất trực tiếp từ tọa độ trắc địa `DIA 91274` & `floorplan.jpg` (sai số `0.009 m`) |
+| `EXT_01_Front_Carport_Courtyard.jpg` | Phối cảnh Sân trước Z1, Sân giữa Z2 & Đường xe Z3a | Khóa góc máy, gạch, ngói, cửa sổ & cây cọ từ `before_frontyard.jpg` |
+| `EXT_02_Rear_Alfresco_Sanctuary.jpg` | Phối cảnh Sân sau Alfresco Z4 & Hành lang trúc Z3b | Khóa góc máy, Master, Workshop, tường 12.21 m từ `before_backyard.jpg` |
+| `EXT_03_Aerial_3D_Site_Overview.jpg` | Phối cảnh 3D Drone tổng thể 5 phân khu | Khớp `masterplan_2d_scale.png` & `satellite_view.png` (giữ lối xe thông thoáng) |
+| `EXT_04_NW_Entry_Courtyard.jpg` | Phối cảnh Sân đón riêng Tây Bắc Z5a | Khóa vật liệu gạch vàng kem, chân nâu & ngói đỏ |

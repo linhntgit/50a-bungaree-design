@@ -3,920 +3,1475 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>50A Bungaree Road, Wilson WA · Hồ Sơ Thiết Kế Cải Tạo Không Xâm Lấn</title>
+  <title>50A Bungaree Road, Wilson WA · Thiết Kế Cảnh Quan Ngoại Thất Khóa Kích Thước</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --primary: #1b4332;
-      --primary-dark: #081c15;
+      --primary-dark: #0f291e;
       --primary-light: #2d6a4f;
+      --terracotta: #c26d47;
       --accent: #d4a373;
-      --accent-hover: #bc6c25;
+      --monument: #26292e;
       --bg-warm: #fbf9f5;
+      --bg-sand: #f4efe6;
       --bg-card: #ffffff;
-      --border-color: #e5e0d8;
-      --text-main: #2b2d42;
-      --text-muted: #6c757d;
-      --radius: 12px;
-      --shadow-sm: 0 2px 8px rgba(0,0,0,0.04);
-      --shadow-md: 0 8px 24px rgba(0,0,0,0.08);
-      --shadow-lg: 0 16px 40px rgba(0,0,0,0.12);
+      --border: #e4ddd1;
+      --text: #262522;
+      --muted: #5f5a52;
+      --radius: 14px;
+      --shadow-sm: 0 2px 10px rgba(27, 67, 50, 0.05);
+      --shadow-md: 0 10px 28px rgba(15, 41, 30, 0.09);
+      --shadow-lg: 0 18px 46px rgba(15, 41, 30, 0.16);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
       background: var(--bg-warm);
-      color: var(--text-main);
-      line-height: 1.65;
+      color: var(--text);
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Top Banner */
+    /* Header / Hero */
     .top-header {
-      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 62%, #244f3b 100%);
       color: #fff;
-      padding: 60px 20px 45px;
+      padding: 52px 20px 44px;
       text-align: center;
-      position: relative;
     }
-    .top-header .tag {
+    .tag {
       display: inline-block;
-      background: rgba(212, 163, 115, 0.25);
+      background: rgba(212, 163, 115, 0.2);
       border: 1px solid var(--accent);
-      color: #faedcd;
+      color: #fae8cf;
       padding: 6px 16px;
-      border-radius: 30px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      letter-spacing: 1px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
       text-transform: uppercase;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
     .top-header h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.9rem, 4.4vw, 3.1rem);
       font-weight: 700;
-      letter-spacing: -0.5px;
+      letter-spacing: -0.4px;
       margin-bottom: 12px;
     }
-    .top-header p {
-      font-size: 1.15rem;
-      color: #d8f3dc;
-      max-width: 820px;
-      margin: 0 auto 24px;
-      font-weight: 400;
+    .top-header .lead {
+      font-size: 1.05rem;
+      color: #dcf2e3;
+      max-width: 780px;
+      margin: 0 auto 26px;
     }
     .metrics-bar {
       display: flex;
       justify-content: center;
-      gap: 15px;
+      gap: 12px;
       flex-wrap: wrap;
-      margin-top: 25px;
+      max-width: 1080px;
+      margin: 0 auto;
     }
     .metric-chip {
-      background: rgba(255, 255, 255, 0.1);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      padding: 10px 20px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 10px 18px;
       border-radius: 10px;
-      text-align: center;
+      min-width: 148px;
     }
-    .metric-chip .value {
-      font-size: 1.35rem;
-      font-weight: 700;
-      color: #ffffff;
+    .metric-chip .val {
       display: block;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #fff;
+      font-variant-numeric: tabular-nums;
     }
-    .metric-chip .label {
-      font-size: 0.75rem;
+    .metric-chip .lbl {
+      display: block;
+      font-size: 0.72rem;
       color: #b7e4c7;
       text-transform: uppercase;
       letter-spacing: 0.5px;
+      margin-top: 2px;
     }
 
     /* Sticky Nav */
     .sticky-nav {
       position: sticky;
       top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.95);
+      z-index: 90;
+      background: rgba(251, 249, 245, 0.94);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: center;
-      gap: 8px;
-      padding: 12px 20px;
-      overflow-x: auto;
-    }
-    .nav-btn {
-      background: none;
-      border: none;
-      padding: 8px 18px;
-      border-radius: 20px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      cursor: pointer;
-      transition: all 0.2s ease;
-      white-space: nowrap;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
       gap: 6px;
+      padding: 10px 14px;
+      overflow-x: auto;
+      white-space: nowrap;
     }
-    .nav-btn:hover, .nav-btn.active {
+    .nav-link {
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+      transition: background 0.18s, color 0.18s;
+      flex: none;
+    }
+    .nav-link:hover, .nav-link:focus-visible {
       background: var(--primary);
       color: #fff;
+      outline: none;
     }
 
-    /* Main Container */
+    /* Layout Container */
     .container {
-      max-width: 1200px;
-      margin: 40px auto;
+      max-width: 1220px;
+      margin: 34px auto;
       padding: 0 20px;
     }
-
-    /* Section Styling */
-    .section-block {
-      margin-bottom: 60px;
-      scroll-margin-top: 80px;
+    .section {
+      margin-bottom: 62px;
+      scroll-margin-top: 72px;
     }
-    .section-header {
-      margin-bottom: 30px;
+    .section-head {
+      margin-bottom: 22px;
     }
-    .section-header h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 2rem;
+    .section-head h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.5rem, 3vw, 2.05rem);
       color: var(--primary-dark);
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
-    .section-header p {
-      color: var(--text-muted);
-      font-size: 1.05rem;
+    .section-head p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 820px;
     }
 
-    /* Rule Banner */
-    .rule-box {
-      background: #eef8f2;
+    /* Audit Alert */
+    .audit-note {
+      background: #edf6f0;
       border-left: 4px solid var(--primary-light);
-      padding: 16px 20px;
+      padding: 15px 18px;
       border-radius: 0 var(--radius) var(--radius) 0;
-      margin-bottom: 25px;
-      font-size: 0.95rem;
-      color: #1e3f20;
+      font-size: 0.92rem;
+      color: #193826;
+      margin-bottom: 24px;
     }
-    .rule-box strong { color: var(--primary-dark); }
+    .audit-note strong { color: var(--primary-dark); }
 
-    /* Cards Grid */
-    .grid-2 {
+    /* Interactive Masterplan Panel */
+    .plan-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 25px;
+      grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.9fr);
+      gap: 24px;
+      align-items: start;
     }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 25px;
+    @media (max-width: 920px) {
+      .plan-grid { grid-template-columns: 1fr; }
     }
-
-    .card {
+    .panel-card {
       background: var(--bg-card);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
-      border: 1px solid var(--border-color);
-      overflow: hidden;
       box-shadow: var(--shadow-sm);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-      display: flex;
-      flex-direction: column;
-    }
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-    }
-    .card-img-wrapper {
-      position: relative;
       overflow: hidden;
-      aspect-ratio: 16/10;
-      background: #e9ecef;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px 16px;
+      background: var(--bg-sand);
+      border-bottom: 1px solid var(--border);
+      align-items: center;
+    }
+    .toggle-btn {
+      appearance: none;
+      border: 1px solid #cfc6b8;
+      background: #fff;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s;
+    }
+    .toggle-btn[aria-pressed="true"] {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .toggle-btn.night[aria-pressed="true"] {
+      background: #1c2430;
+      border-color: #d4a373;
+      color: #fde68a;
+    }
+    .svg-stage {
+      background: #fcfaf6;
+      transition: background 0.35s ease;
+      padding: 12px;
+      display: flex;
+      justify-content: center;
+    }
+    .svg-stage.is-night {
+      background: #111824;
+    }
+    #cadSvg {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      display: block;
+    }
+    .zone-hit {
+      cursor: pointer;
+      transition: opacity 0.2s, filter 0.2s;
+    }
+    .zone-hit:hover { opacity: 0.86; }
+    .zone-hit.selected {
+      stroke: #c26d47 !important;
+      stroke-width: 3.5 !important;
+    }
+
+    /* Zone Inspector */
+    .inspector-body { padding: 20px; }
+    .zone-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .zone-pill {
+      border: 1px solid var(--border);
+      background: var(--bg-warm);
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
       cursor: pointer;
     }
-    .card-img-wrapper img {
+    .zone-pill[aria-pressed="true"] {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #fff;
+    }
+    .inspector-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.38rem;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+    }
+    .inspector-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .meta-tag {
+      background: #f5ede2;
+      color: #8c4620;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .inspector-list {
+      list-style: none;
+      margin: 12px 0 16px;
+      font-size: 0.9rem;
+    }
+    .inspector-list li {
+      padding: 6px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .inspector-list li:last-child { border-bottom: none; }
+    .budget-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      background: var(--bg-sand);
+      padding: 12px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+    .budget-box small { display: block; font-size: 0.72rem; color: var(--muted); font-weight: 600; }
+    .budget-box strong { font-size: 0.98rem; color: var(--primary-dark); font-variant-numeric: tabular-nums; }
+
+    /* Before/After Sliders */
+    .ba-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+    }
+    .ba-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .ba-card h3 { font-size: 1.12rem; color: var(--primary-dark); margin-bottom: 4px; }
+    .ba-card .sub { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
+    .ba-viewport {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #222;
+      --pos: 50%;
+    }
+    .ba-viewport img {
+      position: absolute;
+      inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.4s ease;
+      display: block;
+      user-select: none;
+      pointer-events: none;
+    }
+    .ba-viewport .ba-before-wrap {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+    }
+    .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: var(--pos);
+      width: 2px;
+      background: #fff;
+      box-shadow: 0 0 8px rgba(0,0,0,0.45);
+      pointer-events: none;
+      transform: translateX(-1px);
+    }
+    .ba-knob {
+      position: absolute;
+      top: 50%;
+      left: var(--pos);
+      transform: translate(-50%, -50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #fff;
+      color: var(--primary-dark);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.85rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.28);
+      pointer-events: none;
+    }
+    .ba-badge {
+      position: absolute;
+      top: 10px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #fff;
+      pointer-events: none;
+    }
+    .ba-badge.left { left: 10px; background: rgba(38, 41, 46, 0.82); }
+    .ba-badge.right { right: 10px; background: rgba(27, 67, 50, 0.9); }
+    .ba-range {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: ew-resize;
+      margin: 0;
+    }
+    .ba-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .zoom-btn {
+      background: none;
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--primary);
+      cursor: pointer;
+    }
+    .zoom-btn:hover { background: var(--bg-sand); }
+
+    /* Cards Gallery */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .card-media {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #eae6de;
+      cursor: pointer;
+      overflow: hidden;
+      border: none;
+      padding: 0;
+      width: 100%;
       display: block;
     }
-    .card:hover .card-img-wrapper img {
-      transform: scale(1.03);
+    .card-media.contain { background: #f8f6f2; }
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
+    .card-media.contain img { object-fit: contain; }
     .card-badge {
       position: absolute;
-      top: 12px;
-      left: 12px;
+      top: 10px;
+      left: 10px;
       background: rgba(27, 67, 50, 0.9);
-      backdrop-filter: blur(8px);
       color: #fff;
-      font-size: 0.75rem;
+      font-size: 0.7rem;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 3px 9px;
       border-radius: 6px;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
     }
-    .card-zoom-hint {
-      position: absolute;
-      bottom: 10px;
-      right: 10px;
-      background: rgba(0,0,0,0.6);
-      color: #fff;
-      padding: 4px 8px;
-      border-radius: 4px;
-      font-size: 0.75rem;
-      opacity: 0;
-      transition: opacity 0.2s;
-    }
-    .card-img-wrapper:hover .card-zoom-hint { opacity: 1; }
-    .card-body {
-      padding: 20px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-    }
-    .card-body h3 {
-      font-size: 1.25rem;
-      color: var(--primary-dark);
-      margin-bottom: 8px;
-      font-weight: 700;
-    }
-    .card-dim {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--accent-hover);
-      background: #fdf6ec;
-      padding: 3px 8px;
-      border-radius: 4px;
-      display: inline-block;
-      margin-bottom: 12px;
-      width: fit-content;
-    }
-    .card-body p {
-      font-size: 0.92rem;
-      color: #495057;
-      margin-bottom: 15px;
-      flex: 1;
-    }
-    .spec-list {
-      list-style: none;
-      font-size: 0.85rem;
-      border-top: 1px dashed var(--border-color);
-      padding-top: 12px;
-      margin-top: auto;
-    }
-    .spec-list li {
-      margin-bottom: 6px;
-      display: flex;
-      align-items: baseline;
-      gap: 6px;
-    }
-    .spec-list li::before {
-      content: "•";
-      color: var(--primary);
-      font-size: 1.1rem;
-    }
+    .card-body { padding: 16px 18px; flex: 1; }
+    .card-body h3 { font-size: 1.04rem; color: var(--primary-dark); margin-bottom: 6px; }
+    .card-body p { font-size: 0.87rem; color: var(--muted); }
 
-    /* Before-After Comparer */
-    .compare-container {
+    /* Accessible Tabs (Modern Web Guidance) */
+    .tabs-shell {
       background: #fff;
-      border: 1px solid var(--border-color);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 24px;
-      margin-bottom: 30px;
-    }
-    .compare-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-      align-items: center;
-    }
-    @media (max-width: 768px) {
-      .compare-row { grid-template-columns: 1fr; }
-    }
-    .compare-side {
-      position: relative;
-    }
-    .compare-side .label {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      padding: 4px 10px;
-      border-radius: 6px;
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      z-index: 2;
-    }
-    .compare-side.before .label {
-      background: rgba(108, 117, 125, 0.9);
-      color: #fff;
-    }
-    .compare-side.after .label {
-      background: rgba(45, 106, 79, 0.95);
-      color: #fff;
-    }
-    .compare-img {
-      width: 100%;
-      aspect-ratio: 16/10;
-      object-fit: cover;
-      border-radius: 8px;
-      display: block;
-      cursor: pointer;
-    }
-
-    /* Cadastral Visual Block */
-    .cadastral-card {
-      background: #fff;
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 24px;
       box-shadow: var(--shadow-sm);
-    }
-    .cadastral-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-      margin-bottom: 24px;
-    }
-    .cadastral-thumb {
-      border: 1px solid var(--border-color);
-      border-radius: 8px;
       overflow: hidden;
-      cursor: pointer;
-      position: relative;
     }
-    .cadastral-thumb img {
-      width: 100%;
-      height: 220px;
-      object-fit: contain;
-      background: #f8f9fa;
-      display: block;
-    }
-    .cadastral-thumb span {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: rgba(0,0,0,0.7);
-      color: #fff;
-      font-size: 0.8rem;
-      padding: 6px 10px;
-      text-align: center;
-    }
-
-    /* Table Styles */
-    .table-container {
+    .tablist {
+      display: flex;
       overflow-x: auto;
-      background: #fff;
-      border-radius: var(--radius);
-      border: 1px solid var(--border-color);
-      box-shadow: var(--shadow-sm);
-      margin-top: 20px;
+      gap: 4px;
+      padding: 0 12px;
+      background: var(--bg-sand);
+      border-bottom: 1px solid var(--border);
+      scroll-snap-type: inline proximity;
     }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.92rem;
-      text-align: left;
-    }
-    th {
-      background: #f4f1ea;
-      color: var(--primary-dark);
-      font-weight: 700;
-      padding: 14px 18px;
-      border-bottom: 2px solid var(--border-color);
+    .tablist [role="tab"],
+    .tablist button {
+      flex: none;
+      scroll-snap-align: start;
+      position: relative;
+      background: none;
+      border: none;
+      padding: 14px 16px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
       white-space: nowrap;
     }
-    td {
-      padding: 14px 18px;
-      border-bottom: 1px solid var(--border-color);
+    .tablist [aria-selected="true"] {
+      color: var(--primary-dark);
+    }
+    .tablist [aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-block-end: 3px solid var(--terracotta);
+    }
+    .tab-panels {
+      display: grid;
+    }
+    .tab-panels > [role="tabpanel"] {
+      grid-area: 1 / 1;
+    }
+    .panel-inner {
+      padding: 22px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .spec-box {
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 15px 16px;
+    }
+    .spec-box h4 {
+      font-size: 0.88rem;
+      color: var(--terracotta);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+    .spec-box ul { list-style: none; font-size: 0.88rem; }
+    .spec-box li { margin-bottom: 6px; padding-left: 14px; position: relative; }
+    .spec-box li::before { content: "•"; position: absolute; left: 0; color: var(--primary); font-weight: 800; }
+
+    /* Responsive Tables (Modern Web Guidance) */
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      max-block-size: min(560px, 80vh);
+      container-type: inline-size;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+    }
+    .table-wrapper:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 2px; }
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.88rem;
+      text-align: left;
+    }
+    caption {
+      text-align: left;
+      font-weight: 700;
+      color: var(--primary-dark);
+      padding: 14px 16px 8px;
+      font-size: 0.96rem;
+    }
+    thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+    }
+    thead th {
+      background: var(--bg-sand);
+      color: var(--primary-dark);
+      font-weight: 700;
+      padding: 12px 14px;
+      border-bottom: 2px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      background: #fff;
+      font-weight: 700;
+      color: var(--primary-dark);
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      z-index: 1;
+    }
+    tbody td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
       vertical-align: top;
     }
-    tr:last-child td { border-bottom: none; }
-    tr:hover td { background: #faf8f5; }
-    .price-standard { font-weight: 600; color: #2d6a4f; }
-    .price-luxury { font-weight: 700; color: #b0570b; }
-
-    /* Lightbox Modal */
-    .lightbox-modal {
-      display: none;
-      position: fixed;
-      top: 0; left: 0; width: 100%; height: 100%;
-      background: rgba(8, 28, 21, 0.95);
-      backdrop-filter: blur(10px);
-      z-index: 1000;
-      justify-content: center;
-      align-items: center;
-      padding: 20px;
+    tbody tr:last-child th, tbody tr:last-child td { border-bottom: none; }
+    tbody tr.total-row th, tbody tr.total-row td {
+      background: #edf5ef;
+      font-weight: 800;
+      color: var(--primary-dark);
     }
-    .lightbox-modal.active { display: flex; }
-    .lightbox-content {
+    .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .tier-std { color: var(--primary-light); font-weight: 700; }
+    .tier-sig { color: #9a4a1c; font-weight: 700; }
+
+    @container (width < 600px) {
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      tr {
+        margin: 12px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      tbody th {
+        position: sticky;
+        inset-block-start: 0;
+        background: var(--bg-sand);
+        z-index: 2;
+      }
+      tbody td::before {
+        content: attr(data-label) ": ";
+        font-weight: 700;
+        color: var(--muted);
+      }
+      tbody td { padding: 9px 14px; }
+    }
+
+    /* Native Dialog Lightbox (Modern Web Guidance) */
+    dialog#lightboxDialog {
+      border: none;
+      padding: 0;
+      background: transparent;
+      max-width: min(94vw, 1180px);
+      max-height: 92vh;
+      margin: auto;
+      overflow: visible;
+    }
+    dialog#lightboxDialog::backdrop {
+      background: rgba(12, 26, 20, 0.88);
+      backdrop-filter: blur(6px);
+    }
+    .lightbox-frame {
+      background: #141a17;
+      border-radius: 12px;
+      padding: 14px;
+      box-shadow: var(--shadow-lg);
       position: relative;
-      max-width: 90vw;
-      max-height: 90vh;
       display: flex;
       flex-direction: column;
       align-items: center;
     }
-    .lightbox-img {
+    .lightbox-frame img {
       max-width: 100%;
-      max-height: 80vh;
+      max-height: 76vh;
       border-radius: 8px;
-      box-shadow: var(--shadow-lg);
       object-fit: contain;
+      display: block;
     }
     .lightbox-caption {
-      color: #faedcd;
-      margin-top: 15px;
-      font-size: 1rem;
-      font-weight: 500;
+      color: #f3eadb;
+      font-size: 0.9rem;
       text-align: center;
-      max-width: 800px;
+      margin-top: 12px;
+      max-width: 820px;
     }
     .lightbox-close {
       position: absolute;
-      top: -40px;
-      right: 0;
-      background: none;
-      border: none;
+      top: 10px;
+      right: 10px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.28);
+      background: rgba(0,0,0,0.6);
       color: #fff;
-      font-size: 2rem;
-      cursor: pointer;
+      font-size: 1.35rem;
       line-height: 1;
+      cursor: pointer;
     }
+    .lightbox-close:hover { background: var(--terracotta); }
 
-    /* Footer */
+    /* Interior Archive Accordion */
+    details.archive-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    details.archive-box summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--primary-dark);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    details.archive-box summary::after { content: "＋"; font-size: 1.2rem; color: var(--terracotta); }
+    details.archive-box[open] summary::after { content: "－"; }
+
     footer {
       background: var(--primary-dark);
-      color: #d8f3dc;
-      padding: 40px 20px;
+      color: #d8f0e0;
       text-align: center;
-      font-size: 0.9rem;
-      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 36px 20px;
+      font-size: 0.88rem;
+      margin-top: 50px;
     }
-    footer a { color: var(--accent); text-decoration: none; }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
     footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
 
-  <!-- Top Header -->
   <header class="top-header">
-    <div class="tag">Bảo tồn kết cấu 100% · Không phá tường</div>
+    <span class="tag">Khóa cứng kích thước DIA 91274 · 0 Đập phá tường</span>
     <h1>50A Bungaree Road, Wilson WA 6107</h1>
-    <p>Hồ sơ thiết kế kiến trúc cảnh quan sân vườn & cải tạo nội thất may đo theo kích thước trắc địa và mặt bằng hiện trạng</p>
-    
+    <p class="lead">Tái thiết kế toàn diện không gian cảnh quan xung quanh ngôi nhà — giữ nguyên 100% tường gạch chịu lực, mái ngói đất nung đỏ, cửa sổ, nhà xe đôi và xưởng Workshop đúng tọa độ thực tế.</p>
     <div class="metrics-bar">
-      <div class="metric-chip">
-        <span class="value">418.0 m²</span>
-        <span class="label">Tổng diện tích đất</span>
-      </div>
-      <div class="metric-chip">
-        <span class="value">16.20 m</span>
-        <span class="label">Mặt tiền Bungaree Rd</span>
-      </div>
-      <div class="metric-chip">
-        <span class="value">155.0 m²</span>
-        <span class="label">Diện tích xây dựng</span>
-      </div>
-      <div class="metric-chip">
-        <span class="value">263.0 m²</span>
-        <span class="label">Không gian mở (62.9%)</span>
-      </div>
-      <div class="metric-chip">
-        <span class="value">0 Viên gạch</span>
-        <span class="label">Phá dỡ tường</span>
-      </div>
+      <div class="metric-chip"><span class="val">418.0 m²</span><span class="lbl">Sổ đỏ (Đo kín 418.34 m²)</span></div>
+      <div class="metric-chip"><span class="val">16.20 × 28.55 m</span><span class="lbl">Mặt tiền × Chiều sâu</span></div>
+      <div class="metric-chip"><span class="val">155.0 m²</span><span class="lbl">Nội thất 119 + Carport 36</span></div>
+      <div class="metric-chip"><span class="val">249.2 m²</span><span class="lbl">Sân vườn thực (5 phân khu)</span></div>
+      <div class="metric-chip"><span class="val">0.009 m</span><span class="lbl">Sai số đóng kín đa giác</span></div>
     </div>
   </header>
 
-  <!-- Sticky Navigation -->
-  <nav class="sticky-nav">
-    <a href="#trac-dia" class="nav-btn">📐 Trắc Địa & Quy Hoạch</a>
-    <a href="#pa1-luxury" class="nav-btn active">🏆 PA1: Hiện Đại & Bản Địa Úc</a>
-    <a href="#pa2-floral" class="nav-btn">🌸 PA2: Vườn Hoa & Kinh Tế</a>
-    <a href="#so-sanh" class="nav-btn">⚖️ So Sánh & Ngân Sách (AUD)</a>
+  <nav class="sticky-nav" aria-label="Điều hướng chính">
+    <a href="#masterplan" class="nav-link">📐 Mặt Bằng CAD Tương Tác</a>
+    <a href="#before-after" class="nav-link">✨ Trước &amp; Sau 3D</a>
+    <a href="#zones" class="nav-link">🌿 5 Phân Khu &amp; Cây Bản Địa</a>
+    <a href="#budget" class="nav-link">💰 Dự Toán AUD</a>
+    <a href="#audit" class="nav-link">🛰️ Hồ Sơ Gốc</a>
+    <a href="#interior" class="nav-link">🏠 Nội Thất PA1/PA2</a>
   </nav>
 
   <main class="container">
 
-    <!-- SECTION 1: TRẮC ĐỊA & PHÁP LÝ -->
-    <section id="trac-dia" class="section-block">
-      <div class="section-header">
-        <h2>📐 Hồ Sơ Trắc Địa & Kiểm Toán Không Gian</h2>
-        <p>Khớp nối chính xác 100% giữa Landgate Diagram 91274, Ảnh chụp vệ tinh và Mặt bằng kiến trúc hiện trạng (City of Canning)</p>
+    <section id="masterplan" class="section">
+      <div class="section-head">
+        <h2>Mặt Bằng Tổng Thể Khóa Kích Thước (Tỷ Lệ Thực 1:100)</h2>
+        <p>Chạm vào từng phân khu trên bản vẽ để xem thông số diện tích, vi khí hậu, vật liệu, cây trồng bản địa và dự toán chi phí.</p>
       </div>
 
-      <div class="rule-box">
-        <strong>Tuyên ngôn bảo tồn kết cấu (Zero Demolition Mandate):</strong> Giữ nguyên 100% hệ tường chịu lực (bao gồm toàn bộ tường gạch phòng Workshop $3.0\text{m} \times 6.3\text{m}$ và tường Living/Dining $3.6\text{m}$). Không cần xin giấy phép xây dựng phức tạp (Building Permit BA1/BA2), tiết kiệm \$35,000 – \$50,000 AUD chi phí dầm thép và kết cấu.
+      <div class="audit-note">
+        <strong>Hiệu chỉnh định vị mặt bằng:</strong> Khớp nối trực tiếp <code>cadastral_map.jpg</code> (Landgate DIA 91274), <code>floorplan.jpg</code> (41.8 px/m) và <code>satellite_view.png</code> xác nhận ngôi nhà nằm <strong>dọc theo chiều sâu 28.55 m</strong> (không nằm ngang mặt tiền 16.20 m như bản nháp cũ): Double Carport ở góc trước-trái, Sân giữa <code>6.10 × 5.90 m</code> trước cửa Living/Kitchen, đường xe Đông Nam rộng đúng <strong><code>3.00 m</code></strong>, Workshop áp sát ranh sau <code>12.21 m</code> và sân sau Alfresco ở góc Đông Bắc.
       </div>
 
-      <div class="cadastral-card">
-        <div class="cadastral-grid">
-          <div class="cadastral-thumb" onclick="openLightbox('cadastral_map.jpg', 'Landgate Diagram 91274: Lot 1 diện tích 418 m2, mặt tiền 16.20m, chiều sâu 28.55m, cạnh sau 12.21m')">
-            <img src="cadastral_map.jpg" alt="Bản đồ trắc địa Landgate">
-            <span>Bản Đồ Thửa Đất (Landgate DIA 91274)</span>
+      <div class="plan-grid">
+        <div class="panel-card">
+          <div class="toolbar" role="group" aria-label="Bật tắt lớp bản vẽ">
+            <button type="button" class="toggle-btn" id="togDesign" aria-pressed="true">Thiết kế mới</button>
+            <button type="button" class="toggle-btn" id="togDims" aria-pressed="true">Kích thước (m)</button>
+            <button type="button" class="toggle-btn" id="togPlants" aria-pressed="true">Cây bản địa WA</button>
+            <button type="button" class="toggle-btn night" id="togNight" aria-pressed="false">Ánh sáng ban đêm</button>
           </div>
-          <div class="cadastral-thumb" onclick="openLightbox('satellite_view.png', 'Ảnh vệ tinh thực tế: Khối nhà mái ngói đỏ chữ L, sân trước lõm chữ L và sân sau alfresco kín kẹp giữa tường ranh')">
-            <img src="satellite_view.png" alt="Ảnh vệ tinh mái nhà">
-            <span>Không Ảnh Vệ Tinh Hiện Trạng</span>
-          </div>
-          <div class="cadastral-thumb" onclick="openLightbox('floorplan.jpg', 'Mặt bằng kiến trúc gốc: 119 m2 sàn nội thất + 36 m2 Carport đôi, tổng diện tích xây dựng 155 m2')">
-            <img src="floorplan.jpg" alt="Mặt bằng kiến trúc">
-            <span>Mặt Bằng Hiện Trạng (Floor Plan)</span>
+          <div class="svg-stage" id="svgStage">
+            <svg id="cadSvg" viewBox="0 0 800 1200" role="img" aria-label="Mặt bằng kiến trúc cảnh quan tương tác 50A Bungaree Road theo đúng tỷ lệ trắc địa"></svg>
           </div>
         </div>
 
-        <div class="table-container">
+        <aside class="panel-card" aria-live="polite">
+          <div class="inspector-body">
+            <div class="zone-pills" role="group" aria-label="Chọn nhanh phân khu">
+              <button type="button" class="zone-pill" data-zone="Z1" aria-pressed="true">Z1 · Sân trước</button>
+              <button type="button" class="zone-pill" data-zone="Z2" aria-pressed="false">Z2 · Sân giữa</button>
+              <button type="button" class="zone-pill" data-zone="Z3" aria-pressed="false">Z3 · Hông SE</button>
+              <button type="button" class="zone-pill" data-zone="Z4" aria-pressed="false">Z4 · Alfresco</button>
+              <button type="button" class="zone-pill" data-zone="Z5" aria-pressed="false">Z5 · Hông NW</button>
+            </div>
+            <h3 class="inspector-title" id="insTitle"></h3>
+            <div class="inspector-meta" id="insMeta"></div>
+            <p id="insDesc" style="font-size:0.9rem; color:var(--muted);"></p>
+            <ul class="inspector-list" id="insSpecs"></ul>
+            <div class="budget-row">
+              <div class="budget-box">
+                <small>Gói Tiết Kiệm (AUD)</small>
+                <strong id="insStd"></strong>
+              </div>
+              <div class="budget-box">
+                <small>Gói Kiến Trúc (AUD)</small>
+                <strong id="insSig"></strong>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="before-after" class="section">
+      <div class="section-head">
+        <h2>So Sánh Trực Quan Trước &amp; Sau Cải Tạo (Giữ 100% Kết Cấu Gốc)</h2>
+        <p>Kéo thanh trượt (hoặc dùng phím mũi tên) để kiểm chứng tường gạch vàng kem, mái ngói đỏ, vị trí cửa sổ và góc máy được khóa chặt hoàn toàn.</p>
+      </div>
+
+      <div class="ba-grid">
+        <article class="ba-card">
+          <h3>Mặt Tiền, Double Carport &amp; Đường Xe Đông Nam (Z1 · Z2 · Z3a)</h3>
+          <p class="sub">Giữ nguyên cây cọ, cột gạch Carport, 2 cửa sổ trước và toàn bộ tường gạch gốc</p>
+          <div class="ba-viewport" data-ba>
+            <img src="EXT_01_Front_Carport_Courtyard.jpg" alt="Phối cảnh mặt tiền sau cải tạo" width="1344" height="756" fetchpriority="high">
+            <div class="ba-before-wrap">
+              <img src="before_frontyard.jpg" alt="Hiện trạng mặt tiền trước cải tạo" width="1520" height="744">
+            </div>
+            <span class="ba-badge left">Hiện trạng</span>
+            <span class="ba-badge right">Thiết kế mới</span>
+            <div class="ba-divider"></div>
+            <div class="ba-knob" aria-hidden="true">↔</div>
+            <input type="range" min="0" max="100" value="42" class="ba-range" aria-label="Kéo để so sánh mặt tiền trước và sau cải tạo">
+          </div>
+          <div class="ba-actions">
+            <span>Freostone · Trần Spotted Gum · Cổng Monument</span>
+            <button type="button" class="zoom-btn" data-zoom="EXT_01_Front_Carport_Courtyard.jpg" data-caption="Phối cảnh Z1–Z2–Z3a: Giữ nguyên nhà gạch kem, ngói đỏ, cây cọ, 2 cửa sổ trước; nâng cấp đá Freostone, hộp AC gỗ, trần gỗ Carport và cổng nhôm Monument">Phóng to ảnh sau</button>
+          </div>
+        </article>
+
+        <article class="ba-card">
+          <h3>Sân Sau Nghỉ Dưỡng Alfresco &amp; Hành Lang Trúc (Z4 · Z3b)</h3>
+          <p class="sub">Giữ nguyên tường Master, Workshop, tường ranh 12.21 m và hàng rào cây bên trái</p>
+          <div class="ba-viewport" data-ba>
+            <img src="EXT_02_Rear_Alfresco_Sanctuary.jpg" alt="Phối cảnh sân sau Alfresco sau cải tạo" width="1344" height="756" loading="lazy">
+            <div class="ba-before-wrap">
+              <img src="before_backyard.jpg" alt="Hiện trạng sân sau trước cải tạo" width="1520" height="744" loading="lazy">
+            </div>
+            <span class="ba-badge left">Hiện trạng</span>
+            <span class="ba-badge right">Thiết kế mới</span>
+            <div class="ba-divider"></div>
+            <div class="ba-knob" aria-hidden="true">↔</div>
+            <input type="range" min="0" max="100" value="42" class="ba-range" aria-label="Kéo để so sánh sân sau trước và sau cải tạo">
+          </div>
+          <div class="ba-actions">
+            <span>Pergola 3.8×4.2 m · BBQ 2.6 m · Trúc mảnh</span>
+            <button type="button" class="zoom-btn" data-zoom="EXT_02_Rear_Alfresco_Sanctuary.jpg" data-caption="Phối cảnh Z4–Z3b: Dời giàn phơi sang Z5b, lắp bếp BBQ 2.6m, Pergola nhôm lam xoay độc lập 4 cột móng riêng, đá Freostone + cỏ Sir Walter, bồn cong 12.21m">Phóng to ảnh sau</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <button type="button" class="card-media" data-zoom="EXT_03_Aerial_3D_Site_Overview.jpg" data-caption="Phối cảnh 3D Drone tổng thể 5 phân khu trên lô đất 418 m²: lối xe vào thẳng Carport và sân giữa Z2 hoàn toàn thông thoáng, đường xe SE dẫn tới cổng Monument và sân sau Alfresco">
+            <img src="EXT_03_Aerial_3D_Site_Overview.jpg" alt="Góc nhìn drone 3D tổng thể toàn lô đất" width="1344" height="756" loading="lazy">
+            <span class="card-badge">Drone 3D Tổng Thể</span>
+          </button>
+          <div class="card-body">
+            <h3>Toàn Cảnh 5 Phân Khu Trên Lô 418 m²</h3>
+            <p>Khớp tuyệt đối hình học ranh gấp khúc Tây Bắc, mái ngói chữ L, Workshop mái phẳng và lối xe mở vào thẳng Carport lẫn Z2.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <button type="button" class="card-media" data-zoom="EXT_04_NW_Entry_Courtyard.jpg" data-caption="Sân đón riêng tư Tây Bắc (Z5a): Bước dạo đá vôi 800×400 mm, cỏ Dichondra, băng ghế Spotted Gum, Magnolia Little Gem, Gardenia thơm và đèn trụ bollard 2700K">
+            <img src="EXT_04_NW_Entry_Courtyard.jpg" alt="Phối cảnh sân đón riêng phía Tây Bắc" width="1344" height="756" loading="lazy">
+            <span class="card-badge">Z5a · Sân Đón NW</span>
+          </button>
+          <div class="card-body">
+            <h3>Sân Đón Riêng Tư Tây Bắc</h3>
+            <p>Hóa giải ranh gấp khúc 6.03 m thành lối dạo vườn mát rượi dẫn tới cửa chính gỗ sồi, điểm đèn bollard ấm áp buổi tối.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <button type="button" class="card-media contain" data-zoom="masterplan_2d_scale.png" data-caption="Bản vẽ kỹ thuật CAD 2D chuẩn tỷ lệ 1:100 lập từ tọa độ Landgate DIA 91274 (sai số 0.009 m)">
+            <img src="masterplan_2d_scale.png" alt="Bản vẽ mặt bằng tổng thể 2D CAD" width="1632" height="2664" loading="lazy">
+            <span class="card-badge">Bản Vẽ CAD 1:100</span>
+          </button>
+          <div class="card-body">
+            <h3>Bản Vẽ Kỹ Thuật 2D Chuẩn Tỷ Lệ</h3>
+            <p>Đầy đủ kích thước 6 cạnh sổ đỏ, lùi hông SE 3.00 m, sân giữa 6.10 × 5.90 m, cửa đi/cửa sổ và chú giải vật liệu.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="zones" class="section">
+      <div class="section-head">
+        <h2>Chi Tiết Kỹ Thuật 5 Phân Khu &amp; Danh Mục Cây WA Waterwise</h2>
+        <p>Vật liệu bền nắng gió Perth, tiết kiệm nước và miễn giấy phép đập phá kết cấu (City of Canning R-Codes).</p>
+      </div>
+
+      <div class="tabs-shell">
+        <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="Chi tiết 5 phân khu ngoại thất">
+          <button type="button" role="tab" id="tab-z1" aria-selected="true" focusgroupstart>Z1 · Sân Trước</button>
+          <button type="button" role="tab" id="tab-z2" aria-selected="false">Z2 · Sân Giữa 36m²</button>
+          <button type="button" role="tab" id="tab-z3" aria-selected="false">Z3 · Hông SE 3.0m</button>
+          <button type="button" role="tab" id="tab-z4" aria-selected="false">Z4 · Alfresco Sau</button>
+          <button type="button" role="tab" id="tab-z5" aria-selected="false">Z5 · Đón NW &amp; Phơi</button>
+        </div>
+
+        <div class="tab-panels">
+          <div role="tabpanel" id="panel-z1" aria-labelledby="tab-z1" tabindex="0">
+            <div class="panel-inner">
+              <div class="spec-box">
+                <h4>Sân Trước &amp; Lối Vào (58.15 m²)</h4>
+                <ul>
+                  <li>Giữ thông thoáng toàn bộ vệt xe từ Bungaree Rd vào cả Carport và Z2.</li>
+                  <li>Bồn cây trái bo đá vôi honed limestone 200 mm quanh gốc cọ trưởng thành.</li>
+                  <li>Phủ Karri &amp; Peat mulch 75 mm giữ ẩm, đèn hắt 2700K IP65.</li>
+                </ul>
+              </div>
+              <div class="spec-box">
+                <h4>Double Carport (5.9 × 6.1 m)</h4>
+                <ul>
+                  <li>Ốp trần gỗ Spotted Gum + 4 đèn LED âm trần IP65 (3000K).</li>
+                  <li>Ốp lam dọc Spotted Gum lên vách gạch khuất sáng phía sau.</li>
+                  <li>Rào thấp 1.2 m nan nhôm Monument (độ hở ≥ 50% chuẩn R-Codes).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-z2" aria-labelledby="tab-z2" hidden="until-found">
+            <div class="panel-inner">
+              <div class="spec-box">
+                <h4>Mặt Sân Đa Năng (6.10 × 5.90 m)</h4>
+                <ul>
+                  <li>Thay gạch xương cá đỏ cũ bằng đá Freostone / porcelain kem cát chịu tải.</li>
+                  <li>Đường viền gạch basalt than mảnh 150 mm phân tách đỗ xe và lối đi bộ.</li>
+                </ul>
+              </div>
+              <div class="spec-box">
+                <h4>Che Kỹ Thuật &amp; Bồn Cửa Sổ</h4>
+                <ul>
+                  <li>Hộp gỗ lam thoáng Spotted Gum che kín cục nóng AC dưới cửa Living.</li>
+                  <li>Bồn cây đá vôi 450 mm trồng Rosemary, Lavender, Grevillea lùn.</li>
+                  <li>Mái hắt nhôm Monument mảnh phía trên hai cửa sổ giảm nắng xế Tây Nam.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-z3" aria-labelledby="tab-z3" hidden="until-found">
+            <div class="panel-inner">
+              <div class="spec-box">
+                <h4>Z3a · Đường Xe Trước Cổng (46.73 m²)</h4>
+                <ul>
+                  <li>Mài phủ bê tông lộ đá thạch anh vàng nhạt Honed Quartz Aggregate.</li>
+                  <li>Tủ gỗ lam bản lề che gọn đồng hồ điện/gas (chuẩn Western Power).</li>
+                  <li>Bậc granite chìm trước cửa Laundry + cổng đôi Monument 2.8 m.</li>
+                </ul>
+              </div>
+              <div class="spec-box">
+                <h4>Z3b · Hành Lang Trúc Cảnh (19.50 m²)</h4>
+                <ul>
+                  <li>Bước dạo đá vôi 800 × 400 mm trên sỏi sông 14 mm &amp; cỏ Dichondra.</li>
+                  <li>Trúc mảnh Slender Weaver Bamboo dọc dải 500 mm sát hàng rào SE.</li>
+                  <li>View xanh thư giãn từ cửa sổ Bathroom, Ensuite và Master Bedroom.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-z4" aria-labelledby="tab-z4" hidden="until-found">
+            <div class="panel-inner">
+              <div class="spec-box">
+                <h4>Pergola &amp; BBQ (46.10 m²)</h4>
+                <ul>
+                  <li>Dời giàn phơi sang Z5b, lắp bếp BBQ đá 2.6 m tựa tường gạch Master.</li>
+                  <li>Pergola nhôm lam xoay Monument 3.8 × 4.2 m đứng độc lập 4 cột móng riêng.</li>
+                  <li>Hộp gỗ Spotted Gum che cục nóng AC góc Master + đèn dây festoon 2700K.</li>
+                </ul>
+              </div>
+              <div class="spec-box">
+                <h4>Sàn, Cỏ &amp; Bồn Cong 12.21 m</h4>
+                <ul>
+                  <li>Lát ~24 m² đá vôi Freostone 500 × 500 mm mát chân (chống trượt P5).</li>
+                  <li>Thảm cỏ thật Sir Walter Buffalo (~16 m²) viền thép đen sắc gọn.</li>
+                  <li>Ghế bồn cây cong 350 mm trồng Frangipani, Strelitzia, Lilly Pilly &amp; Star Jasmine.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-z5" aria-labelledby="tab-z5" hidden="until-found">
+            <div class="panel-inner">
+              <div class="spec-box">
+                <h4>Z5a · Sân Đón Tây Bắc (29.26 m²)</h4>
+                <ul>
+                  <li>Đường bước dạo đá vôi uốn cong qua sỏi sáng &amp; Dichondra tới sảnh Entry.</li>
+                  <li>Băng ghế Spotted Gum tựa rào 6.03 m, đèn trụ bollard 2700K.</li>
+                  <li>Cây Magnolia 'Little Gem', Gardenia thơm ngát &amp; Ficus pumila phủ tôn.</li>
+                </ul>
+              </div>
+              <div class="spec-box">
+                <h4>Z5b · Hành Lang Kỹ Thuật (13.23 m²)</h4>
+                <ul>
+                  <li>Lắp lại giàn phơi gập Hills kín tầm nhìn từ sân tiệc Alfresco.</li>
+                  <li>Bồn nước mưa mảnh 1.000 L đấu ống xối Workshop tưới cây Waterwise.</li>
+                  <li>Lối sỏi đầm gọn gàng dẫn ra cửa sau/tường ranh 8.39 m.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:24px;">
+        <div tabindex="0" role="region" aria-labelledby="plant-table-cap" class="table-wrapper">
           <table>
+            <caption id="plant-table-cap">Danh Mục Cây Trồng Bản Địa &amp; Chịu Hạn WA Waterwise</caption>
             <thead>
               <tr>
-                <th>Không Gian</th>
-                <th>Kích Thước Thật (m)</th>
-                <th>Diện Tích (m²)</th>
-                <th>Ràng Buộc Kết Cấu & Giải Pháp Cải Tạo</th>
+                <th>Tên khoa học</th>
+                <th>Tên tiếng Việt / Thường gọi</th>
+                <th>Phân khu</th>
+                <th>Cao trưởng thành</th>
+                <th>Nhu cầu nước</th>
               </tr>
             </thead>
             <tbody>
-              <tr>
-                <td><strong>Living / Dining</strong></td>
-                <td>6.9m × 3.6m</td>
-                <td>24.84 m²</td>
-                <td>Bề ngang hẹp 3.6m; tường Tây có cửa lùa Entry; tường Đông giáp Carport. Dùng sofa thẳng 2.3m, kệ TV siêu mỏng 300mm, bàn ăn oval + ghế băng banquette.</td>
-              </tr>
-              <tr>
-                <td><strong>Kitchen & Pantry</strong></td>
-                <td>4.2m × 3.1m</td>
-                <td>13.02 m²</td>
-                <td>Giữ nguyên vị trí bồn rửa dưới cửa sổ tường Đông (hướng rặng trúc), làm mới tủ chữ L kịch trần và đảo bếp uốn cong 2.0m x 0.9m.</td>
-              </tr>
-              <tr>
-                <td><strong>Workshop (Phòng xưởng)</strong></td>
-                <td>3.0m × 6.3m</td>
-                <td>18.90 m²</td>
-                <td><strong>Giữ 100% tường gạch mộc chịu lực</strong>. Sơn limewash trắng ngà Bauwerk, sàn epoxy xám, nửa trước làm Studio, nửa sau làm xưởng thủ công & quầy bar.</td>
-              </tr>
-              <tr>
-                <td><strong>Sân Sau Alfresco</strong></td>
-                <td>~4.0m × 6.0m</td>
-                <td>~24 – 30 m²</td>
-                <td>Kẹp giữa tường sau nhà và ranh 12.21m. Lát đá Freostone mát chân, lắp pergola nhôm lam xoay độc lập không tì lực vào mái ngói.</td>
-              </tr>
-              <tr>
-                <td><strong>Double Carport</strong></td>
-                <td>5.9m × 6.1m</td>
-                <td>36.00 m²</td>
-                <td>Hệ cột gạch chịu lực giữ nguyên; đổ bê tông mài Honed Aggregate chống trơn; đóng trần phẳng tích hợp 4 đèn LED Downlight.</td>
-              </tr>
-              <tr>
-                <td><strong>Main Bathroom</strong></td>
-                <td>3.2m × 1.8m</td>
-                <td>5.76 m²</td>
-                <td>Bề ngang 1.8m; vanity gỗ sồi treo tường 1.2m, bồn cầu khối sát tường, buồng tắm đứng walk-in 1.8m ở đáy phòng với vách kính không khung.</td>
-              </tr>
+              <tr><th><em>Anigozanthos</em> 'Bush Gem'</th><td data-label="Tên thường gọi">Hoa Chân Chuột Túi đỏ cam</td><td data-label="Phân khu">Z1, Z2</td><td data-label="Cao">0.6 – 0.8 m</td><td data-label="Nước">Thấp (Waterwise)</td></tr>
+              <tr><th><em>Westringia</em> 'Grey Box'</th><td data-label="Tên thường gọi">Bụi bạc cắt cầu chịu hạn</td><td data-label="Phân khu">Z1</td><td data-label="Cao">0.4 – 0.6 m</td><td data-label="Nước">Rất thấp</td></tr>
+              <tr><th><em>Dianella revoluta</em></th><td data-label="Tên thường gọi">Lan cỏ Flax Lily</td><td data-label="Phân khu">Z1, Z3b</td><td data-label="Cao">0.5 – 0.7 m</td><td data-label="Nước">Rất thấp</td></tr>
+              <tr><th><em>Lavandula</em> &amp; <em>Rosmarinus</em></th><td data-label="Tên thường gọi">Oải hương &amp; Hương thảo</td><td data-label="Phân khu">Z2</td><td data-label="Cao">0.4 – 0.6 m</td><td data-label="Nước">Thấp</td></tr>
+              <tr><th><em>Bambusa textilis</em> 'Gracilis'</th><td data-label="Tên thường gọi">Trúc cảnh thân mảnh</td><td data-label="Phân khu">Z3b</td><td data-label="Cao">3.0 – 5.0 m</td><td data-label="Nước">Trung bình</td></tr>
+              <tr><th><em>Trachelospermum jasminoides</em></th><td data-label="Tên thường gọi">Nhài sao leo thơm</td><td data-label="Phân khu">Z3b, Z4</td><td data-label="Cao">Leo 2 – 3 m</td><td data-label="Nước">Thấp – TB</td></tr>
+              <tr><th><em>Plumeria obtusa</em> 'Dwarf'</th><td data-label="Tên thường gọi">Sứ trắng lùn (Frangipani)</td><td data-label="Phân khu">Z4</td><td data-label="Cao">2.0 – 2.5 m</td><td data-label="Nước">Thấp</td></tr>
+              <tr><th><em>Syzygium australe</em> 'Tiny Trev'</th><td data-label="Tên thường gọi">Lilly Pilly tạo phông xanh</td><td data-label="Phân khu">Z4</td><td data-label="Cao">1.8 – 2.5 m</td><td data-label="Nước">Thấp – TB</td></tr>
+              <tr><th><em>Magnolia</em> 'Little Gem'</th><td data-label="Tên thường gọi">Mộc lan lùn bóng mát</td><td data-label="Phân khu">Z5a</td><td data-label="Cao">3.0 – 4.0 m</td><td data-label="Nước">Trung bình</td></tr>
+              <tr><th><em>Gardenia augusta</em> 'Florida'</th><td data-label="Tên thường gọi">Dành dành hoa trắng thơm</td><td data-label="Phân khu">Z5a</td><td data-label="Cao">0.8 – 1.2 m</td><td data-label="Nước">Trung bình</td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: PHƯƠNG ÁN 1 -->
-    <section id="pa1-luxury" class="section-block">
-      <div class="section-header">
-        <h2>🏆 Phương Án 1: Hiện Đại & Bản Địa Úc (Australian Contemporary Luxury)</h2>
-        <p>Bảo tồn 100% tường nhà và phòng xưởng · Tối ưu thị giác bằng gỗ Sồi bản địa (Tasmanian Oak), đá không Silica và cảnh quan Waterwise</p>
+    <section id="budget" class="section">
+      <div class="section-head">
+        <h2>Dự Toán Chi Phí Ngoại Thất 5 Phân Khu (AUD · Đã Gồm GST 10%)</h2>
+        <p>Đơn giá tham khảo thợ có chứng chỉ tại Perth, WA (2025–2026). Có thể chia 2 đợt thi công để tối ưu dòng tiền.</p>
       </div>
 
-      <div class="grid-3">
-
-        <!-- Card 1: Alfresco -->
-        <div class="card">
-          <div class="card-img-wrapper" onclick="openLightbox('PA1_01_San_Sau_Alfresco_Chuan.jpg', 'PA1 - Sân sau Alfresco nghỉ dưỡng: Lát đá vôi Freostone, pergola nhôm lam xoay độc lập, lam gỗ nhựa che ranh sau 12.21m, bàn ăn Teak 6 chỗ')">
-            <img src="PA1_01_San_Sau_Alfresco_Chuan.jpg" alt="Sân sau Alfresco">
-            <span class="card-badge">Sân Sau · Alfresco</span>
-            <span class="card-zoom-hint">🔍 Phóng to</span>
-          </div>
-          <div class="card-body">
-            <h3>Ốc Đảo Sân Sau Nghỉ Dưỡng</h3>
-            <span class="card-dim">Kích thước: ~4.0m × 6.0m</span>
-            <p>Sân sau khép kín kẹp giữa tường sau nhà và hàng rào ranh 12.21m. Lát đá vôi tái cấu trúc Freostone mát chân (chuẩn P5 chống trượt). Hệ pergola nhôm đứng độc lập trên 4 móng riêng không đè lực lên mái ngói hiện trạng.</p>
-            <ul class="spec-list">
-              <li><strong>Mặt sàn:</strong> Đá Freostone 400×400×40mm màu kem Travertine.</li>
-              <li><strong>Mái che:</strong> Pergola nhôm đen mờ louvered đóng/mở linh hoạt.</li>
-              <li><strong>Cây xanh:</strong> Dây leo Star Jasmine & tường cây Lilly Pilly.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Card 2: Frontyard & Carport -->
-        <div class="card">
-          <div class="card-img-wrapper" onclick="openLightbox('PA1_02_San_Truoc_Carport_Chuan.jpg', 'PA1 - Sân trước & Carport đôi: Mặt tiền 16.20m, bê tông mài lộ đá tự nhiên, trần phẳng đèn LED, thảm thực vật bản địa WA chịu hạn')">
-            <img src="PA1_02_San_Truoc_Carport_Chuan.jpg" alt="Sân trước và Carport">
-            <span class="card-badge">Sân Trước & Carport</span>
-            <span class="card-zoom-hint">🔍 Phóng to</span>
-          </div>
-          <div class="card-body">
-            <h3>Mặt Tiền & Nhà Xe Đôi</h3>
-            <span class="card-dim">Mặt tiền: 16.20m | Carport: 5.9m × 6.1m</span>
-            <p>Tôn vinh mái ngói đỏ truyền thống và hệ cột gạch bằng sàn bê tông mài lộ đá cao cấp. Lối đi bộ bằng các tấm đan bê tông lớn đặt so le giữa thảm cỏ Zoysia không cần cắt tỉa và hoa Chân Chuột Túi (Kangaroo Paw).</p>
-            <ul class="spec-list">
-              <li><strong>Sàn Carport:</strong> Bê tông mài Honed Aggregate cắt ron chống nứt.</li>
-              <li><strong>Trần Carport:</strong> Tấm James Hardie Villaboard sơn trắng + 4 LED IP65.</li>
-              <li><strong>Thực vật:</strong> Cây bạc hà WA (Agonis flexuosa) & hoa Grevillea đỏ.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Card 3: Living & Dining -->
-        <div class="card">
-          <div class="card-img-wrapper" onclick="openLightbox('PA1_03_Living_Dining_Chuan.jpg', 'PA1 - Phòng khách & phòng ăn: Chiều dài 6.9m, bề ngang chuẩn 3.6m, sofa văng 2.3m bọc vải bouclé, kệ TV siêu mỏng 300mm, bàn oval và ghế băng banquette')">
-            <img src="PA1_03_Living_Dining_Chuan.jpg" alt="Phòng khách và phòng ăn">
-            <span class="card-badge">Living & Dining</span>
-            <span class="card-zoom-hint">🔍 Phóng to</span>
-          </div>
-          <div class="card-body">
-            <h3>Phòng Khách & Phòng Ăn</h3>
-            <span class="card-dim">Kích thước: 6.9m × 3.6m (24.84 m²)</span>
-            <p>Hóa giải triệt để bề ngang 3.6m bằng tỷ lệ nội thất may đo: Kệ TV treo tường siêu mỏng 300mm giải phóng tầm mắt, sofa văng thẳng 2.3m tạo lối đi trung tâm rộng tới 2.4m, bàn ăn oval kết hợp ghế băng banquette sát tường.</p>
-            <ul class="spec-list">
-              <li><strong>Sàn:</strong> Sàn Hybrid chống nước 100% vân gỗ Spotted Gum.</li>
-              <li><strong>Tường:</strong> Sơn Dulux Natural White™ (LRV 85% phản xạ ánh sáng).</li>
-              <li><strong>Cửa lùa:</strong> Giữ khung cửa sảnh, thay cánh kính sọc mờ (Fluted Glass).</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Card 4: Kitchen -->
-        <div class="card">
-          <div class="card-img-wrapper" onclick="openLightbox('PA1_04_Kitchen_Chuan.jpg', 'PA1 - Không gian bếp & đảo bếp: Bàn đảo 2.0m x 0.9m uốn cong ốp lam gỗ sồi, mặt đá Caesarstone Mineral không silica, bồn rửa nhìn ra hàng trúc cảnh hông 1.3m')">
-            <img src="PA1_04_Kitchen_Chuan.jpg" alt="Nhà bếp hiện đại">
-            <span class="card-badge">Bếp & Đảo Bếp</span>
-            <span class="card-zoom-hint">🔍 Phóng to</span>
-          </div>
-          <div class="card-body">
-            <h3>Không Gian Bếp Đương Đại</h3>
-            <span class="card-dim">Kích thước: 4.2m × 3.1m (13.02 m²)</span>
-            <p>Giữ nguyên 100% vị trí đường nước và điện. Tủ bếp kịch trần laminate vân gỗ sồi Tasmania. Bàn đảo bếp 2.0m x 0.9m mặt đá thác đổ (Waterfall). Cửa sổ bồn rửa nhìn thẳng ra hàng trúc Slender Weaver xanh mát dọc hành lang hông 1.3m.</p>
-            <ul class="spec-list">
-              <li><strong>Mặt đá:</strong> Caesarstone Mineral™ Calm White (Không chứa Silica độc hại).</li>
-              <li><strong>Hệ tủ:</strong> Polytec Woodmatt Tasmanian Oak phối Classic White Matt.</li>
-              <li><strong>Phụ kiện:</strong> Ngăn kéo trượt thông minh Blum Space Tower trong Pantry.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Card 5: Workshop Studio -->
-        <div class="card">
-          <div class="card-img-wrapper" onclick="openLightbox('PA1_05_Workshop_Studio_Chuan.jpg', 'PA1 - Xưởng Workshop đa năng: Bảo tồn 100% tường gạch mộc chịu lực quét vôi Bauwerk trắng ngà, sàn epoxy, nửa trước làm Studio, nửa sau làm xưởng thủ công & quầy bar')">
-            <img src="PA1_05_Workshop_Studio_Chuan.jpg" alt="Xưởng Workshop đa năng">
-            <span class="card-badge">Workshop · Hybrid Studio</span>
-            <span class="card-zoom-hint">🔍 Phóng to</span>
-          </div>
-          <div class="card-body">
-            <h3>Workshop: Studio & Xưởng Thủ Công</h3>
-            <span class="card-dim">Kích thước: 3.0m × 6.3m (18.90 m²)</span>
-            <p><strong>Bảo toàn 100% tường gạch chịu lực hiện hữu.</strong> Quét vôi khoáng tự nhiên Bauwerk Limewash trắng ngà tôn vinh vẻ đẹp công nghiệp (Industrial Heritage). Nửa trước là phòng làm việc tại gia đón sáng sân trước; nửa sau là bàn nguội cơ khí và quầy bar.</p>
-            <ul class="spec-list">
-              <li><strong>Tường & Sàn:</strong> Vôi khoáng thở Bauwerk trắng + Sàn Epoxy xám sỏi.</li>
-              <li><strong>Khu làm việc:</strong> Bàn Studio gỗ sồi dài 2.0m + Đèn rây nam châm.</li>
-              <li><strong>Khu kỹ thuật:</strong> Bàn nguội mặt gỗ cứng 2.4m + Pegboard thép đen treo đồ.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Card 6: Bathroom -->
-        <div class="card">
-          <div class="card-img-wrapper" onclick="openLightbox('PA1_07_Main_Bathroom_Chuan.jpg', 'PA1 - Phòng tắm chính: Bề ngang 1.8m, vanity gỗ sồi treo tường 1.2m, vách kính tắm không khung 10mm, buồng tắm walk-in 1.8m ở đáy phòng')">
-            <img src="PA1_07_Main_Bathroom_Chuan.jpg" alt="Phòng tắm chính">
-            <span class="card-badge">Phòng Tắm Chính</span>
-            <span class="card-zoom-hint">🔍 Phóng to</span>
-          </div>
-          <div class="card-body">
-            <h3>Phòng Tắm Chính & Ensuite</h3>
-            <span class="card-dim">Kích thước: 3.2m × 1.8m (5.76 m²)</span>
-            <p>Giữ nguyên 100% vị trí cấp thoát nước. Bố trí thiết bị thẳng một bên tường giúp lối đi rộng tới 1.3m. Tủ vanity gỗ sồi treo tường để lộ sàn gạch, bồn cầu khối sát tường Caroma Urbane II và buồng tắm đứng Walk-in trọn vẹn bề ngang 1.8m ở đáy phòng.</p>
-            <ul class="spec-list">
-              <li><strong>Gạch:</strong> Porcelain vân Travertine 600×600mm kịch trần (giảm ron).</li>
-              <li><strong>Vách kính:</strong> Kính cường lực không khung 10mm phụ kiện đồng xước.</li>
-              <li><strong>Thiết bị:</strong> Sen cây đôi ABI Interiors Brushed Brass chuẩn WELS 5 sao.</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SECTION 3: PHƯƠNG ÁN 2 -->
-    <section id="pa2-floral" class="section-block">
-      <div class="section-header">
-        <h2>🌸 Phương Án 2: Vườn Hoa & Kinh Tế (Floral Cottage & Budget)</h2>
-        <p>Tối ưu chi phí đầu tư · Giữ nguyên cấu trúc nhà cũ · Cảnh quan sân vườn hoa thơ mộng · Cải tạo phòng tắm tiết kiệm</p>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-img-wrapper" onclick="openLightbox('PA2_01_San_Vuon_Hoa_Sau.jpg', 'PA2 - Sân sau vườn hoa: Thảm cỏ mềm, lối dạo đá phiến, giàn hoa hồng leo lãng mạn và góc trà thư giãn')">
-            <img src="PA2_01_San_Vuon_Hoa_Sau.jpg" alt="Sân sau vườn hoa">
-            <span class="card-badge">Sân Sau Vườn Hoa</span>
-            <span class="card-zoom-hint">🔍 Phóng to</span>
-          </div>
-          <div class="card-body">
-            <h3>Góc Trà Thư Giãn Sân Sau</h3>
-            <p>Giữ lại phần lớn thảm cỏ xanh tự nhiên, bổ sung lối dạo bằng đá phiến bước dạo. Dọc bờ tường ranh giới trồng hoa hồng leo, cẩm tú cầu và oải hương thơm ngát. Bố trí bộ bàn ghế sắt uốn ngoài trời phong cách Country Cottage.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-img-wrapper" onclick="openLightbox('PA2_02_San_Truoc_Vuon_Hoa.jpg', 'PA2 - Sân trước vườn hoa: Dải hoa rực rỡ dọc lối đi, giữ nguyên đường xe carport bê tông cũ')">
-            <img src="PA2_02_San_Truoc_Vuon_Hoa.jpg" alt="Sân trước vườn hoa">
-            <span class="card-badge">Sân Trước Rực Rỡ</span>
-            <span class="card-zoom-hint">🔍 Phóng to</span>
-          </div>
-          <div class="card-body">
-            <h3>Sân Trước Vườn Hoa Lãng Mạn</h3>
-            <p>Vệ sinh áp lực cao mặt sân bê tông Carport hiện hữu. Trồng dải hoa nhiều tầng dọc theo hàng rào và bậu cửa sổ phòng ngủ với hoa phong lữ, hoa cúc mắt ngọc và dạ yến thảo rực rỡ sắc màu, chi phí đầu tư thấp.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-img-wrapper" onclick="openLightbox('PA2_03_Phong_Tam_Kinh_Te.jpg', 'PA2 - Phòng tắm kinh tế: Giữ nguyên gạch nền, sơn epoxy chống thấm gạch tường, thay phụ kiện sen vòi mới')">
-            <img src="PA2_03_Phong_Tam_Kinh_Te.jpg" alt="Phòng tắm kinh tế">
-            <span class="card-badge">Phòng Tắm Kinh Tế</span>
-            <span class="card-zoom-hint">🔍 Phóng to</span>
-          </div>
-          <div class="card-body">
-            <h3>Cải Tạo Phòng Tắm Tiết Kiệm</h3>
-            <p>Áp dụng giải pháp sơn phủ chuyên dụng Tile & Tub Epoxy lên bề mặt gạch tường cũ, giữ nguyên kết cấu sàn và đường ống. Thay mới bộ sen vòi, mặt lavabo gỗ công nghiệp và gương led tròn hiện đại.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-img-wrapper" onclick="openLightbox('PA2_04_Noi_That_Kinh_Te.jpg', 'PA2 - Nội thất kinh tế: Tận dụng sofa hiện có, sơn lại tường màu trắng sáng, bổ sung thảm dệt và đèn sàn')">
-            <img src="PA2_04_Noi_That_Kinh_Te.jpg" alt="Nội thất kinh tế">
-            <span class="card-badge">Nội Thất Kinh Tế</span>
-            <span class="card-zoom-hint">🔍 Phóng to</span>
-          </div>
-          <div class="card-body">
-            <h3>Nội Thất Tinh Gọn & Tái Sử Dụng</h3>
-            <p>Tận dụng lại bộ sofa và đồ gỗ hiện hữu. Sơn mới toàn bộ trần tường bằng sơn Dulux trắng sáng, bổ sung thảm dệt sợi tự nhiên, rèm voan cản sáng và hệ tranh treo tường nghệ thuật tối giản.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 4: SO SÁNH & DỰ TOÁN NGÂN SÁCH -->
-    <section id="so-sanh" class="section-block">
-      <div class="section-header">
-        <h2>⚖️ Bảng So Sánh Chi Tiết & Dự Toán Ngân Sách Thực Tế (AUD)</h2>
-        <p>Bảng giá thị trường Perth, WA (2024–2025) · Đã bao gồm nhân công thợ có bằng cấp (Licensed Tradies), vật tư & thuế GST 10%</p>
-      </div>
-
-      <div class="table-container">
+      <div tabindex="0" role="region" aria-labelledby="ext-budget-cap" class="table-wrapper">
         <table>
+          <caption id="ext-budget-cap">Ngân Sách Cải Tạo Ngoại Thất Theo Từng Phân Khu (Z1 – Z5b)</caption>
           <thead>
             <tr>
-              <th>Hạng Mục Cải Tạo</th>
-              <th>Phương Án 1 (Hiện Đại Bản Địa)</th>
-              <th>Phương Án 2 (Vườn Hoa Kinh Tế)</th>
-              <th>Dự Toán PA1 (AUD)</th>
-              <th>Dự Toán PA2 (AUD)</th>
+              <th>Phân khu</th>
+              <th>Diện tích</th>
+              <th>Phạm vi công việc chính</th>
+              <th>Gói Tiết Kiệm</th>
+              <th>Gói Kiến Trúc</th>
             </tr>
           </thead>
           <tbody>
-            <tr>
-              <td><strong>Cảnh quan Sân trước & Carport</strong></td>
-              <td>Bê tông mài Honed Aggregate + Trần Carport LED + Cây bản địa WA Waterwise</td>
-              <td>Vệ sinh bê tông cũ + Trồng hoa phong lữ, oải hương ven lối đi</td>
-              <td><span class="price-luxury">$16,500 – $24,000</span></td>
-              <td><span class="price-standard">$3,500 – $6,000</span></td>
-            </tr>
-            <tr>
-              <td><strong>Sân sau & Hành lang hông</strong></td>
-              <td>Lát đá Freostone + Pergola nhôm lam xoay độc lập + Ốp gỗ ranh 12.21m</td>
-              <td>Giữ thảm cỏ xanh + Lối dạo đá phiến + Bàn ghế sắt ngoài trời</td>
-              <td><span class="price-luxury">$18,000 – $28,500</span></td>
-              <td><span class="price-standard">$4,500 – $8,000</span></td>
-            </tr>
-            <tr>
-              <td><strong>Phòng Bếp & Đảo Bếp</strong></td>
-              <td>Đóng mới tủ bếp kịch trần + Đảo bếp Waterfall + Đá Caesarstone Mineral</td>
-              <td>Sơn lại cánh tủ cũ + Thay tay nắm & vòi nước + Giữ nguyên mặt bếp</td>
-              <td><span class="price-luxury">$22,000 – $34,000</span></td>
-              <td><span class="price-standard">$4,000 – $7,500</span></td>
-            </tr>
-            <tr>
-              <td><strong>Phòng Khách, Ăn & Sảnh</strong></td>
-              <td>Kệ TV treo 300mm + Bàn ăn oval & banquette + Cửa lùa kính sọc + Rèm kịch trần</td>
-              <td>Tận dụng sofa cũ + Bàn ăn 4 ghế gọn + Thảm dệt & rèm mới</td>
-              <td><span class="price-luxury">$9,500 – $15,500</span></td>
-              <td><span class="price-standard">$2,500 – $4,500</span></td>
-            </tr>
-            <tr>
-              <td><strong>Phòng Workshop Đa Năng</strong></td>
-              <td>Sơn Limewash tường gạch mộc + Sàn Epoxy + Bàn Studio & Bàn nguội cơ khí</td>
-              <td>Giữ nguyên làm kho chứa đồ + Lắp kệ thép rời Bunnings</td>
-              <td><span class="price-luxury">$6,500 – $11,000</span></td>
-              <td><span class="price-standard">$1,000 – $2,000</span></td>
-            </tr>
-            <tr>
-              <td><strong>2 Phòng Tắm, Laundry & WC</strong></td>
-              <td>Ốp gạch Porcelain kịch trần + Vách kính không khung + Vanity gỗ sồi + Sen ABI</td>
-              <td>Sơn epoxy phủ gạch cũ + Thay mặt lavabo & gương led + Thay vòi sen</td>
-              <td><span class="price-luxury">$28,000 – $42,000</span></td>
-              <td><span class="price-standard">$6,000 – $11,000</span></td>
-            </tr>
-            <tr>
-              <td><strong>Sàn Sàn, Sơn Tường & Đèn Điện</strong></td>
-              <td>Lát sàn Hybrid chống nước toàn nhà + Sơn Dulux 3 lớp + Tủ âm tường 3 phòng</td>
-              <td>Vệ sinh sàn cũ/thay thảm phòng ngủ + Sơn tường trắng cơ bản</td>
-              <td><span class="price-luxury">$19,500 – $27,000</span></td>
-              <td><span class="price-standard">$6,500 – $10,000</span></td>
-            </tr>
-            <tr>
-              <td><strong>Đồ Rời Nội Thất (Loose Furniture)</strong></td>
-              <td>Sofa văng 2.3m bouclé + Bàn ăn oval + Ghế bar + Bộ bàn ghế tiệc Alfresco</td>
-              <td>Tái sử dụng đồ cũ + Mua bổ sung đôn trà, tranh treo tường</td>
-              <td><span class="price-luxury">$12,000 – $22,000</span></td>
-              <td><span class="price-standard">$3,000 – $6,000</span></td>
-            </tr>
-            <tr>
-              <td><strong>Dự Phòng Phí (10%)</strong></td>
-              <td>Dự phòng xử lý kỹ thuật âm tường</td>
-              <td>Dự phòng phát sinh nhỏ</td>
-              <td><span class="price-luxury">$13,200 – $20,400</span></td>
-              <td><span class="price-standard">$3,100 – $5,500</span></td>
-            </tr>
-            <tr style="background:#f4f1ea; font-size:1.05rem;">
-              <td><strong>TỔNG CỘNG DỰ TOÁN (AUD)</strong></td>
-              <td colspan="2"><strong>Bao gồm Nhân công + Vật tư + Thuế GST 10% tại Perth</strong></td>
-              <td><strong style="color:var(--primary-dark); font-size:1.2rem;">$145,200 – $224,400</strong></td>
-              <td><strong style="color:var(--primary-light); font-size:1.2rem;">$34,100 – $60,500</strong></td>
-            </tr>
+            <tr><th>Z1 · Sân trước &amp; Carport</th><td data-label="Diện tích" class="num">58.2 m² (+36.8)</td><td data-label="Công việc">Bồn đá vôi cong, mulch, cây WA, trần gỗ Spotted Gum + 4 LED, rào thấp 1.2 m</td><td data-label="Tiết kiệm" class="num tier-std">$6,000 – $8,500</td><td data-label="Kiến trúc" class="num tier-sig">$12,000 – $17,500</td></tr>
+            <tr><th>Z2 · Sân đón trung tâm</th><td data-label="Diện tích" class="num">36.2 m²</td><td data-label="Công việc">Lát Freostone viền basalt, hộp gỗ AC, bồn cửa sổ, mái hắt nhôm mảnh</td><td data-label="Tiết kiệm" class="num tier-std">$4,500 – $6,500</td><td data-label="Kiến trúc" class="num tier-sig">$9,500 – $13,000</td></tr>
+            <tr><th>Z3 · Hông Đông Nam</th><td data-label="Diện tích" class="num">66.2 m²</td><td data-label="Công việc">Honed Aggregate, tủ đồng hồ, cổng Monument 2.8 m, bước dạo đá &amp; trúc mảnh</td><td data-label="Tiết kiệm" class="num tier-std">$4,000 – $6,000</td><td data-label="Kiến trúc" class="num tier-sig">$9,500 – $13,500</td></tr>
+            <tr><th>Z4 · Sân sau Alfresco</th><td data-label="Diện tích" class="num">46.1 m²</td><td data-label="Công việc">Pergola nhôm 3.8×4.2 m độc lập, BBQ 2.6 m, Freostone, cỏ Sir Walter, bồn cong 12.21 m</td><td data-label="Tiết kiệm" class="num tier-std">$5,500 – $8,000</td><td data-label="Kiến trúc" class="num tier-sig">$12,500 – $17,500</td></tr>
+            <tr><th>Z5 · Sân NW &amp; Phơi đồ</th><td data-label="Diện tích" class="num">42.5 m²</td><td data-label="Công việc">Bước dạo đá, băng ghế, Magnolia/Gardenia, đèn bollard, dời giàn phơi, bồn mưa 1000L</td><td data-label="Tiết kiệm" class="num tier-std">$2,000 – $3,000</td><td data-label="Kiến trúc" class="num tier-sig">$4,500 – $6,500</td></tr>
+            <tr class="total-row"><th>TỔNG NGOẠI THẤT (AUD)</th><td data-label="Diện tích" class="num">249.2 m²</td><td data-label="Công việc">Đã bao gồm nhân công, vật tư &amp; GST 10% (chưa tính nội thất)</td><td data-label="Tiết kiệm" class="num tier-std">$22,000 – $32,000</td><td data-label="Kiến trúc" class="num tier-sig">$48,000 – $68,000</td></tr>
           </tbody>
         </table>
       </div>
+    </section>
 
-      <div style="margin-top:25px; background:#fff; padding:20px; border-radius:var(--radius); border:1px solid var(--border-color);">
-        <h4 style="color:var(--primary); margin-bottom:8px;">💡 Lộ Trình Phân Kỳ Đầu Tư Đề Xuất (Theo Giai Đoạn):</h4>
-        <p style="font-size:0.95rem; color:#495057;">
-          • <strong>Giai đoạn 1 (Ưu tiên sống tiện nghi):</strong> Hoàn thiện Nội thất, Bếp, Phòng tắm, Sàn Hybrid và Sơn mới (~$95k - $140k AUD cho PA1). Nhà có thể dọn vào ở ngay trong không gian sống cao cấp.<br>
-          • <strong>Giai đoạn 2 (Hoàn thiện cảnh quan):</strong> Thi công Sân sau Alfresco, Pergola nhôm lam xoay, bê tông mài Carport và cảnh quan vườn bản địa (~$35k - $52k AUD cho PA1) khi tài chính sẵn sàng.
-        </p>
+    <section id="audit" class="section">
+      <div class="section-head">
+        <h2>Tài Liệu Đối Chiếu Trắc Địa &amp; Hiện Trạng Gốc</h2>
+        <p>Ba nguồn dữ liệu đầu vào dùng để khóa cứng 100% ranh giới đất và mặt bằng xây dựng.</p>
       </div>
+      <div class="cards-grid">
+        <article class="card">
+          <button type="button" class="card-media contain" data-zoom="cadastral_map.jpg" data-caption="Landgate Diagram 91274: Lot 1 diện tích 418 m², mặt tiền 16.20 m, cạnh phải 28.55 m, cạnh sau 12.21 m, ranh trái gấp khúc 15.45 / 6.03 / 8.39 m">
+            <img src="cadastral_map.jpg" alt="Bản đồ địa chính Landgate DIA 91274" width="1191" height="1684" loading="lazy">
+            <span class="card-badge">Landgate DIA 91274</span>
+          </button>
+          <div class="card-body"><h3>Bản Đồ Địa Chính Pháp Lý</h3><p>Xác định chuẩn xác 6 đỉnh góc trắc địa và diện tích sổ đỏ 418 m² tại City of Canning.</p></div>
+        </article>
+        <article class="card">
+          <button type="button" class="card-media contain" data-zoom="satellite_view.png" data-caption="Không ảnh vệ tinh thực tế 50A Bungaree Rd: Nhà mái ngói đỏ chữ L chạy dọc chiều sâu, Carport góc trước trái và đường xe Đông Nam">
+            <img src="satellite_view.png" alt="Không ảnh vệ tinh hiện trạng" width="962" height="782" loading="lazy">
+            <span class="card-badge">Không Ảnh Vệ Tinh</span>
+          </button>
+          <div class="card-body"><h3>Xác Nhận Hiện Trường Vệ Tinh</h3><p>Khẳng định hướng nhà chạy dọc 28.55 m, mái ngói đỏ chữ L và sân sau kẹp góc Đông Bắc.</p></div>
+        </article>
+        <article class="card">
+          <button type="button" class="card-media contain" data-zoom="floorplan.jpg" data-caption="Mặt bằng kiến trúc gốc: 119.0 m² nội thất + 36.0 m² double carport = 155.0 m² thông thủy">
+            <img src="floorplan.jpg" alt="Mặt bằng kiến trúc hiện trạng" width="1520" height="744" loading="lazy">
+            <span class="card-badge">Floor Plan 41.8 px/m</span>
+          </button>
+          <div class="card-body"><h3>Mặt Bằng Kiến Trúc Gốc</h3><p>Vị trí và kích thước thực của tất cả các phòng, cửa sổ, cửa đi, trụ Carport và Workshop.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="interior" class="section">
+      <details class="archive-box">
+        <summary>🏠 Tham Khảo Thiết Kế Nội Thất Đã Lập (PA1 Hiện Đại &amp; PA2 Kinh Tế)</summary>
+        <p style="font-size:0.9rem; color:var(--muted); margin:12px 0 4px;">Các phương án nội thất trước đó vẫn được bảo toàn đầy đủ, tuân thủ giữ nguyên 100% tường ngăn chịu lực và đường cấp thoát nước.</p>
+        <div class="cards-grid">
+          <article class="card">
+            <button type="button" class="card-media" data-zoom="PA1_03_Living_Dining_Chuan.jpg" data-caption="Nội thất PA1 - Phòng khách &amp; ăn 6.9 × 3.6 m">
+              <img src="PA1_03_Living_Dining_Chuan.jpg" alt="Nội thất PA1 Phòng khách" width="1344" height="756" loading="lazy"><span class="card-badge">PA1 · Living</span>
+            </button>
+            <div class="card-body"><h3>Phòng Khách &amp; Ăn (6.9 × 3.6 m)</h3><p>Sofa 2.3 m, kệ TV treo siêu mỏng 300 mm, bàn oval &amp; ghế băng banquette.</p></div>
+          </article>
+          <article class="card">
+            <button type="button" class="card-media" data-zoom="PA1_04_Kitchen_Chuan.jpg" data-caption="Nội thất PA1 - Không gian bếp &amp; đảo bếp 4.2 × 3.1 m">
+              <img src="PA1_04_Kitchen_Chuan.jpg" alt="Nội thất PA1 Nhà bếp" width="1344" height="756" loading="lazy"><span class="card-badge">PA1 · Kitchen</span>
+            </button>
+            <div class="card-body"><h3>Bếp &amp; Đảo Bếp (4.2 × 3.1 m)</h3><p>Đảo bếp bo cong 2.0 × 0.9 m, đá Caesarstone Mineral không Silica.</p></div>
+          </article>
+          <article class="card">
+            <button type="button" class="card-media" data-zoom="PA1_05_Workshop_Studio_Chuan.jpg" data-caption="Nội thất PA1 - Workshop đa năng 3.0 × 6.3 m">
+              <img src="PA1_05_Workshop_Studio_Chuan.jpg" alt="Nội thất PA1 Workshop" width="1344" height="756" loading="lazy"><span class="card-badge">PA1 · Workshop</span>
+            </button>
+            <div class="card-body"><h3>Workshop Studio (3.0 × 6.3 m)</h3><p>Sơn vôi khoáng Bauwerk giữ tường gạch mộc, nửa trước Studio nửa sau xưởng thủ công.</p></div>
+          </article>
+          <article class="card">
+            <button type="button" class="card-media" data-zoom="PA1_07_Main_Bathroom_Chuan.jpg" data-caption="Nội thất PA1 - Phòng tắm chính 3.2 × 1.8 m">
+              <img src="PA1_07_Main_Bathroom_Chuan.jpg" alt="Nội thất PA1 Phòng tắm" width="1344" height="756" loading="lazy"><span class="card-badge">PA1 · Bathroom</span>
+            </button>
+            <div class="card-body"><h3>Phòng Tắm Chính (3.2 × 1.8 m)</h3><p>Gạch Porcelain Travertine kịch trần, vanity treo, vách kính walk-in không khung.</p></div>
+          </article>
+        </div>
+      </details>
     </section>
 
   </main>
 
-  <!-- Lightbox Modal -->
-  <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox(event)">
-    <div class="lightbox-content">
-      <button class="lightbox-close" onclick="closeLightbox(event)">&times;</button>
-      <img id="lightboxImg" class="lightbox-img" src="" alt="Zoom image">
-      <div id="lightboxCaption" class="lightbox-caption"></div>
+  <!-- Native Modal Lightbox with Declarative Light-Dismiss (Modern Web Guidance) -->
+  <dialog id="lightboxDialog" closedby="any" aria-labelledby="lightboxCaption">
+    <div class="lightbox-frame">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Đóng hộp xem ảnh">&times;</button>
+      <img id="lightboxImg" src="" alt="">
+      <p id="lightboxCaption" class="lightbox-caption"></p>
     </div>
-  </div>
+  </dialog>
 
-  <!-- Footer -->
   <footer>
     <p><strong>50A Bungaree Road, Wilson WA 6107 · City of Canning</strong></p>
-    <p style="margin-top:6px; opacity:0.8;">Hồ sơ thiết kế kiến trúc cảnh quan & nội thất · Được tính toán và thẩm tra bởi Gemini 4 Argon & Antigravity</p>
-    <p style="margin-top:12px;"><a href="BAN_THIET_KE_CHI_TIET_50A_BUNGAREE_RD.md" target="_blank">📄 Xem Toàn Văn Hồ Sơ Kỹ Thuật Chi Tiết (Markdown)</a></p>
+    <p style="margin-top:6px; opacity:0.82;">Thiết kế cảnh quan khóa cứng kích thước theo Landgate DIA 91274 &amp; Mặt bằng gốc 41.8 px/m</p>
+    <p style="margin-top:12px;"><a href="BAN_THIET_KE_CHI_TIET_50A_BUNGAREE_RD.md" target="_blank">📄 Mở Toàn Văn Hồ Sơ Kỹ Thuật Chi Tiết (Markdown)</a></p>
   </footer>
 
   <script>
-    function openLightbox(src, caption) {
-      document.getElementById('lightboxImg').src = src;
-      document.getElementById('lightboxCaption').innerText = caption;
-      document.getElementById('lightboxModal').classList.add('active');
-      document.body.style.overflow = 'hidden';
-    }
-    function closeLightbox(e) {
-      if (e.target.id === 'lightboxModal' || e.target.classList.contains('lightbox-close')) {
-        document.getElementById('lightboxModal').classList.remove('active');
-        document.body.style.overflow = 'auto';
+    // Verified Metric Site Geometry (from site_geometry.json / DIA 91274)
+    const SITE = {
+      lot: [[0,0],[16.2,0],[16.145,28.55],[3.935,28.636],[3.872,20.246],[0.218,15.449]],
+      outerHouse: [[9.127,28.4],[9.127,21.941],[13.17,21.941],[13.17,9.524],[1.806,9.524],[1.806,13.424],[5.347,13.424],[5.347,21.941],[5.802,21.941],[5.802,28.4]],
+      carport: [0.921,3.567,6.172,5.957],
+      piers: [[5.766,3.567,0.335,0.455],[3.816,3.567,0.335,0.455],[1.854,3.567,0.335,0.455]],
+      rooms: [
+        {id:'workshop',n:'WORKSHOP',d:'3.0×6.3m',r:[5.873,21.869,3.134,6.459],t:'#f0ece4'},
+        {id:'master',n:'MASTER',d:'3.2×4.1m',r:[9.869,18.95,3.229,2.919],t:'#f7f3eb'},
+        {id:'ens',n:'ENS',d:'',r:[9.869,17.634,3.229,1.316],t:'#dfecf2'},
+        {id:'bath',n:'BATH',d:'3.2×1.8',r:[9.869,15.864,3.229,1.77],t:'#dfecf2'},
+        {id:'ldry',n:"L'DRY",d:'3.2×2.0',r:[9.869,13.926,3.229,1.938],t:'#dfecf2'},
+        {id:'wc',n:'WC',d:'',r:[11.065,12.898,2.033,1.028],t:'#dfecf2'},
+        {id:'pan',n:'PAN',d:'',r:[9.869,12.898,1.196,1.028],t:'#eae6dc'},
+        {id:'kitchen',n:'KITCHEN',d:'4.2×3.1m',r:[9.007,9.62,4.091,3.278],t:'#f3ebdf'},
+        {id:'bed2',n:'BED 2',d:'4.3×3.3m',r:[5.443,18.185,3.564,3.684],t:'#f7f3eb'},
+        {id:'bed3',n:'BED 3',d:'3.2×3.1m',r:[5.443,15.266,3.564,2.919],t:'#f7f3eb'},
+        {id:'entry',n:'ENTRY',d:'',r:[5.443,13.352,3.564,1.914],t:'#f7f3eb'},
+        {id:'hall',n:'',d:'',r:[9.007,12.898,0.862,8.971],t:'#f7f3eb'},
+        {id:'living',n:'DINING / LIVING',d:'6.9×3.6m',r:[1.902,9.62,7.105,3.732],t:'#fbf7f0'},
+      ],
+      zones: {
+        Z1: [[0,0],[13.17,0],[13.17,3.57],[0.92,3.57],[0.92,9.52],[1.81,9.52],[1.81,13.35],[0.19,13.35]],
+        Z2: [[7.09,3.57],[13.17,3.57],[13.17,9.52],[7.09,9.52]],
+        Z3a: [[13.17,0],[16.2,0],[16.17,15.5],[13.17,15.5]],
+        Z3b: [[13.17,15.5],[16.17,15.5],[16.16,22.01],[13.17,22.01]],
+        Z4: [[9.13,22.01],[16.16,22.01],[16.145,28.55],[9.13,28.6]],
+        Z5a: [[0.19,13.35],[5.35,13.35],[5.35,22.01],[3.88,22.01],[3.872,20.246],[0.218,15.449]],
+        Z5b: [[3.88,22.01],[5.8,22.01],[5.8,28.4],[9.13,28.4],[9.13,28.6],[3.935,28.636]],
+      }
+    };
+
+    const ZONE_INFO = {
+      Z1: {
+        title: 'Z1 · Sân Trước, Bồn Cọ & Carport',
+        area: '58.15 m² (+36.77 m² Carport)',
+        dir: 'Tây Nam (Nắng chiều & Gió biển)',
+        desc: 'Giữ nguyên gốc cọ trưởng thành và toàn bộ lối vào xe thông thoáng từ Bungaree Rd vào cả Double Carport lẫn sân giữa Z2.',
+        specs: ['Bồn đá vôi honed limestone cong + mulch Karri 75 mm','Trần Carport ốp gỗ Spotted Gum + 4 đèn LED IP65 (3000K)','Ốp lam dọc gỗ cuối Carport + rào thấp nhôm Monument 1.2 m','Cây WA Waterwise: Kangaroo Paw, Westringia, Dianella'],
+        std: '$6,000 – $8,500', sig: '$12,000 – $17,500'
+      },
+      Z2: {
+        title: 'Z2 · Sân Đón Trung Tâm',
+        area: '36.18 m² (6.10 × 5.90 m)',
+        dir: 'Tây Nam (Đón nắng xế)',
+        desc: 'Khoảng sân chữ L giữa Carport và tường bếp/phòng khách — thiết kế đa năng vừa làm tiền sảnh đón khách vừa làm chỗ đỗ xe phụ.',
+        specs: ['Đá Freostone / porcelain kem cát chịu tải viền basalt than','Hộp gỗ lam Spotted Gum che cục nóng AC dưới cửa Living','Bồn cây thấp 450 mm dưới 2 cửa sổ (Lavender, Rosemary)','Mái hắt nhôm Monument mảnh giảm bức xạ nắng'],
+        std: '$4,500 – $6,500', sig: '$9,500 – $13,000'
+      },
+      Z3: {
+        title: 'Z3 · Đường Xe & Hành Lang Trúc Đông Nam',
+        area: '66.23 m² (Rộng ~3.00 m)',
+        dir: 'Đông Nam (Râm mát, thông gió dọc)',
+        desc: 'Bao gồm đường xe trước cổng (Z3a: 46.73 m²) và hành lang vườn trúc yên tĩnh sau cổng (Z3b: 19.50 m²) ôm dọc cửa WC/Bath/Ensuite/Master.',
+        specs: ['Bê tông mài Honed Quartz Aggregate sáng màu (Z3a)','Tủ gỗ lam che đồng hồ điện/gas + bậc granite cửa Laundry','Cổng đôi nhôm lam ngang Monument Charcoal (~2.8 m)','Bước dạo 800×400 mm trên sỏi sông & trúc Slender Weaver (Z3b)'],
+        std: '$4,000 – $6,000', sig: '$9,500 – $13,500'
+      },
+      Z4: {
+        title: 'Z4 · Sân Sau Nghỉ Dưỡng Alfresco',
+        area: '46.10 m² (~7.0 × 6.5 m)',
+        dir: 'Đông Bắc (Ấm nắng sáng, kín gió)',
+        desc: 'Ốc đảo ăn uống & nghỉ dưỡng riêng tư kẹp giữa Master Bedroom, Workshop và tường gạch ranh sau 12.21 m.',
+        specs: ['Dời giàn phơi sang Z5b; lắp BBQ 2.6 m tựa tường gạch Master','Pergola nhôm lam xoay Monument 3.8×4.2 m độc lập 4 cột','Lát ~24 m² đá Freostone mát chân + cỏ Sir Walter Buffalo (~16 m²)','Bồn ghế cong 12.21 m trồng Frangipani, Lilly Pilly & Star Jasmine'],
+        std: '$5,500 – $8,000', sig: '$12,500 – $17,500'
+      },
+      Z5: {
+        title: 'Z5 · Sân Đón NW & Hành Lang Phơi Đồ',
+        area: '42.49 m² (Z5a 29.26 + Z5b 13.23)',
+        dir: 'Tây Bắc (Râm mát ở Z5a, đón nắng ở Z5b)',
+        desc: 'Biến ranh gấp khúc 3 đoạn phía Tây Bắc thành hai không gian thông minh: sân đón vào cửa chính (Z5a) và hành lang tiện ích giấu giàn phơi (Z5b).',
+        specs: ['Bước dạo đá vôi uốn cong qua sỏi sáng & Dichondra (Z5a)','Băng ghế Spotted Gum + Magnolia Little Gem + Gardenia + 4 đèn bollard','Giàn phơi gập Hills di dời từ sân sau ra Z5b (kín đáo)','Bồn nước mưa mảnh 1.000 L đấu ống xối Workshop tưới vườn'],
+        std: '$2,000 – $3,000', sig: '$4,500 – $6,500'
+      }
+    };
+
+    const PX = 33, OX = -3.4, OY = 32.0;
+    const sx = x => (x - OX) * PX;
+    const sy = y => (OY - y) * PX;
+    const pts = arr => arr.map(p => `${sx(p[0]).toFixed(1)},${sy(p[1]).toFixed(1)}`).join(' ');
+    const el = (tag, attrs = {}, parent = null) => {
+      const n = document.createElementNS('http://www.w3.org/2000/svg', tag);
+      for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+      if (parent) parent.appendChild(n);
+      return n;
+    };
+
+    const state = { design: true, dims: true, plants: true, night: false, zone: 'Z1' };
+
+    function renderCAD() {
+      const svg = document.getElementById('cadSvg');
+      svg.innerHTML = '';
+      svg.setAttribute('viewBox', `0 0 ${Math.round((20.2 - OX) * PX)} ${Math.round((OY + 3.0) * PX)}`);
+      document.getElementById('svgStage').classList.toggle('is-night', state.night);
+
+      const defs = el('defs', {}, svg);
+      const glow = el('radialGradient', { id: 'warmGlow' }, defs);
+      el('stop', { offset: '0%', 'stop-color': '#ffd27a', 'stop-opacity': '0.92' }, glow);
+      el('stop', { offset: '100%', 'stop-color': '#ffd27a', 'stop-opacity': '0' }, glow);
+
+      // Road strip
+      el('rect', { x: 0, y: sy(0), width: 900, height: 120, fill: state.night ? '#1c2432' : '#e6e2da' }, svg);
+      const rt = el('text', { x: sx(8.1), y: sy(-1.7), 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 700, 'letter-spacing': 2.5, fill: state.night ? '#cbd5e1' : '#57524a' }, svg);
+      rt.textContent = 'BUNGAREE ROAD · 16.20 m (TÂY NAM)';
+
+      // Zone fills
+      const zGroup = el('g', {}, svg);
+      const zoneColors = state.design
+        ? { Z1:'#d7e0d2', Z2:'#efe5d2', Z3a:'#d8d4cc', Z3b:'#e5dfd3', Z4:'#c9e0b8', Z5a:'#d8e5d3', Z5b:'#e2ddd2' }
+        : { Z1:'#e7e4dc', Z2:'#e6d2c3', Z3a:'#dcd9d2', Z3b:'#d5d3cd', Z4:'#9bd186', Z5a:'#e5e2db', Z5b:'#e5e2db' };
+
+      for (const [zid, poly] of Object.entries(SITE.zones)) {
+        const logical = zid.startsWith('Z3') ? 'Z3' : (zid.startsWith('Z5') ? 'Z5' : zid);
+        const p = el('polygon', {
+          points: pts(poly),
+          fill: state.night ? '#22303c' : zoneColors[zid],
+          stroke: state.night ? '#3d4f5f' : '#b7afa2',
+          'stroke-width': 1,
+          class: 'zone-hit' + (state.zone === logical ? ' selected' : ''),
+          'data-zone': logical,
+          role: 'button',
+          tabindex: '0',
+          'aria-label': `Chọn phân khu ${logical}`
+        }, zGroup);
+        p.addEventListener('click', () => selectZone(logical));
+        p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectZone(logical); } });
+      }
+
+      // Design Details Layer
+      if (state.design) {
+        // Z4 paved alfresco + pergola + BBQ
+        el('rect', { x: sx(9.13), y: sy(27.6), width: 4.7 * PX, height: 5.59 * PX, fill: state.night ? '#46413b' : '#efe7d6', stroke: '#9e9585', 'stroke-width': 1.2 }, svg);
+        el('rect', { x: sx(9.45), y: sy(22.7), width: 2.6 * PX, height: 0.68 * PX, fill: '#47433e' }, svg);
+        el('rect', { x: sx(9.75), y: sy(27.45), width: 3.8 * PX, height: 4.2 * PX, fill: 'rgba(24,24,27,0.08)', stroke: '#111827', 'stroke-width': 2.2 }, svg);
+        el('rect', { x: sx(10.65), y: sy(26.15), width: 2.0 * PX, height: 1.0 * PX, rx: 3, fill: '#b88b5b' }, svg);
+        // Z3 gate
+        el('line', { x1: sx(13.17), y1: sy(15.5), x2: sx(16.17), y2: sy(15.5), stroke: '#1f2937', 'stroke-width': 5 }, svg);
+        // Stepping pavers Z3b
+        [16.2,17.2,18.2,19.2,20.2,21.2].forEach(yy => {
+          el('rect', { x: sx(13.95), y: sy(yy + 0.22), width: 0.9 * PX, height: 0.44 * PX, rx: 2, fill: state.night ? '#5a554c' : '#f3eee2', stroke: '#9e9585', 'stroke-width': 0.8 }, svg);
+        });
+        // Stepping pavers Z5a
+        [[1.2,13.0],[1.8,13.7],[2.6,14.2],[3.5,14.5],[4.4,14.6]].forEach(([cx,cy]) => {
+          el('rect', { x: sx(cx - 0.35), y: sy(cy + 0.2), width: 0.7 * PX, height: 0.4 * PX, rx: 2, fill: state.night ? '#5a554c' : '#f3eee2', stroke: '#9e9585', 'stroke-width': 0.8 }, svg);
+        });
+        // AC timber boxes + Z5b tank/clothesline
+        el('rect', { x: sx(7.42), y: sy(9.52), width: 1.05 * PX, height: 0.58 * PX, fill: '#b8763e' }, svg);
+        el('rect', { x: sx(12.25), y: sy(22.65), width: 0.85 * PX, height: 0.55 * PX, fill: '#b8763e' }, svg);
+        el('rect', { x: sx(4.02), y: sy(28.35), width: 0.65 * PX, height: 1.6 * PX, rx: 3, fill: '#527a82' }, svg);
+        el('rect', { x: sx(4.02), y: sy(26.2), width: 0.55 * PX, height: 2.2 * PX, fill: '#94a3b8' }, svg);
+      }
+
+      // Trees / Plants Layer
+      if (state.plants) {
+        const trees = state.design
+          ? [[0.75,2.3,1.4,'#2f6b3f'],[0.75,5.2,0.48,'#6fa06d'],[0.65,6.8,0.4,'#c26d47'],[0.75,8.4,0.45,'#879c8e'],[0.85,10.6,0.5,'#5f9361'],[9.1,9.25,0.26,'#7ea37d'],[9.8,9.25,0.24,'#9b87b8'],[10.7,9.25,0.26,'#7ea37d'],[11.7,9.25,0.25,'#9b87b8'],[12.5,9.25,0.26,'#c26d47'],[15.6,16.1,0.36,'#3e7a4d'],[15.6,17.1,0.36,'#3e7a4d'],[15.6,18.1,0.36,'#3e7a4d'],[15.6,19.1,0.36,'#3e7a4d'],[15.6,20.1,0.36,'#3e7a4d'],[15.6,21.1,0.36,'#3e7a4d'],[10.0,27.95,0.62,'#4d8a55'],[11.3,28.0,0.5,'#6aa86f'],[12.6,28.0,0.68,'#3c7548'],[14.1,28.0,0.6,'#59945f'],[15.4,27.85,0.72,'#3a6e45'],[1.0,15.1,0.7,'#3f7d4c'],[2.3,17.1,0.52,'#6aa373'],[4.4,20.4,0.4,'#e4efe1'],[4.6,16.5,0.36,'#e4efe1']]
+          : [[0.75,2.3,1.4,'#2f6b3f']];
+        trees.forEach(([x,y,r,c]) => {
+          el('circle', { cx: sx(x), cy: sy(y), r: r * PX, fill: c, 'fill-opacity': state.night ? 0.55 : 0.85, stroke: '#1b4332', 'stroke-width': 0.9 }, svg);
+        });
+      }
+
+      // Building Rooms (Always locked 100%)
+      SITE.rooms.forEach(rm => {
+        const [x, y, w, h] = rm.r;
+        el('rect', { x: sx(x), y: sy(y + h), width: w * PX, height: h * PX, fill: state.night ? '#2c3540' : rm.t, stroke: state.night ? '#4b5563' : '#3e3a34', 'stroke-width': 0.9 }, svg);
+        if (rm.n) {
+          const t = el('text', { x: sx(x + w/2), y: sy(y + h/2) + (rm.d ? -3 : 3), 'text-anchor': 'middle', 'font-size': 9.5, 'font-weight': 700, fill: state.night ? '#f3f4f6' : '#2c2924' }, svg);
+          t.textContent = rm.n;
+          if (rm.d) {
+            const d = el('text', { x: sx(x + w/2), y: sy(y + h/2) + 9, 'text-anchor': 'middle', 'font-size': 8.2, fill: state.night ? '#cbd5e1' : '#615a50' }, svg);
+            d.textContent = rm.d;
+          }
+        }
+      });
+      // Carport
+      const [cx, cy, cw, ch] = SITE.carport;
+      el('rect', { x: sx(cx), y: sy(cy + ch), width: cw * PX, height: ch * PX, fill: state.night ? '#333d48' : '#e2dfd9', stroke: '#7a7368', 'stroke-width': 1.4, 'stroke-dasharray': '5,4' }, svg);
+      const cpt = el('text', { x: sx(cx + cw/2), y: sy(cy + ch/2) - 2, 'text-anchor': 'middle', 'font-size': 10, 'font-weight': 700, fill: state.night ? '#f3f4f6' : '#2c2924' }, svg);
+      cpt.textContent = 'DOUBLE CARPORT';
+      const cpd = el('text', { x: sx(cx + cw/2), y: sy(cy + ch/2) + 10, 'text-anchor': 'middle', 'font-size': 8.5, fill: state.night ? '#cbd5e1' : '#5f5a52' }, svg);
+      cpd.textContent = '5.9 × 6.1m (36m²)';
+
+      el('polygon', { points: pts(SITE.outerHouse), fill: 'none', stroke: state.night ? '#f8fafc' : '#1c1917', 'stroke-width': 2.8 }, svg);
+      SITE.piers.forEach(([x,y,w,h]) => el('rect', { x: sx(x), y: sy(y+h), width: w*PX, height: h*PX, fill: '#1c1917' }, svg));
+
+      // Night Lighting Glow Pools
+      if (state.night) {
+        const lights = [
+          [2.4,6.5,2.0],[5.2,6.5,2.0],[0.9,2.8,1.5],[13.5,14.8,1.3],[14.6,15.5,1.2],
+          [11.6,25.3,2.8],[10.5,27.8,1.5],[13.2,27.8,1.5],[15.2,27.6,1.5],
+          [1.6,13.6,1.1],[2.8,14.3,1.1],[4.1,14.6,1.1],[1.1,15.2,1.2]
+        ];
+        lights.forEach(([lx, ly, lr]) => {
+          el('circle', { cx: sx(lx), cy: sy(ly), r: lr * PX, fill: 'url(#warmGlow)' }, svg);
+          el('circle', { cx: sx(lx), cy: sy(ly), r: 3, fill: '#fef08a' }, svg);
+        });
+      }
+
+      // Survey boundary
+      el('polygon', { points: pts(SITE.lot), fill: 'none', stroke: '#dc2626', 'stroke-width': 2.2, 'stroke-dasharray': '9,5' }, svg);
+
+      // Clickable Zone Labels
+      const labels = [
+        ['Z1', 4.3, 1.7, 'Z1'], ['Z2', 10.1, 6.6, 'Z2'], ['Z3', 14.7, 7.6, 'Z3a'],
+        ['Z3', 14.5, 18.8, 'Z3b'], ['Z4', 14.7, 25.0, 'Z4'], ['Z5', 2.8, 16.0, 'Z5a'], ['Z5', 4.9, 24.8, 'Z5b']
+      ];
+      labels.forEach(([code, lx, ly, txt]) => {
+        const active = state.zone === code;
+        const g = el('g', { style: 'cursor:pointer' }, svg);
+        g.addEventListener('click', () => selectZone(code));
+        el('rect', { x: sx(lx) - 22, y: sy(ly) - 11, width: 44, height: 22, rx: 11, fill: active ? '#c26d47' : '#1b4332', stroke: '#fff', 'stroke-width': 1.5 }, g);
+        const t = el('text', { x: sx(lx), y: sy(ly) + 4, 'text-anchor': 'middle', 'font-size': 10.5, 'font-weight': 800, fill: '#fff' }, g);
+        t.textContent = txt;
+      });
+
+      // Dimensions Layer
+      if (state.dims) {
+        const dimTxt = (x, y, text, rot = 0) => {
+          const g = el('g', { transform: `translate(${sx(x)},${sy(y)}) rotate(${rot})` }, svg);
+          el('rect', { x: -26, y: -8, width: 52, height: 16, rx: 3, fill: state.night ? '#111824' : '#fcfaf6', opacity: 0.92 }, g);
+          const t = el('text', { x: 0, y: 3.5, 'text-anchor': 'middle', 'font-size': 10.5, 'font-weight': 800, fill: state.night ? '#fcd34d' : '#7b341e' }, g);
+          t.textContent = text;
+        };
+        dimTxt(8.1, -0.75, '16.20 m');
+        dimTxt(17.15, 14.3, '28.55 m', -90);
+        dimTxt(10.0, 29.5, '12.21 m');
+        dimTxt(-1.0, 7.7, '15.45 m', -90);
+        dimTxt(1.4, 18.4, '6.03 m', -52.7);
+        dimTxt(2.8, 24.4, '8.39 m', -90);
+        dimTxt(14.67, 11.2, '3.00 m');
       }
     }
-    document.addEventListener('keydown', function(e) {
-      if (e.key === 'Escape') {
-        document.getElementById('lightboxModal').classList.remove('active');
-        document.body.style.overflow = 'auto';
-      }
+
+    function selectZone(id) {
+      state.zone = id;
+      const d = ZONE_INFO[id];
+      document.getElementById('insTitle').textContent = d.title;
+      document.getElementById('insMeta').innerHTML = `<span class="meta-tag">${d.area}</span><span class="meta-tag">${d.dir}</span>`;
+      document.getElementById('insDesc').textContent = d.desc;
+      document.getElementById('insSpecs').innerHTML = d.specs.map(s => `<li>${s}</li>`).join('');
+      document.getElementById('insStd').textContent = d.std;
+      document.getElementById('insSig').textContent = d.sig;
+      document.querySelectorAll('.zone-pill').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.zone === id)));
+      renderCAD();
+    }
+
+    // Toolbar toggles
+    [['togDesign','design'],['togDims','dims'],['togPlants','plants'],['togNight','night']].forEach(([btnId, key]) => {
+      const btn = document.getElementById(btnId);
+      btn.addEventListener('click', () => {
+        state[key] = !state[key];
+        btn.setAttribute('aria-pressed', String(state[key]));
+        renderCAD();
+      });
     });
+    document.querySelectorAll('.zone-pill').forEach(b => b.addEventListener('click', () => selectZone(b.dataset.zone)));
+
+    // Before/After Sliders
+    document.querySelectorAll('[data-ba]').forEach(vp => {
+      const range = vp.querySelector('.ba-range');
+      const sync = () => vp.style.setProperty('--pos', range.value + '%');
+      range.addEventListener('input', sync);
+      sync();
+    });
+
+    // Accessible Tabs (Modern Web Guidance: focusgroup + hidden="until-found" + beforematch + keyboard fallback)
+    const tablist = document.querySelector('[role="tablist"]');
+    const tabs = [...tablist.querySelectorAll('[role="tab"]')];
+    const panels = tabs.map(t => document.querySelector(`[aria-labelledby="${t.id}"]`));
+
+    function activateTab(selected, moveFocus = false) {
+      tabs.forEach((tab, i) => {
+        const isSel = tab === selected;
+        tab.setAttribute('aria-selected', String(isSel));
+        tab.toggleAttribute('focusgroupstart', isSel);
+        if (!('focusGroup' in HTMLElement.prototype)) tab.tabIndex = isSel ? 0 : -1;
+        if (isSel) {
+          panels[i].hidden = false;
+          panels[i].tabIndex = 0;
+          tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+          if (moveFocus) tab.focus();
+        } else {
+          panels[i].hidden = 'until-found';
+          panels[i].removeAttribute('tabindex');
+        }
+      });
+    }
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => activateTab(tab));
+      tab.addEventListener('keydown', e => {
+        if (!['ArrowRight','ArrowLeft','Home','End'].includes(e.key)) return;
+        e.preventDefault();
+        let next = i;
+        if (e.key === 'ArrowRight') next = (i + 1) % tabs.length;
+        if (e.key === 'ArrowLeft') next = (i - 1 + tabs.length) % tabs.length;
+        if (e.key === 'Home') next = 0;
+        if (e.key === 'End') next = tabs.length - 1;
+        activateTab(tabs[next], true);
+      });
+      panels[i].addEventListener('beforematch', () => activateTab(tab));
+    });
+    if (!('focusGroup' in HTMLElement.prototype)) {
+      tabs.forEach((t, idx) => t.tabIndex = idx === 0 ? 0 : -1);
+    }
+
+    // Native Dialog Lightbox with mandatory closedby fallback (Modern Web Guidance)
+    const dialog = document.getElementById('lightboxDialog');
+    const lbImg = document.getElementById('lightboxImg');
+    const lbCap = document.getElementById('lightboxCaption');
+    const lbClose = document.getElementById('lightboxClose');
+
+    function openLightbox(src, caption) {
+      lbImg.src = src;
+      lbImg.alt = caption;
+      lbCap.textContent = caption;
+      dialog.showModal();
+    }
+    lbClose.addEventListener('click', () => dialog.close());
+    document.querySelectorAll('[data-zoom]').forEach(el => {
+      el.addEventListener('click', () => openLightbox(el.dataset.zoom, el.dataset.caption));
+    });
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      dialog.addEventListener('click', (event) => {
+        if (event.target !== dialog) return;
+        const rect = dialog.getBoundingClientRect();
+        const inside = rect.top <= event.clientY && event.clientY <= rect.top + rect.height &&
+                       rect.left <= event.clientX && event.clientX <= rect.left + rect.width;
+        if (!inside) dialog.close();
+      });
+    }
+
+    // Initialize
+    selectZone('Z1');
   </script>
 </body>
 </html>
