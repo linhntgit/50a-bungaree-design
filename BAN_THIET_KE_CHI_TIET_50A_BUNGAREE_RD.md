@@ -176,61 +176,86 @@ Chủ đề xuyên suốt: ***"Warm Perth Contemporary Native"*** — Tôn vinh 
 
 ---
 
-## PHẦN 4: THIẾT KẾ NỘI THẤT THAM KHẢO (PA1 & PA2 — BẢO TỒN 100% TƯỜNG)
+## PHẦN 4: THIẾT KẾ NỘI THẤT KHÓA KÍCH THƯỚC & ĐƯỜNG NƯỚC (9 PHÒNG — 0 ĐẬP TƯỜNG)
 
-Phong cách nội thất PA1 ***"Warm Contemporary Australian"*** (gỗ Tasmanian Oak, đá không chứa Silica Caesarstone Mineral, tường Dulux Natural White™ LRV 85%) giữ nguyên toàn bộ vị trí tường chịu lực và đường ống cấp thoát nước:
-*   **Sảnh Entry & Kệ 'S':** Lam sóng gỗ sồi + LED 3000K, đá mặt bàn 20 mm, cửa lùa kính sọc mờ (Fluted Glass).
-*   **Living / Dining (`6.9 m × 3.6 m`):** Sofa thẳng `2.3 m` + kệ TV siêu mỏng `300 mm` giữ lối đi thông thủy `2.4 m`; bàn ăn Oval `1.8 × 0.9 m` kết hợp ghế băng banquette.
-*   **Kitchen & Pantry (`4.2 m × 3.1 m`):** Giữ nguyên bồn rửa hướng cửa sổ nhìn ra Z2; đảo bếp bo cong `2.0 × 0.9 m` mặt đá thác đổ; phụ kiện Blum Space Tower.
-*   **Workshop (`3.0 m × 6.3 m`):** Sơn vôi khoáng Bauwerk trắng ngà trên gạch mộc, sàn Epoxy xám; nửa trước làm Studio `2.0 m`, nửa sau làm xưởng thủ công & quầy bar hướng sân sau Z4.
-*   **Master (`3.2 × 4.1 m`) + Ensuite (`1.8 × 1.8 m`) + Bed 2 (`4.3 × 3.3 m`) + Bed 3 (`3.2 × 3.1 m`):** Tủ áo `2.4 m` dọc tường giáp Workshop cách âm tự nhiên cho Bed 2; gạch Porcelain Travertine kịch trần cho 2 phòng tắm.
-*   **Main Bathroom (`3.2 × 1.8 m`) & Laundry/WC (`3.2 × 2.0 m`):** Vanity treo gỗ sồi `1.2 m`, bồn cầu Caroma Urbane II, buồng tắm đứng Walk-in `1.8 × 1.0 m` kính không khung.
+Ngôn ngữ thống nhất với ngoại thất ***"Warm Perth Sanctuary"***: sàn **Hybrid Spotted Gum / Warm Tasmanian Oak** chạy liên tục (không nẹp chuyển tiếp ở Entry, Hành lang, Living/Dining, Kitchen, 3 phòng ngủ); **Epoxy xám mịn** ở Workshop; gạch **Porcelain Travertine `600×600 mm`** kịch trần ở các khu ướt; mặt đá **Caesarstone Mineral™ Calm White** (không chứa Silica tinh thể — tuân thủ lệnh cấm Silica 2024 tại Úc) kết hợp gỗ **Polytec Woodmatt Tasmanian Oak**, sơn **Dulux Natural White™ (LRV 85%)**, thiết bị **WELS 5 sao (ABI Brushed Brass)** và bồn cầu **Caroma Urbane II**.
 
-*(Hình ảnh tham chiếu PA1 & PA2 vẫn được lưu giữ đầy đủ trong thư mục và trên trang `index.html`.)*
+> **Kiểm toán sửa lỗi so với bản PA1/PA2 cũ:**
+> 1. **Main Bathroom (`3.2×1.8 m`):** Khóa đúng vị trí ống nước từ `before_bathroom.jpg` — Vanity dưới cửa sổ ngang cao bên trái, Bồn cầu góc sau phải, Buồng tắm đứng `950×950 mm` ở hốc trước phải cạnh tủ `LIN` (KHÔNG dời vòi sen xuống cửa sổ sau).
+> 2. **Kitchen (`4.2×3.1 m`):** Giữ nguyên cửa Pantry trái, chuỗi Tủ lạnh → Lò nướng → Bếp từ tường SE, **Bồn rửa đôi nằm đúng dưới cửa sổ rộng SW** + máy rửa chén bên phải và **máy lạnh Split AC** ở góc phải trên cao.
+> 3. **Workshop (`3.0×6.3 m`):** **Bức tường cuối `3.0 m` (NE) hoàn toàn đặc** (KHÔNG có cửa sổ vì giáp tường ranh sau `12.21 m`), cửa sổ nằm giữa **tường trái (NW)**, cửa đi nằm **tường phải (SE)** mở thẳng ra sân sau `Z4`.
+> 4. **Master Bedroom (`3.2×4.1 m`) & Ensuite (`1.8×1.8 m`):** Nhà phố nội địa Perth trần `2.6 m` — bỏ view biển và bồn tắm nằm giả định; thay bằng cửa sổ thường nhìn ra **hàng trúc `Z3b`** và phòng tắm Ensuite chỉ bố trí sen đứng không khung.
+
+### 4.1. Bảng Kiểm Tra Kích Thước, Lối Đi Thông Thủy & Tầm Nhìn Kết Nối (0 Lỗi Va Chạm)
+
+| STT | Phòng / Không gian | Kích thước gốc | Nội thất & Hệ tủ may đo chính | Khoảng hở thông thủy kiểm chứng | Kết nối ngoại thất |
+| :-: | :--- | :---: | :--- | :---: | :--- |
+| **1** | **Living / Dining** | `6.9 × 3.6 m` (`24.84 m²`) | Sofa văng `2.30×0.88 m`, kệ TV treo siêu mỏng `2.20×0.30 m`, bàn Oval `1.80×0.90 m` + ghế băng banquette `1.80×0.50 m` dưới cửa sổ SW | **`2.33 m`** giữa sofa & kệ TV (`2.41 m` mặt tường); **`≥1.10 m`** lối vào bếp | Cửa sổ SW nhìn ra **Z2**; cửa lùa kính sọc nối **Entry** |
+| **2** | **Kitchen & Pantry** | `4.2 × 3.1 m` (`13.02 m²`) | Tủ kịch trần Tasmanian Oak + trắng mờ; bồn rửa giữ nguyên dưới cửa sổ; quầy pha chế cà phê dưới Split AC; đảo đơn tầng `2.10×0.90 m` thác đổ + **Blum Space Tower** trong Pantry | **`0.82 m`** đảo–bồn rửa; **`0.80 m`** đảo–tường tủ lạnh/bếp | Cửa sổ bồn rửa nhìn ra **Z2** |
+| **3** | **Entry Foyer & Kệ `'S'`** | `~3.5 × 1.8 m` (`6.3 m²`) | Cửa chính gỗ sồi + kính mờ; hốc **`'S'`** ốp lam gỗ sồi, mặt đá `20 mm`, đèn LED `3000K`, móc áo & kệ giày treo; cửa lùa kính sọc mờ vào Living | **`1.18 m`** lối sảnh thông thoáng | Nối thẳng sân đón **Z5a** |
+| **4** | **Master Bedroom** | `3.2 × 4.1 m` (`13.12 m²`) | Giường Queen `1.53×2.03 m` tựa tường NE, đầu giường lam sồi nửa tường + sơn trắng, 2 tab treo `450 mm`, tủ quần áo cửa lùa kính mờ/gỗ, rèm lanh kịch trần | **`0.73 m`** chân giường; **`≥0.65 m`** hai bên hông | Cửa sổ SE nhìn hàng trúc **Z3b** |
+| **5** | **Master Ensuite** | `~1.8 × 1.8 m` (`3.24 m²`) | Sen đứng kính không khung `900×900 mm`, vanity treo gỗ sồi `750 mm`, bồn cầu không vành, gạch Travertine `600×600 mm` kịch trần (**không** bồn tắm nằm) | **`≥0.75 m`** sàn khô trung tâm | Giữ nguyên hộp kỹ thuật |
+| **6** | **Bedroom 2** | `4.3 × 3.3 m` (`14.19 m²`) | Hệ tủ áo **`2.40×0.60 m` chạy dọc tường chung giáp Workshop** (cách âm tự nhiên), giường `1.53×2.03 m`, bàn học `1.25×0.54 m` dưới cửa sổ NW | **`0.85 m`** giữa tủ áo & giường | Nhìn ra vườn **Z5a** |
+| **7** | **Bedroom 3** | `3.2 × 3.1 m` (`9.92 m²`) | Tủ áo cửa lùa `1.50×0.56 m`, giường `1.38×1.95 m`, bàn học `1.15×0.50 m` dưới cửa sổ NW | **`≥0.80 m`** lối đi cạnh giường | Nhìn ra cây Magnolia **Z5a** |
+| **8** | **Main Bathroom** | `3.2 × 1.8 m` (`5.76 m²`) | **Khóa 100% ống nước:** Vanity treo `1.00–1.10 m` + gương LED dưới cửa sổ ngang cao (bên trái), bồn cầu góc sau phải, **buồng tắm đứng `950×950 mm` kính không khung** ở hốc trước phải; giữ nguyên tủ **`LIN`** | **`0.74 m`** cạnh vách kính; `1.72 m` sảnh trung tâm | Cửa sổ ngang cao SE hướng **Z3b** |
+| **9** | **Laundry & WC** | `3.2 × 2.0 m` (`6.40 m²`) | Hệ tủ giặt `2.00×0.60 m` mặt đá Caesarstone Mineral ôm máy giặt/sấy cửa trước, chậu âm, tủ chổi, giữ nguyên cửa thoát SE & WC riêng biệt | **`≥1.10 m`** trước máy giặt | Cửa SE mở thẳng **Z3a** |
+| **10** | **Workshop Studio** | `3.0 × 6.3 m` (`18.90 m²`) | Quét vôi **Bauwerk Limewash** trắng ngà trên gạch mộc, sàn **Epoxy** xám mịn, đèn rây & quạt DC đen mờ. **Tường cuối NE đặc:** bàn Studio `2.20×0.65 m` + lam gỗ sồi; **khu gần cửa SE:** bàn nguội `2.40×0.60 m` + pegboard thép đen + tủ bar nhỏ | **`1.75 m`** trục đi lại trung tâm | Cửa SE mở ra **Z4 Alfresco**; cửa sổ NW nhìn **Z5b** |
 
 ---
 
-## PHẦN 5: DỰ TOÁN NGÂN SÁCH NGOẠI THẤT & TỔNG THỂ (AUD, BAO GỒM GST 10%)
+## PHẦN 5: DỰ TOÁN NGÂN SÁCH NGOẠI THẤT, NỘI THẤT & TỔNG THỂ (AUD, ĐÃ GỒM GST 10%)
 
 *Đơn giá tham khảo thị trường Perth, WA (2025–2026), đã bao gồm vật tư, nhân công có chứng chỉ hành nghề (Licensed Tradies) và thuế GST 10%.*
 
-### 5.1. Dự Toán Chi Tiết 5 Phân Khu Ngoại Thất (Trọng Tâm)
+### 5.1. Dự Toán Chi Tiết 5 Phân Khu Ngoại Thất (Z1 – Z5b)
 
-| Phân khu | Hạng mục chính | Gói Tiết Kiệm (Smart Refresh) | Gói Chuẩn Kiến Trúc (Signature) |
+| Phân khu | Hạng mục chính | Gói Tiết Kiệm (Smart Refresh) | Gói Kiến Trúc (Signature) |
 | :-: | :--- | :---: | :---: |
-| **Z1** | Bồn đá vôi cong, mulch, cây WA bản địa, trần Carport Spotted Gum + 4 LED, lam vách sau, rào mặt tiền thấp | `$6,000 – $8,500` | `$12,000 – $17,500` |
-| **Z2** | Lát Freostone `36 m²` viền basalt, hộp gỗ AC, bồn cây cửa sổ, mái hắt nhôm mảnh | `$4,500 – $6,500` | `$9,500 – $13,000` |
-| **Z3a & Z3b** | Đường xe Honed Aggregate, tủ đồng hồ gỗ, bậc Laundry, cổng đôi nhôm Monument `2.8 m`, bước dạo đá + sỏi + trúc cảnh | `$4,000 – $6,000` | `$9,500 – $13,500` |
-| **Z4** | Pergola nhôm lam xoay độc lập `3.8 × 4.2 m`, BBQ `2.6 m`, lát Freostone `24 m²`, cỏ Sir Walter, ghế bồn cong 12.21 m, cửa Workshop + lam gỗ | `$5,500 – $8,000` | `$12,500 – $17,500` |
-| **Z5a & Z5b** | Bước dạo đá + băng ghế + *Magnolia/Gardenia* + đèn bollard, di dời giàn phơi Hills, bồn nước mưa 1000L | `$2,000 – $3,000` | `$4,500 – $6,500` |
-| | **TỔNG DỰ TOÁN NGOẠI THẤT (5 ZONES, AUD)** | **`$22,000 – $32,000`** | **`$48,000 – $68,000`** |
+| **Z1** | Bồn đá vôi cong, mulch, cây WA bản địa, trần Carport Spotted Gum + 4 LED, lam vách sau, rào thấp 1.2 m | `$6,000 – $8,500` | `$12,000 – $17,500` |
+| **Z2** | Lát Freostone `36 m²` viền basalt, hộp gỗ AC, bồn cửa sổ, mái hắt nhôm mảnh | `$4,500 – $6,500` | `$9,500 – $13,000` |
+| **Z3a & Z3b** | Honed Aggregate, tủ đồng hồ, bậc Laundry, cổng Monument `2.8 m`, bước dạo đá + sỏi + trúc cảnh | `$4,000 – $6,000` | `$9,500 – $13,500` |
+| **Z4** | Pergola nhôm lam xoay `3.8×4.2 m` độc lập, BBQ `2.6 m`, Freostone `24 m²`, cỏ Sir Walter, ghế bồn cong 12.21 m | `$5,500 – $8,000` | `$12,500 – $17,500` |
+| **Z5a & Z5b** | Bước dạo đá + băng ghế + *Magnolia/Gardenia* + đèn bollard, dời giàn phơi Hills, bồn nước mưa 1000L | `$2,000 – $3,000` | `$4,500 – $6,500` |
+| | **TỔNG NGOẠI THẤT (5 ZONES, AUD)** | **`$22,000 – $32,000`** | **`$48,000 – $68,000`** |
 
-> **Lộ trình phân kỳ gợi ý (cho ngoại thất):**
-> *   **Đợt 1 (Tác động thị giác tức thì):** `Z1` + `Z2` + Cổng `Z3a` + Dọn & di dời giàn phơi `Z4 → Z5b`.
-> *   **Đợt 2 (Hoàn thiện nghỉ dưỡng):** Pergola nhôm + BBQ `Z4`, hành lang trúc `Z3b` và sân đón `Z5a`.
+### 5.2. Dự Toán Chi Tiết Nội Thất 9 Phòng (Khóa Tường & Ống Nước)
 
-### 5.2. Tổng Hợp Dự Toán Cải Tạo Toàn Nhà (Tham Chiếu PA1 vs PA2)
-
-| Hạng mục | PA1: Hiện Đại & Bản Địa (AUD) | PA2: Vườn Hoa & Kinh Tế (AUD) |
+| Hạng mục phòng | Gói Tiết Kiệm (Cosmetic Refresh) | Gói Kiến Trúc (Bespoke Joinery) |
 | :--- | :---: | :---: |
-| **Ngoại thất 5 phân khu (Z1 – Z5b)** | `$48,000 – $68,000` | `$22,000 – $32,000` |
-| **Cải tạo Bếp & Đảo bếp** | `$22,000 – $34,000` | `$4,000 – $7,500` |
-| **Phòng khách, Ăn & Sảnh Entry** | `$9,500 – $15,500` | `$2,500 – $4,500` |
-| **Phòng Workshop đa năng** | `$6,500 – $11,000` | `$1,000 – $2,000` |
-| **2 Phòng tắm, Laundry & WC** | `$28,000 – $42,000` | `$6,000 – $11,000` |
-| **Sàn Hybrid, Sơn & Đèn điện nội thất** | `$19,500 – $27,000` | `$6,500 – $10,000` |
-| **Đồ rời nội thất & bàn ghế sân vườn** | `$12,000 – $22,000` | `$3,000 – $6,000` |
-| **Dự phòng phí (10%)** | `$14,550 – $21,950` | `$4,500 – $7,300` |
-| **TỔNG CỘNG (ĐÃ GỒM GST 10%)** | **`$160,050 – $241,450`** | **`$49,500 – $80,300`** |
+| **Living / Dining & Sảnh Entry `'S'`** | `$3,500 – $5,000` | `$12,000 – $18,000` |
+| **Kitchen & Pantry (giữ nguyên đường nước)** | `$5,500 – $8,500` | `$24,000 – $36,000` |
+| **Master Bedroom & Ensuite (`1.8×1.8 m`)** | `$4,500 – $6,500` | `$14,000 – $21,000` |
+| **Bedroom 2 (tủ cách âm) & Bedroom 3** | `$3,000 – $4,500` | `$6,500 – $9,500` |
+| **Main Bathroom (`3.2×1.8 m`), Laundry & WC** | `$6,500 – $9,500` | `$16,500 – $25,000` |
+| **Workshop Hybrid Studio (`3.0×6.3 m`)** | `$2,500 – $4,000` | `$7,000 – $11,000` |
+| **Sàn Hybrid liên tục, sơn Dulux & đèn LED** | `$6,500 – $10,000` | `$12,000 – $17,500` |
+| **TỔNG NỘI THẤT (AUD)** | **`$32,000 – $48,000`** | **`$92,000 – $138,000`** |
+
+### 5.3. Tổng Hợp Ngân Sách Toàn Dự Án (Ngoại Thất + Nội Thất + Dự Phòng 10%)
+
+| Nhóm chi phí | Gói Tiết Kiệm (AUD) | Gói Kiến Trúc (AUD) |
+| :--- | :---: | :---: |
+| **Ngoại thất 5 phân khu (`Z1` – `Z5b`)** | `$22,000 – $32,000` | `$48,000 – $68,000` |
+| **Nội thất 9 phòng (0 đập phá)** | `$32,000 – $48,000` | `$92,000 – $138,000` |
+| **Dự phòng phí kỹ thuật (10%)** | `$5,400 – $8,000` | `$14,000 – $20,600` |
+| **TỔNG CỘNG (ĐÃ GỒM GST 10%)** | **`$59,400 – $88,000`** | **`$154,000 – $226,600`** |
 
 ---
 
 ## PHẦN 6: DANH MỤC HỒ SƠ HÌNH ẢNH KHÓA KÍCH THƯỚC
 
-| Tên file | Nội dung | Nguồn gốc / Ràng buộc |
+| Tên file | Nội dung | Ràng buộc khóa hình học / đường nước |
 | :--- | :--- | :--- |
-| `masterplan_2d_scale.png` | Mặt bằng tổng thể CAD 2D chuẩn tỷ lệ `1:100` | Xuất trực tiếp từ tọa độ trắc địa `DIA 91274` & `floorplan.jpg` (sai số `0.009 m`) |
-| `EXT_01_Front_Carport_Courtyard.jpg` | Phối cảnh Sân trước Z1, Sân giữa Z2 & Đường xe Z3a | Khóa góc máy, gạch, ngói, cửa sổ & cây cọ từ `before_frontyard.jpg` |
-| `EXT_02_Rear_Alfresco_Sanctuary.jpg` | Phối cảnh Sân sau Alfresco Z4 & Hành lang trúc Z3b | Khóa góc máy, Master, Workshop, tường 12.21 m từ `before_backyard.jpg` |
-| `EXT_03_Aerial_3D_Site_Overview.jpg` | Phối cảnh 3D Drone tổng thể 5 phân khu | Khớp `masterplan_2d_scale.png` & `satellite_view.png` (giữ lối xe thông thoáng) |
-| `EXT_04_NW_Entry_Courtyard.jpg` | Phối cảnh Sân đón riêng Tây Bắc Z5a | Khóa vật liệu gạch vàng kem, chân nâu & ngói đỏ |
+| `masterplan_2d_scale.png` | Mặt bằng tổng thể ngoại thất 2D CAD `1:100` | Tọa độ trắc địa `DIA 91274` (sai số `0.009 m`) |
+| `EXT_01_Front_Carport_Courtyard.jpg` | Phối cảnh `Z1`, `Z2`, `Z3a` | Khóa theo `before_frontyard.jpg` |
+| `EXT_02_Rear_Alfresco_Sanctuary.jpg` | Phối cảnh `Z4` Alfresco & `Z3b` | Khóa theo `before_backyard.jpg` |
+| `EXT_03_Aerial_3D_Site_Overview.jpg` | Phối cảnh Drone 3D tổng thể | Khớp `masterplan_2d_scale.png` & `satellite_view.png` |
+| `EXT_04_NW_Entry_Courtyard.jpg` | Phối cảnh sân đón riêng `Z5a` | Khóa gạch vàng kem, chân nâu & ngói đỏ |
+| `interior_floorplan_2d.png` | Mặt bằng bố trí nội thất 2D chuẩn `41.8 px/m` | Khóa từ `floorplan.jpg`, 0 va chạm tường/đồ đạc |
+| `INT_01_Kitchen_Locked.jpg` | Phối cảnh Kitchen `4.2×3.1 m` | Khóa theo `before_kitchen.jpg` (bồn rửa dưới cửa sổ, AC phải) |
+| `INT_02_Main_Bathroom_Locked.jpg` | Phối cảnh Main Bathroom `3.2×1.8 m` | Khóa theo `before_bathroom.jpg` (vanity trái, sen trước phải) |
+| `INT_03_Workshop_Studio_Locked.jpg` | Phối cảnh Workshop `3.0×6.3 m` | Khóa theo `before_workshop.jpg` (tường cuối đặc, cửa sổ trái, cửa `Z4` phải) |
+| `INT_04_Living_Dining_Locked.jpg` | Phối cảnh Living/Dining `6.9×3.6 m` | Khóa bề ngang hẹp `3.6 m`, banquette dưới cửa sổ SW, đảo bếp cuối phòng |
+| `INT_05_Master_Bedroom_Locked.jpg` | Phối cảnh Master `3.2×4.1 m` & Ensuite | Trần `2.6 m`, view trúc `Z3b`, Ensuite sen đứng không bồn tắm |
+| `INT_06_Entry_Foyer_S_Alcove.jpg` | Phối cảnh sảnh Entry & hốc tường `'S'` | Cửa sồi + kính mờ, hốc `'S'` lam gỗ sồi & cửa lùa kính sọc vào Living |
+

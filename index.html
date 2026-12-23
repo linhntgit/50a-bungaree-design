@@ -720,7 +720,7 @@
   <header class="top-header">
     <span class="tag">Khóa cứng kích thước DIA 91274 · 0 Đập phá tường</span>
     <h1>50A Bungaree Road, Wilson WA 6107</h1>
-    <p class="lead">Tái thiết kế toàn diện không gian cảnh quan xung quanh ngôi nhà — giữ nguyên 100% tường gạch chịu lực, mái ngói đất nung đỏ, cửa sổ, nhà xe đôi và xưởng Workshop đúng tọa độ thực tế.</p>
+    <p class="lead">Hồ sơ tái thiết kế đồng bộ <strong>Ngoại thất 5 phân khu</strong> &amp; <strong>Nội thất 9 phòng</strong> — giữ nguyên 100% tường gạch chịu lực, đường nước, mái ngói đất nung đỏ và khẩu độ cửa đúng tọa độ thực tế.</p>
     <div class="metrics-bar">
       <div class="metric-chip"><span class="val">418.0 m²</span><span class="lbl">Sổ đỏ (Đo kín 418.34 m²)</span></div>
       <div class="metric-chip"><span class="val">16.20 × 28.55 m</span><span class="lbl">Mặt tiền × Chiều sâu</span></div>
@@ -731,12 +731,12 @@
   </header>
 
   <nav class="sticky-nav" aria-label="Điều hướng chính">
-    <a href="#masterplan" class="nav-link">📐 Mặt Bằng CAD Tương Tác</a>
-    <a href="#before-after" class="nav-link">✨ Trước &amp; Sau 3D</a>
-    <a href="#zones" class="nav-link">🌿 5 Phân Khu &amp; Cây Bản Địa</a>
-    <a href="#budget" class="nav-link">💰 Dự Toán AUD</a>
+    <a href="#masterplan" class="nav-link">📐 Ngoại Thất CAD</a>
+    <a href="#before-after" class="nav-link">✨ Trước/Sau Sân Vườn</a>
+    <a href="#zones" class="nav-link">🌿 5 Phân Khu &amp; Cây</a>
+    <a href="#budget" class="nav-link">💰 Dự Toán Ngoại Thất</a>
+    <a href="#interior" class="nav-link">🏠 Nội Thất Khóa Kích Thước</a>
     <a href="#audit" class="nav-link">🛰️ Hồ Sơ Gốc</a>
-    <a href="#interior" class="nav-link">🏠 Nội Thất PA1/PA2</a>
   </nav>
 
   <main class="container">
@@ -1089,34 +1089,197 @@
     </section>
 
     <section id="interior" class="section">
+      <div class="section-head">
+        <h2>Thiết Kế Nội Thất Khóa Kích Thước (9 Phòng · 119.0 m² · 0 Đập Tường)</h2>
+        <p>Đồng bộ ngôn ngữ <em>Warm Perth Sanctuary</em> với ngoại thất: gỗ Tasmanian Oak, đá không chứa Silica Caesarstone Mineral™ Calm White, sàn Hybrid liên tục và giữ nguyên 100% đường cấp thoát nước hiện hữu.</p>
+      </div>
+
+      <div class="audit-note">
+        <strong>Kiểm toán sửa lỗi hình học &amp; đường nước so với bản PA1 cũ:</strong>
+        (1) <strong>Main Bathroom (3.2×1.8 m):</strong> giữ đúng vanity dưới cửa sổ ngang cao bên trái, bồn cầu góc sau phải, sen đứng <code>950×950 mm</code> ở hốc trước phải;
+        (2) <strong>Kitchen (4.2×3.1 m):</strong> khóa đúng bồn rửa đôi dưới cửa sổ SW, bếp/lò tường SE và máy lạnh Split AC góc phải;
+        (3) <strong>Workshop (3.0×6.3 m):</strong> tường cuối NE đặc hoàn toàn (không cửa sổ giả), cửa sổ ở tường trái NW và cửa ra <code>Z4</code> ở tường phải SE;
+        (4) <strong>Master (3.2×4.1 m) &amp; Ensuite:</strong> bỏ view biển &amp; bồn tắm giả định, thay bằng cửa sổ thường nhìn hàng trúc <code>Z3b</code> và Ensuite sen đứng thực tế.
+      </div>
+
+      <!-- Interactive 2D Scaled Interior Furniture Plan -->
+      <div class="plan-grid" style="margin-bottom:28px;">
+        <div class="panel-card">
+          <div class="toolbar" role="group" aria-label="Bật tắt lớp mặt bằng nội thất">
+            <button type="button" class="toggle-btn" id="intTogFurn" aria-pressed="true">Nội thất &amp; Tủ may đo</button>
+            <button type="button" class="toggle-btn" id="intTogClr" aria-pressed="true">Lối đi thông thủy (m)</button>
+            <button type="button" class="toggle-btn" id="intTogPlumb" aria-pressed="true">Khóa đường nước &amp; AC</button>
+          </div>
+          <div class="svg-stage" style="padding:14px;">
+            <svg id="intCadSvg" viewBox="0 0 1300 720" style="width:100%; height:auto; display:block;" role="img" aria-label="Mặt bằng nội thất 2D tương tác chuẩn 41.8 px/m của 50A Bungaree Road"></svg>
+          </div>
+        </div>
+
+        <aside class="panel-card" aria-live="polite">
+          <div class="inspector-body">
+            <div class="zone-pills" role="group" aria-label="Chọn phòng nội thất">
+              <button type="button" class="zone-pill int-pill" data-room="living" aria-pressed="true">Living</button>
+              <button type="button" class="zone-pill int-pill" data-room="kitchen" aria-pressed="false">Kitchen</button>
+              <button type="button" class="zone-pill int-pill" data-room="entry" aria-pressed="false">Entry 'S'</button>
+              <button type="button" class="zone-pill int-pill" data-room="master" aria-pressed="false">Master</button>
+              <button type="button" class="zone-pill int-pill" data-room="bed2" aria-pressed="false">Bed 2</button>
+              <button type="button" class="zone-pill int-pill" data-room="bed3" aria-pressed="false">Bed 3</button>
+              <button type="button" class="zone-pill int-pill" data-room="bath" aria-pressed="false">Bath</button>
+              <button type="button" class="zone-pill int-pill" data-room="ldry" aria-pressed="false">L'dry</button>
+              <button type="button" class="zone-pill int-pill" data-room="workshop" aria-pressed="false">Workshop</button>
+            </div>
+            <h3 class="inspector-title" id="intTitle"></h3>
+            <div class="inspector-meta" id="intMeta"></div>
+            <p id="intDesc" style="font-size:0.9rem; color:var(--muted);"></p>
+            <ul class="inspector-list" id="intSpecs"></ul>
+            <div class="budget-row">
+              <div class="budget-box">
+                <small>Gói Tiết Kiệm (AUD)</small>
+                <strong id="intStd"></strong>
+              </div>
+              <div class="budget-box">
+                <small>Gói Kiến Trúc (AUD)</small>
+                <strong id="intSig"></strong>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- 3 Plumbing & Geometry Locked Before/After Sliders -->
+      <div class="ba-grid" style="margin-bottom:24px;">
+        <article class="ba-card">
+          <h3>Kitchen &amp; Đảo Bếp Đơn Tầng (4.2 × 3.1 m)</h3>
+          <p class="sub">Khóa nguyên bồn rửa dưới cửa sổ SW, tủ lạnh/lò/bếp trái &amp; Split AC phải</p>
+          <div class="ba-viewport" data-ba>
+            <img src="INT_01_Kitchen_Locked.jpg" alt="Phối cảnh nhà bếp sau cải tạo khóa đường nước" width="1344" height="756" loading="lazy">
+            <div class="ba-before-wrap">
+              <img src="before_kitchen.jpg" alt="Hiện trạng nhà bếp trước cải tạo" width="1520" height="744" loading="lazy">
+            </div>
+            <span class="ba-badge left">Hiện trạng</span>
+            <span class="ba-badge right">Thiết kế mới</span>
+            <div class="ba-divider"></div>
+            <div class="ba-knob" aria-hidden="true">↔</div>
+            <input type="range" min="0" max="100" value="44" class="ba-range" aria-label="Kéo để so sánh nhà bếp trước và sau cải tạo">
+          </div>
+          <div class="ba-actions">
+            <span>Đá Caesarstone Mineral · Quầy cà phê dưới AC</span>
+            <button type="button" class="zoom-btn" data-zoom="INT_01_Kitchen_Locked.jpg" data-caption="INT_01 - Kitchen 4.2×3.1 m: Khóa nguyên vị trí cửa Pantry, tủ lạnh, lò nướng, bếp từ, bồn rửa đôi dưới cửa sổ SW và Split AC góc phải">Phóng to ảnh sau</button>
+          </div>
+        </article>
+
+        <article class="ba-card">
+          <h3>Main Bathroom (3.2 × 1.8 m)</h3>
+          <p class="sub">Khóa 100% vị trí vanity dưới cửa sổ cao, toilet sau phải &amp; sen trước phải</p>
+          <div class="ba-viewport" data-ba>
+            <img src="INT_02_Main_Bathroom_Locked.jpg" alt="Phối cảnh phòng tắm chính khóa ống nước" width="1344" height="756" loading="lazy">
+            <div class="ba-before-wrap">
+              <img src="before_bathroom.jpg" alt="Hiện trạng phòng tắm chính trước cải tạo" width="1520" height="744" loading="lazy">
+            </div>
+            <span class="ba-badge left">Hiện trạng</span>
+            <span class="ba-badge right">Thiết kế mới</span>
+            <div class="ba-divider"></div>
+            <div class="ba-knob" aria-hidden="true">↔</div>
+            <input type="range" min="0" max="100" value="44" class="ba-range" aria-label="Kéo để so sánh phòng tắm trước và sau cải tạo">
+          </div>
+          <div class="ba-actions">
+            <span>Travertine 600×600 · Sen ABI Brushed Brass</span>
+            <button type="button" class="zoom-btn" data-zoom="INT_02_Main_Bathroom_Locked.jpg" data-caption="INT_02 - Main Bathroom 3.2×1.8 m: Giữ nguyên cửa sổ ngang cao, vanity treo trái dưới cửa sổ, toilet sau phải và buồng tắm đứng không khung 950×950 mm ở hốc trước phải">Phóng to ảnh sau</button>
+          </div>
+        </article>
+
+        <article class="ba-card">
+          <h3>Workshop Hybrid Studio (3.0 × 6.3 m)</h3>
+          <p class="sub">Tường cuối NE đặc (0 cửa sổ), cửa sổ NW bên trái &amp; cửa ra Z4 Alfresco phải</p>
+          <div class="ba-viewport" data-ba>
+            <img src="INT_03_Workshop_Studio_Locked.jpg" alt="Phối cảnh Workshop Studio khóa tường gạch" width="1344" height="756" loading="lazy">
+            <div class="ba-before-wrap">
+              <img src="before_workshop.jpg" alt="Hiện trạng phòng xưởng trước cải tạo" width="1520" height="744" loading="lazy">
+            </div>
+            <span class="ba-badge left">Hiện trạng</span>
+            <span class="ba-badge right">Thiết kế mới</span>
+            <div class="ba-divider"></div>
+            <div class="ba-knob" aria-hidden="true">↔</div>
+            <input type="range" min="0" max="100" value="44" class="ba-range" aria-label="Kéo để so sánh Workshop trước và sau cải tạo">
+          </div>
+          <div class="ba-actions">
+            <span>Limewash · Epoxy xám · Bàn 2.2m &amp; 2.4m</span>
+            <button type="button" class="zoom-btn" data-zoom="INT_03_Workshop_Studio_Locked.jpg" data-caption="INT_03 - Workshop 3.0×6.3 m: Tường cuối đặc ốp lam sồi & bàn studio 2.2m; cửa sổ trái giữ nguyên; cửa phải mở thẳng ra sân sau Alfresco Z4">Phóng to ảnh sau</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Remaining Locked Interior Gallery Cards -->
+      <div class="cards-grid" style="margin-bottom:26px;">
+        <article class="card">
+          <button type="button" class="card-media" data-zoom="INT_04_Living_Dining_Locked.jpg" data-caption="INT_04 - Living/Dining 6.9×3.6 m: Bề ngang hẹp hóa giải bằng kệ TV treo 300 mm, sofa bouclé 2.3 m (thông thủy 2.33 m), ghế băng banquette dưới cửa sổ SW và bàn oval">
+            <img src="INT_04_Living_Dining_Locked.jpg" alt="Phối cảnh Living và Dining khóa bề ngang 3.6m" width="1344" height="756" loading="lazy">
+            <span class="card-badge">Living · 6.9 × 3.6 m</span>
+          </button>
+          <div class="card-body"><h3>Phòng Khách &amp; Ăn</h3><p>Lối đi thông thủy rộng 2.33 m, cửa lùa kính sọc nối sảnh Entry và banquette dưới cửa sổ nhìn ra Z2.</p></div>
+        </article>
+
+        <article class="card">
+          <button type="button" class="card-media" data-zoom="INT_05_Master_Bedroom_Locked.jpg" data-caption="INT_05 - Master Bedroom 3.2×4.1 m & Ensuite 1.8×1.8 m: Trần 2.6 m chuẩn nhà Perth, cửa sổ thường nhìn hàng trúc Z3b và phòng tắm Ensuite sen đứng (không bồn tắm)">
+            <img src="INT_05_Master_Bedroom_Locked.jpg" alt="Phối cảnh Master Bedroom nhìn ra hàng trúc Z3b" width="1344" height="756" loading="lazy">
+            <span class="card-badge">Master · 3.2 × 4.1 m</span>
+          </button>
+          <div class="card-body"><h3>Master Bedroom &amp; Ensuite</h3><p>Giường Queen, vách lam sồi nửa tường, view xanh hàng trúc Slender Weaver (Z3b) và Ensuite sen đứng gọn gàng.</p></div>
+        </article>
+
+        <article class="card">
+          <button type="button" class="card-media" data-zoom="INT_06_Entry_Foyer_S_Alcove.jpg" data-caption="INT_06 - Sảnh Entry & hốc tường 'S': Cửa chính gỗ sồi + kính mờ, hốc tường 'S' ốp lam gỗ sồi, mặt đá Caesarstone 20 mm, LED 3000K và kệ giày treo">
+            <img src="INT_06_Entry_Foyer_S_Alcove.jpg" alt="Phối cảnh sảnh Entry và kệ chữ S" width="1344" height="756" loading="lazy">
+            <span class="card-badge">Entry · Hốc 'S'</span>
+          </button>
+          <div class="card-body"><h3>Sảnh Đón &amp; Hốc Tường 'S'</h3><p>Tận dụng hốc 'S' sẵn có thành khu treo áo/để chìa khóa/kệ giày ấm áp ngay cạnh cửa lùa kính sọc vào Living.</p></div>
+        </article>
+
+        <article class="card">
+          <button type="button" class="card-media contain" data-zoom="interior_floorplan_2d.png" data-caption="Bản vẽ mặt bằng bố trí nội thất 2D chuẩn 41.8 px/m: 0 va chạm tường/đồ đạc, đầy đủ thông số lối đi thông thủy">
+            <img src="interior_floorplan_2d.png" alt="Bản vẽ mặt bằng nội thất 2D chuẩn kích thước" width="2726" height="1574" loading="lazy">
+            <span class="card-badge">Mặt Bằng 41.8 px/m</span>
+          </button>
+          <div class="card-body"><h3>Bản Vẽ Bố Trí Nội Thất 2D</h3><p>Khớp tuyệt đối từng vách tường, cửa sổ/cửa đi từ Floor Plan gốc kèm thông số khoảng hở kiểm chứng bằng Python.</p></div>
+        </article>
+      </div>
+
+      <!-- Responsive Room Clearance & Interior Budget Table -->
+      <div tabindex="0" role="region" aria-labelledby="int-budget-cap" class="table-wrapper" style="margin-bottom:22px;">
+        <table>
+          <caption id="int-budget-cap">Dự Toán Nội Thất 9 Phòng &amp; Khoảng Hở Thông Thủy (AUD · Đã Gồm GST 10%)</caption>
+          <thead>
+            <tr>
+              <th>Phòng / Hạng mục</th>
+              <th>Kích thước gốc</th>
+              <th>Thông thủy kiểm chứng</th>
+              <th>Gói Tiết Kiệm</th>
+              <th>Gói Kiến Trúc</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th>Living / Dining &amp; Entry 'S'</th><td data-label="Kích thước">6.9×3.6 m &amp; sảnh</td><td data-label="Thông thủy">2.33 m (sofa–kệ TV)</td><td data-label="Tiết kiệm" class="num tier-std">$3,500 – $5,000</td><td data-label="Kiến trúc" class="num tier-sig">$12,000 – $18,000</td></tr>
+            <tr><th>Kitchen &amp; Pantry</th><td data-label="Kích thước">4.2 × 3.1 m</td><td data-label="Thông thủy">0.80–0.82 m quanh đảo</td><td data-label="Tiết kiệm" class="num tier-std">$5,500 – $8,500</td><td data-label="Kiến trúc" class="num tier-sig">$24,000 – $36,000</td></tr>
+            <tr><th>Master &amp; Ensuite</th><td data-label="Kích thước">3.2×4.1 &amp; 1.8×1.8 m</td><td data-label="Thông thủy">0.73 m chân giường</td><td data-label="Tiết kiệm" class="num tier-std">$4,500 – $6,500</td><td data-label="Kiến trúc" class="num tier-sig">$14,000 – $21,000</td></tr>
+            <tr><th>Bedroom 2 &amp; Bedroom 3</th><td data-label="Kích thước">4.3×3.3 &amp; 3.2×3.1 m</td><td data-label="Thông thủy">0.85 m tủ–giường Bed 2</td><td data-label="Tiết kiệm" class="num tier-std">$3,000 – $4,500</td><td data-label="Kiến trúc" class="num tier-sig">$6,500 – $9,500</td></tr>
+            <tr><th>Main Bath, L'dry &amp; WC</th><td data-label="Kích thước">3.2×1.8 &amp; 3.2×2.0 m</td><td data-label="Thông thủy">0.74 m cạnh vách sen</td><td data-label="Tiết kiệm" class="num tier-std">$6,500 – $9,500</td><td data-label="Kiến trúc" class="num tier-sig">$16,500 – $25,000</td></tr>
+            <tr><th>Workshop Hybrid Studio</th><td data-label="Kích thước">3.0 × 6.3 m</td><td data-label="Thông thủy">1.75 m trục trung tâm</td><td data-label="Tiết kiệm" class="num tier-std">$2,500 – $4,000</td><td data-label="Kiến trúc" class="num tier-sig">$7,000 – $11,000</td></tr>
+            <tr><th>Sàn Hybrid, Sơn &amp; LED</th><td data-label="Kích thước">Toàn nhà (~95 m²)</td><td data-label="Thông thủy">Không nẹp chuyển tiếp</td><td data-label="Tiết kiệm" class="num tier-std">$6,500 – $10,000</td><td data-label="Kiến trúc" class="num tier-sig">$12,000 – $17,500</td></tr>
+            <tr class="total-row"><th>TỔNG NỘI THẤT (AUD)</th><td data-label="Kích thước">119.0 m²</td><td data-label="Thông thủy">0 lỗi va chạm</td><td data-label="Tiết kiệm" class="num tier-std">$32,000 – $48,000</td><td data-label="Kiến trúc" class="num tier-sig">$92,000 – $138,000</td></tr>
+            <tr class="total-row"><th>TỔNG DỰ ÁN + DỰ PHÒNG 10%</th><td data-label="Kích thước">418 m² (Ngoại+Nội)</td><td data-label="Thông thủy">Gồm GST 10%</td><td data-label="Tiết kiệm" class="num tier-std">$59,400 – $88,000</td><td data-label="Kiến trúc" class="num tier-sig">$154,000 – $226,600</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Collapsed legacy PA1/PA2 archive -->
       <details class="archive-box">
-        <summary>🏠 Tham Khảo Thiết Kế Nội Thất Đã Lập (PA1 Hiện Đại &amp; PA2 Kinh Tế)</summary>
-        <p style="font-size:0.9rem; color:var(--muted); margin:12px 0 4px;">Các phương án nội thất trước đó vẫn được bảo toàn đầy đủ, tuân thủ giữ nguyên 100% tường ngăn chịu lực và đường cấp thoát nước.</p>
+        <summary>🗂️ Lưu Trữ Tham Khảo Các Bản Nháp Cũ (PA1 / PA2 Trước Khi Khóa Ống Nước)</summary>
+        <p style="font-size:0.86rem; color:var(--muted); margin:10px 0 4px;">Lưu giữ để đối chiếu lịch sử thiết kế (lưu ý: các bản cũ dưới đây có sai lệch vị trí bồn rửa bếp, vòi sen phòng tắm và cửa sổ cuối Workshop — khuyến nghị dùng bộ ảnh <code>INT_01</code>–<code>INT_06</code> ở trên làm chuẩn thi công).</p>
         <div class="cards-grid">
-          <article class="card">
-            <button type="button" class="card-media" data-zoom="PA1_03_Living_Dining_Chuan.jpg" data-caption="Nội thất PA1 - Phòng khách &amp; ăn 6.9 × 3.6 m">
-              <img src="PA1_03_Living_Dining_Chuan.jpg" alt="Nội thất PA1 Phòng khách" width="1344" height="756" loading="lazy"><span class="card-badge">PA1 · Living</span>
-            </button>
-            <div class="card-body"><h3>Phòng Khách &amp; Ăn (6.9 × 3.6 m)</h3><p>Sofa 2.3 m, kệ TV treo siêu mỏng 300 mm, bàn oval &amp; ghế băng banquette.</p></div>
-          </article>
-          <article class="card">
-            <button type="button" class="card-media" data-zoom="PA1_04_Kitchen_Chuan.jpg" data-caption="Nội thất PA1 - Không gian bếp &amp; đảo bếp 4.2 × 3.1 m">
-              <img src="PA1_04_Kitchen_Chuan.jpg" alt="Nội thất PA1 Nhà bếp" width="1344" height="756" loading="lazy"><span class="card-badge">PA1 · Kitchen</span>
-            </button>
-            <div class="card-body"><h3>Bếp &amp; Đảo Bếp (4.2 × 3.1 m)</h3><p>Đảo bếp bo cong 2.0 × 0.9 m, đá Caesarstone Mineral không Silica.</p></div>
-          </article>
-          <article class="card">
-            <button type="button" class="card-media" data-zoom="PA1_05_Workshop_Studio_Chuan.jpg" data-caption="Nội thất PA1 - Workshop đa năng 3.0 × 6.3 m">
-              <img src="PA1_05_Workshop_Studio_Chuan.jpg" alt="Nội thất PA1 Workshop" width="1344" height="756" loading="lazy"><span class="card-badge">PA1 · Workshop</span>
-            </button>
-            <div class="card-body"><h3>Workshop Studio (3.0 × 6.3 m)</h3><p>Sơn vôi khoáng Bauwerk giữ tường gạch mộc, nửa trước Studio nửa sau xưởng thủ công.</p></div>
-          </article>
-          <article class="card">
-            <button type="button" class="card-media" data-zoom="PA1_07_Main_Bathroom_Chuan.jpg" data-caption="Nội thất PA1 - Phòng tắm chính 3.2 × 1.8 m">
-              <img src="PA1_07_Main_Bathroom_Chuan.jpg" alt="Nội thất PA1 Phòng tắm" width="1344" height="756" loading="lazy"><span class="card-badge">PA1 · Bathroom</span>
-            </button>
-            <div class="card-body"><h3>Phòng Tắm Chính (3.2 × 1.8 m)</h3><p>Gạch Porcelain Travertine kịch trần, vanity treo, vách kính walk-in không khung.</p></div>
-          </article>
+          <article class="card"><button type="button" class="card-media" data-zoom="PA1_03_Living_Dining_Chuan.jpg" data-caption="Bản nháp cũ PA1 Living"><img src="PA1_03_Living_Dining_Chuan.jpg" alt="PA1 Living cũ" width="1344" height="756" loading="lazy"><span class="card-badge">Nháp cũ · PA1</span></button></article>
+          <article class="card"><button type="button" class="card-media" data-zoom="PA1_04_Kitchen_Chuan.jpg" data-caption="Bản nháp cũ PA1 Kitchen (đã thay bằng INT_01)"><img src="PA1_04_Kitchen_Chuan.jpg" alt="PA1 Kitchen cũ" width="1344" height="756" loading="lazy"><span class="card-badge">Nháp cũ · PA1</span></button></article>
+          <article class="card"><button type="button" class="card-media" data-zoom="PA1_05_Workshop_Studio_Chuan.jpg" data-caption="Bản nháp cũ PA1 Workshop (có cửa sổ giả cuối phòng, đã thay bằng INT_03)"><img src="PA1_05_Workshop_Studio_Chuan.jpg" alt="PA1 Workshop cũ" width="1344" height="756" loading="lazy"><span class="card-badge">Nháp cũ · PA1</span></button></article>
+          <article class="card"><button type="button" class="card-media" data-zoom="PA1_07_Main_Bathroom_Chuan.jpg" data-caption="Bản nháp cũ PA1 Bath (sai vị trí ống nước, đã thay bằng INT_02)"><img src="PA1_07_Main_Bathroom_Chuan.jpg" alt="PA1 Bath cũ" width="1344" height="756" loading="lazy"><span class="card-badge">Nháp cũ · PA1</span></button></article>
         </div>
       </details>
     </section>
@@ -1470,8 +1633,150 @@
       });
     }
 
-    // Initialize
+    // Initialize Exterior
     selectZone('Z1');
+
+    // === Interactive Interior 2D Floor Plan (Isolated IIFE — Exact 41.8 px/m) ===
+    (function initInteriorPlan() {
+      const INT_ROOMS = [
+        {id:'workshop',key:'workshop',n:'WORKSHOP',r:[0.167,4.258,6.292,2.967],t:'#f0ece4'},
+        {id:'master',key:'master',n:'MASTER',r:[6.627,0.167,2.799,3.111],t:'#f8f4ec'},
+        {id:'ens',key:'master',n:'ENS',r:[9.474,0.167,1.268,2.130],t:'#deebf2'},
+        {id:'bath',key:'bath',n:'BATH',r:[10.789,0.167,1.723,3.111],t:'#deebf2'},
+        {id:'ldry',key:'ldry',n:"L'DRY",r:[12.584,0.167,1.866,3.111],t:'#deebf2'},
+        {id:'wc',key:'ldry',n:'WC',r:[14.498,0.167,0.957,1.938],t:'#deebf2'},
+        {id:'pan',key:'kitchen',n:'PAN',r:[14.498,2.177,0.957,1.101],t:'#ebe6db'},
+        {id:'kitchen',key:'kitchen',n:'KITCHEN',r:[15.526,0.167,3.182,3.996],t:'#f4ecdf'},
+        {id:'bed2',key:'bed2',n:'BED 2',r:[6.627,4.163,3.564,3.493],t:'#f8f4ec'},
+        {id:'bed3',key:'bed3',n:'BED 3',r:[10.263,4.163,2.847,3.493],t:'#f8f4ec'},
+        {id:'entry',key:'entry',n:'ENTRY',r:[13.182,4.163,1.794,3.493],t:'#f6f2e9'},
+        {id:'hall',key:'entry',n:'',r:[6.627,3.349,8.828,0.813],t:'#f6f2e9'},
+        {id:'living',key:'living',n:'DINING / LIVING',r:[15.12,4.163,3.589,7.033],t:'#fcf9f2'},
+        {id:'carport',key:'',n:'CARPORT 36m²',r:[18.876,6.077,5.957,6.172],t:'#e2dfd8'},
+      ];
+      const INT_FURN = [
+        [0.21,4.64,0.65,2.20,'#d4b48c','#754c24'],[1.17,4.30,1.50,0.35,'#e5d7c3','#8a6d4b'],
+        [3.22,4.30,2.40,0.60,'#9e7b56','#4a321a'],[3.67,6.69,1.15,0.50,'#5b6066','#26292e'],
+        [6.67,0.89,2.03,1.53,'#c9d4c5','#4a6345'],[7.43,2.88,1.10,0.36,'#e5d7c3','#8a6d4b'],
+        [9.51,0.21,1.19,0.90,'#bfdbe8','#3c7591'],[9.51,1.72,0.75,0.45,'#d4b48c','#754c24'],
+        [10.83,0.21,1.00,0.46,'#d4b48c','#754c24'],[11.97,0.21,0.46,0.65,'#f8fafc','#64748b'],
+        [11.53,1.62,0.94,0.95,'#bfdbe8','#3c7591'],[11.57,2.75,0.90,0.49,'#e5e0d6','#7a7368'],
+        [12.62,1.02,0.60,2.00,'#d4b48c','#754c24'],[13.88,2.57,0.53,0.60,'#e5d7c3','#8a6d4b'],
+        [15.59,0.21,0.90,0.68,'#cbd5e1','#475569'],[16.53,0.21,0.65,0.62,'#cbd5e1','#475569'],
+        [17.22,0.21,1.45,0.62,'#e5d7c3','#754c24'],[18.05,0.87,0.62,2.15,'#e5d7c3','#754c24'],
+        [16.33,1.72,0.90,2.10,'#f5f1ea','#8a6d4b'],
+        [6.67,4.66,0.60,2.40,'#d4b48c','#754c24'],[8.12,4.71,2.03,1.53,'#d9d2c5','#6e6558'],
+        [7.98,7.08,1.25,0.54,'#e5d7c3','#8a6d4b'],[10.30,4.61,0.56,1.50,'#d4b48c','#754c24'],
+        [11.12,4.61,1.95,1.38,'#d9d2c5','#6e6558'],[11.26,7.12,1.15,0.50,'#e5d7c3','#8a6d4b'],
+        [14.36,4.51,0.58,1.05,'#d4b48c','#754c24'],
+        [18.17,4.66,0.50,1.80,'#d4b48c','#754c24'],[17.16,4.71,0.90,1.70,'#e5c8a2','#754c24'],
+        [15.16,7.66,0.88,2.30,'#e8e2d8','#6e665a'],[18.37,7.76,0.30,2.20,'#d4b48c','#754c24'],
+      ];
+      const ROOM_INFO = {
+        living: {title:'Living & Dining (6.9 × 3.6 m)',area:'24.84 m²',clr:'Thông thủy 2.33 m',desc:'Hóa giải bề ngang 3.6 m bằng kệ TV treo siêu mỏng 300 mm, sofa bouclé 2.3 m và bàn ăn Oval kết hợp banquette ngay dưới cửa sổ SW nhìn ra sân Z2.',specs:['Sofa văng 2.30×0.88 m bọc vải bouclé kem sáng','Kệ TV treo 2.20×0.30 m có đèn hắt gầm 3000K','Banquette 1.80×0.50 m + Bàn Oval 1.80×0.90 m','Cửa lùa gỗ sồi kính sọc mờ (Fluted Glass) nối Entry'],std:'$3,500 – $5,000*',sig:'$12,000 – $18,000*'},
+        kitchen: {title:'Kitchen & Pantry (4.2 × 3.1 m)',area:'13.02 m²',clr:'0.80–0.82 m quanh đảo',desc:'Khóa 100% vị trí bồn rửa đôi dưới cửa sổ SW, chuỗi tủ lạnh/lò/bếp tường SE, cửa Pantry và máy lạnh Split AC góc phải.',specs:['Đá không chứa Silica Caesarstone Mineral™ Calm White','Tủ dưới Tasmanian Oak + tủ trên trắng mờ kịch trần','Quầy pha cà phê gỗ sồi dưới Split AC hiện hữu','Đảo bếp đơn tầng 2.10×0.90 m thác đổ + Blum Space Tower'],std:'$5,500 – $8,500',sig:'$24,000 – $36,000'},
+        entry: {title:"Entry Foyer & Hốc Tường 'S'",area:'~6.3 m²',clr:'1.18 m lối sảnh',desc:'Tận dụng hốc tường \'S\' sẵn có ngay cửa chính Z5a làm điểm đón tiếp ấm áp với tủ giày treo và kệ chìa khóa.',specs:['Cửa chính gỗ Tasmanian Oak + kính mờ (giữ nguyên khung)','Hốc \'S\' ốp lam gỗ sồi, mặt đá 20 mm + LED ẩn 3000K','Móc treo áo đen mờ & kệ giày treo nổi bên dưới','Cửa lùa kính sọc mở ra góc nắng phòng khách'],std:'(Gồm trong Living)',sig:'(Gồm trong Living)'},
+        master: {title:'Master Bedroom & Ensuite',area:'13.12 + 3.24 m²',clr:'0.73 m chân giường',desc:'Tỷ lệ thực tế nhà nội địa Perth trần 2.6 m: loại bỏ view biển/bồn tắm giả định, kết nối trực tiếp hàng trúc Z3b ngoài cửa sổ.',specs:['Giường Queen 1.53×2.03 m tựa tường đặc NE','Đầu giường lam sồi nửa tường + 2 tab treo 450 mm','Tủ quần áo cửa lùa kính mờ/gỗ tiết kiệm góc mở','Ensuite 1.8×1.8 m: sen đứng kính không khung (ko bồn tắm)'],std:'$4,500 – $6,500',sig:'$14,000 – $21,000'},
+        bed2: {title:'Bedroom 2 (4.3 × 3.3 m)',area:'14.19 m²',clr:'0.85 m tủ–giường',desc:'Bố trí hệ tủ áo 2.4 m dọc tường chung giáp Workshop đóng vai trò lớp cách âm tự nhiên mà không cần xây vách mới.',specs:['Tủ quần áo âm/áp tường 2.40×0.60 m cách âm Workshop','Giường 1.53×2.03 m + bàn học 1.25×0.54 m dưới cửa NW','Sàn Hybrid gỗ sồi liên tục & rèm chắn nắng ấm'],std:'$3,000 – $4,500*',sig:'$6,500 – $9,500*'},
+        bed3: {title:'Bedroom 3 (3.2 × 3.1 m)',area:'9.92 m²',clr:'≥0.80 m cạnh giường',desc:'Phòng ngủ phụ/phòng làm việc gọn gàng nhìn thẳng ra cây Magnolia \'Little Gem\' tại sân đón Tây Bắc Z5a.',specs:['Giường 1.38×1.95 m + tủ lùa 1.50×0.56 m','Bàn học 1.15×0.50 m đón sáng cửa sổ NW','*(Dự toán tính chung cho Bed 2 + Bed 3)'],std:'(Tính chung Bed 2)',sig:'(Tính chung Bed 2)'},
+        bath: {title:'Main Bathroom (3.2 × 1.8 m)',area:'5.76 m²',clr:'0.74 m cạnh vách sen',desc:'Khóa 100% vị trí ống nước từ before_bathroom.jpg: vanity trái dưới cửa sổ ngang cao, toilet sau phải, buồng tắm đứng 950×950 mm trước phải.',specs:['Gạch Porcelain Travertine 600×600 mm kịch trần','Vanity treo 1.0–1.1 m + gương LED nằm dưới bệ cửa sổ','Caroma Urbane II không vành + sen ABI Brushed Brass','Vách kính cường lực 10 mm + giữ nguyên tủ LIN'],std:'$6,500 – $9,500*',sig:'$16,500 – $25,000*'},
+        ldry: {title:"Laundry & WC Riêng (3.2 × 2.0 m)",area:'6.40 m²',clr:'≥1.10 m trước máy',desc:'Giữ nguyên đường cấp/thoát nước, cửa thoát SE ra đường xe Z3a và WC tách biệt độc lập.',specs:['Mặt đá Caesarstone Mineral dài 2.0 m ôm máy giặt/sấy','Chậu giặt âm bàn, tủ treo trên & tủ chổi đứng','Cửa kính lấy sáng tự nhiên · *(Dự toán tính chung Bath)'],std:'(Tính chung Bath)',sig:'(Tính chung Bath)'},
+        workshop: {title:'Workshop Hybrid Studio (3.0 × 6.3 m)',area:'18.90 m²',clr:'1.75 m trục giữa',desc:'Bảo tồn 100% tường gạch: tường cuối NE đặc (không cửa sổ), cửa sổ tường trái NW, cửa đi tường phải SE mở thẳng ra Alfresco Z4.',specs:['Quét vôi khoáng Bauwerk Limewash + sàn Epoxy xám mịn','Khu sâu: bàn Studio 2.2 m + lam sồi tiêu âm tường đặc','Khu gần cửa Z4: bàn nguội 2.4 m + Pegboard + tủ bar nhỏ','Đèn rây LED đôi & quạt trần DC đen mờ'],std:'$2,500 – $4,000',sig:'$7,000 – $11,000'},
+      };
+
+      const st = { furn: true, clr: true, plumb: true, room: 'living' };
+      const P = 46, X0 = -0.8, Y0 = -0.8;
+      const ix = x => (x - X0) * P, iy = y => (y - Y0) * P;
+      const iEl = (t, a={}, p=null) => {
+        const n = document.createElementNS('http://www.w3.org/2000/svg', t);
+        for (const [k,v] of Object.entries(a)) n.setAttribute(k, v);
+        if (p) p.appendChild(n);
+        return n;
+      };
+
+      function drawInt() {
+        const svg = document.getElementById('intCadSvg');
+        if (!svg) return;
+        svg.innerHTML = '';
+        svg.setAttribute('viewBox', `0 0 ${Math.round((25.8 - X0) * P)} ${Math.round((13.3 - Y0) * P)}`);
+
+        INT_ROOMS.forEach(rm => {
+          const [x,y,w,h] = rm.r;
+          const active = rm.key && rm.key === st.room;
+          const rect = iEl('rect', {
+            x: ix(x), y: iy(y), width: w*P, height: h*P,
+            fill: active ? '#faecd9' : rm.t,
+            stroke: active ? '#c26d47' : '#262522',
+            'stroke-width': active ? 3.2 : (rm.id==='carport'?1.4:1.8),
+            'stroke-dasharray': rm.id==='carport'?'6,4':'',
+            style: rm.key ? 'cursor:pointer' : ''
+          }, svg);
+          if (rm.key) rect.addEventListener('click', () => pickRoom(rm.key));
+        });
+
+        if (st.furn) {
+          INT_FURN.forEach(([x,y,w,h,f,s]) => {
+            iEl('rect', { x: ix(x), y: iy(y), width: w*P, height: h*P, rx: 3, fill: f, stroke: s, 'stroke-width': 1.2, 'pointer-events':'none' }, svg);
+          });
+        }
+
+        INT_ROOMS.forEach(rm => {
+          if (!rm.n) return;
+          const [x,y,w,h] = rm.r;
+          const t = iEl('text', { x: ix(x+w/2), y: iy(y+h/2)+3, 'text-anchor':'middle', 'font-size': (rm.id==='wc'||rm.id==='pan'||rm.id==='ens'?8.5:10.5), 'font-weight': 800, fill:'#1b4332', 'pointer-events':'none' }, svg);
+          t.textContent = rm.n;
+        });
+
+        // Plumbing & AC Lock Pins
+        if (st.plumb) {
+          const pins = [
+            [18.35,1.95,'SINK'],[11.33,0.45,'VAN'],[12.20,0.45,'WC'],[12.00,2.10,'SHW'],
+            [12.92,1.95,'LDY'],[14.98,0.65,'WC'],[10.05,0.65,'ENS'],[18.60,3.45,'AC']
+          ];
+          pins.forEach(([px,py,lbl]) => {
+            iEl('circle', { cx: ix(px), cy: iy(py), r: 12, fill: lbl==='AC'?'#b45309':'#0284c7', stroke:'#fff', 'stroke-width': 1.5, 'pointer-events':'none' }, svg);
+            const t = iEl('text', { x: ix(px), y: iy(py)+3, 'text-anchor':'middle', 'font-size': 7.2, 'font-weight': 800, fill:'#fff', 'pointer-events':'none' }, svg);
+            t.textContent = lbl;
+          });
+        }
+
+        // Clearances Callouts
+        if (st.clr) {
+          const c = (x1,y1,x2,y2,txt) => {
+            const mx = ix((x1+x2)/2), my = iy((y1+y2)/2);
+            iEl('line', { x1: ix(x1), y1: iy(y1), x2: ix(x2), y2: iy(y2), stroke:'#b91c1c', 'stroke-width': 2 }, svg);
+            iEl('rect', { x: mx-25, y: my-8, width: 50, height: 16, rx: 4, fill:'#fff1f2', stroke:'#fca5a5' }, svg);
+            const t = iEl('text', { x: mx, y: my+3.5, 'text-anchor':'middle', 'font-size': 9, 'font-weight': 800, fill:'#991b1b' }, svg);
+            t.textContent = txt;
+          };
+          c(16.06,9.7,18.35,9.7,'2.33 m');
+          c(4.37,4.92,4.37,6.67,'1.75 m');
+          c(7.29,6.12,8.10,6.12,'0.85 m');
+          c(15.56,3.35,16.31,3.35,'0.80 m');
+        }
+      }
+
+      function pickRoom(key) {
+        st.room = key;
+        const d = ROOM_INFO[key];
+        document.getElementById('intTitle').textContent = d.title;
+        document.getElementById('intMeta').innerHTML = `<span class="meta-tag">${d.area}</span><span class="meta-tag">${d.clr}</span>`;
+        document.getElementById('intDesc').textContent = d.desc;
+        document.getElementById('intSpecs').innerHTML = d.specs.map(s => `<li>${s}</li>`).join('');
+        document.getElementById('intStd').textContent = d.std;
+        document.getElementById('intSig').textContent = d.sig;
+        document.querySelectorAll('.int-pill').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.room === key)));
+        drawInt();
+      }
+
+      [['intTogFurn','furn'],['intTogClr','clr'],['intTogPlumb','plumb']].forEach(([id,k]) => {
+        const b = document.getElementById(id);
+        if (!b) return;
+        b.addEventListener('click', () => { st[k] = !st[k]; b.setAttribute('aria-pressed', String(st[k])); drawInt(); });
+      });
+      document.querySelectorAll('.int-pill').forEach(b => b.addEventListener('click', () => pickRoom(b.dataset.room)));
+      pickRoom('living');
+    })();
   </script>
 </body>
 </html>
